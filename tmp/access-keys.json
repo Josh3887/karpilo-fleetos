@@ -1,0 +1,14 @@
+[
+  {
+    "key": "bcc254e7921b1afa8f0ad41a8183d593ec6e16aacf3b29fee6c76cc4dd42792d",
+    "tenantSlug": "demo",
+    "tier": "tier-1",
+    "active": true,
+    "createdAt": "2026-04-14T02:57:34.343Z",
+    "scope": "carrier",
+    "destination": "/carrier/demo/admin",
+    "customFeatures": [],
+    "revokedAt": null,
+    "expiresAt": null
+  }
+]

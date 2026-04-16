@@ -1,0 +1,1 @@
+export default function LegalPage(){return(<div style={{padding:24,color:"#d7deec"}}><h1 style={{color:"#fff",fontSize:32,fontWeight:900}}>Legal</h1><p>Karpilo FleetOS is a controlled operating environment developed by Karpilo Endeavor Technologies.</p></div>);}

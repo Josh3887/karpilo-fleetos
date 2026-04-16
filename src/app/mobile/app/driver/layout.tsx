@@ -1,0 +1,1 @@
+import AppShell from "@/components/layout/AppShell"; export default function DriverLayout({ children }: { children: React.ReactNode }) { return <AppShell mode="mobile" title="Driver App" eyebrow="Driver Mobile Workspace">{children}</AppShell>; }

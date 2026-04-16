@@ -1,0 +1,23 @@
+[
+  {
+    "at": "2026-04-14T03:04:07.939Z",
+    "ip": "::1",
+    "key": "bad-key",
+    "success": false,
+    "reason": "invalid_key"
+  },
+  {
+    "at": "2026-04-14T03:04:17.095Z",
+    "ip": "::1",
+    "key": "YOUR-REAL-KEY",
+    "success": false,
+    "reason": "invalid_key"
+  },
+  {
+    "at": "2026-04-14T05:26:01.072Z",
+    "ip": "::1",
+    "key": "",
+    "success": false,
+    "reason": "invalid_key"
+  }
+]

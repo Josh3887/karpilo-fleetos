@@ -1,0 +1,1 @@
+export default function ApiDocsPage(){return(<div style={{padding:24,color:"#d7deec"}}><h1 style={{color:"#fff",fontSize:32,fontWeight:900}}>API</h1><p>FleetOS exposes controlled API surfaces for validation and orchestration.</p></div>);}

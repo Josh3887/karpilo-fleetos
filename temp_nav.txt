@@ -1,0 +1,27 @@
+{carrierNavigation.map((group) => {
+  const tier = typeof window !== "undefined" ? localStorage.getItem("tier") || "tier-1" : "tier-1";
+  const customFeatures = typeof window !== "undefined"
+    ? JSON.parse(localStorage.getItem("customFeatures") || "[]")
+    : [];
+
+  const visibleItems = group.items.filter((item) =>
+    hasFeature(tier, item.feature, customFeatures)
+  );
+
+  if (visibleItems.length === 0) return null;
+
+  return (
+    <div key={group.label} style={styles.navGroup}>
+      <div style={styles.navGroupLabel}>{group.label}</div>
+
+      <div style={styles.navList}>
+        {visibleItems.map((item) => (
+          <a key={item.href} href={item.href} style={styles.navLink}>
+            <span style={styles.navSignal} />
+            <span>{item.label}</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  );
+})}

@@ -1,0 +1,1 @@
+export default function LicensingPage(){return(<div style={{padding:24,color:"#d7deec"}}><h1 style={{color:"#fff",fontSize:32,fontWeight:900}}>Licensing</h1><p>Karpilo FleetOS is licensed and controlled by Karpilo Endeavor Technologies.</p></div>);}

@@ -1,0 +1,56 @@
+src/app/platform/page.tsx:          gridTemplateColumns: "repeat(auto-fit,minmax(240px,1fr))",
+src/app/page.WELCOME.backup.tsx:            <div style={{ display: "grid", gridTemplateColumns: "1.35fr 1fr", gap: 18 }}>
+src/app/page.WELCOME.backup.tsx:            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 18 }}>
+src/app/page.WELCOME.backup.tsx:            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 18 }}>
+src/app/page.WELCOME.backup.tsx:            <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: 18 }}>
+src/app/carrier/[tenantSlug]/admin/page.tsx:      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: 16 }}>
+src/app/carrier/[tenantSlug]/page.tsx:        gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))",
+src/app/carrier/[tenantSlug]/page.tsx:          gridTemplateColumns: "repeat(12, minmax(0, 1fr))",
+src/app/carrier/[tenantSlug]/page.tsx:              gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))",
+src/app/carrier/[tenantSlug]/page.tsx:                gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))",
+src/app/carrier/[tenantSlug]/page.tsx:                    gridTemplateColumns: "minmax(220px, 280px) minmax(120px, 160px) 1fr minmax(90px, 130px)",
+src/app/carrier/[tenantSlug]/page.tsx:                    gridTemplateColumns: "minmax(220px, 260px) 1fr minmax(100px, 120px)",
+src/app/carrier/[tenantSlug]/page.tsx:                gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))",
+src/app/page.tsx:            <div style={{ display: "grid", gridTemplateColumns: "1.35fr 1fr", gap: 18 }}>
+src/app/page.tsx:            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 18 }}>
+src/app/page.tsx:            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 18 }}>
+src/app/page.tsx:            <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: 18 }}>
+src/app/page.backup.tsx:            <div style={{ display: "grid", gridTemplateColumns: "1.35fr 1fr", gap: 18 }}>
+src/app/page.backup.tsx:            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 18 }}>
+src/app/page.backup.tsx:            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: 18 }}>
+src/app/page.backup.tsx:            <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: 18 }}>
+src/components/layout/AppShell.overlay.backup.tsx:        <aside style={styles.sidebar}>
+src/components/layout/AppShell.overlay.backup.tsx:          <div style={styles.sidebarHeader}><div style={styles.sidebarTitle}>{shellTitle}</div><div style={styles.sidebarSub}>{eyebrow}</div></div>
+src/components/layout/AppShell.overlay.backup.tsx:        </aside>
+src/components/layout/AppShell.overlay.backup.tsx:  sidebar: { width: 290, borderRight: "1px solid rgba(77,184,255,0.16)", background: "linear-gradient(180deg, rgba(10,15,30,0.92) 0%, rgba(8,12,24,0.88) 100%)", padding: 20, backdropFilter: "blur(12px)" },
+src/components/layout/AppShell.overlay.backup.tsx:  sidebarHeader: { marginBottom: 18, paddingBottom: 14, borderBottom: "1px solid rgba(255,43,43,0.15)" },
+src/components/layout/AppShell.overlay.backup.tsx:  sidebarTitle: { fontSize: 18, fontWeight: 800, color: "#f5f7fb", marginBottom: 6 },
+src/components/layout/AppShell.overlay.backup.tsx:  sidebarSub: { fontSize: 12, color: "#a8b3c7", lineHeight: 1.5 },
+src/components/layout/AppShell.backup.tsx:        <aside style={styles.sidebar}>
+src/components/layout/AppShell.backup.tsx:          <div style={styles.sidebarHeader}><div style={styles.sidebarTitle}>{shellTitle}</div><div style={styles.sidebarSub}>{eyebrow}</div></div>
+src/components/layout/AppShell.backup.tsx:        </aside>
+src/components/layout/AppShell.backup.tsx:  sidebar: { width: 290, borderRight: "1px solid rgba(77,184,255,0.16)", background: "linear-gradient(180deg, rgba(10,15,30,0.92) 0%, rgba(8,12,24,0.88) 100%)", padding: 20, backdropFilter: "blur(12px)" },
+src/components/layout/AppShell.backup.tsx:  sidebarHeader: { marginBottom: 18, paddingBottom: 14, borderBottom: "1px solid rgba(255,43,43,0.15)" },
+src/components/layout/AppShell.backup.tsx:  sidebarTitle: { fontSize: 18, fontWeight: 800, color: "#f5f7fb", marginBottom: 6 },
+src/components/layout/AppShell.backup.tsx:  sidebarSub: { fontSize: 12, color: "#a8b3c7", lineHeight: 1.5 },
+src/components/layout/AppShell.tsx:        <aside style={styles.sidebar}>
+src/components/layout/AppShell.tsx:          <div style={styles.sidebarHeader}><div style={styles.sidebarTitle}>{shellTitle}</div><div style={styles.sidebarSub}>{eyebrow}</div></div>
+src/components/layout/AppShell.tsx:        </aside>
+src/components/layout/AppShell.tsx:  sidebar: { width: 290, borderRight: "1px solid rgba(77,184,255,0.16)", background: "linear-gradient(180deg, rgba(10,15,30,0.92) 0%, rgba(8,12,24,0.88) 100%)", padding: 20, backdropFilter: "blur(12px)" },
+src/components/layout/AppShell.tsx:  sidebarHeader: { marginBottom: 18, paddingBottom: 14, borderBottom: "1px solid rgba(255,43,43,0.15)" },
+src/components/layout/AppShell.tsx:  sidebarTitle: { fontSize: 18, fontWeight: 800, color: "#f5f7fb", marginBottom: 6 },
+src/components/layout/AppShell.tsx:  sidebarSub: { fontSize: 12, color: "#a8b3c7", lineHeight: 1.5 },
+src/components/layout/PlatformShell.tsx:        <aside style={styles.sidebar}>
+src/components/layout/PlatformShell.tsx:          <div style={styles.sidebarHeader}><div style={styles.sidebarTitle}>Developer Command Rail</div><div style={styles.sidebarSub}>{eyebrow}</div></div>
+src/components/layout/PlatformShell.tsx:        </aside>
+src/components/layout/PlatformShell.tsx:  sidebar: { width: 290, borderRight: "1px solid rgba(77,184,255,0.16)", background: "linear-gradient(180deg, rgba(10,15,30,0.92) 0%, rgba(8,12,24,0.88) 100%)", padding: 20, backdropFilter: "blur(12px)", overflowY: "auto" },
+src/components/layout/PlatformShell.tsx:  sidebarHeader: { marginBottom: 18, paddingBottom: 14, borderBottom: "1px solid rgba(255,43,43,0.15)" },
+src/components/layout/PlatformShell.tsx:  sidebarTitle: { fontSize: 18, fontWeight: 800, color: "#f5f7fb", marginBottom: 6 },
+src/components/layout/PlatformShell.tsx:  sidebarSub: { fontSize: 12, color: "#a8b3c7", lineHeight: 1.5 },
+src/components/layout/LeasedFleetShell.tsx:      <aside style={{ width: 290, borderRight: "1px solid rgba(77,184,255,0.16)", background: "linear-gradient(180deg, rgba(10,15,30,0.92) 0%, rgba(8,12,24,0.88) 100%)", padding: 20 }}>
+src/components/layout/LeasedFleetShell.tsx:      </aside>
+src/components/carrier/control/CarrierControlCenter.tsx:                            gridTemplateColumns: "1.35fr 0.85fr",
+src/components/carrier/control/CarrierControlCenter.tsx:                        <aside
+src/components/carrier/control/CarrierControlCenter.tsx:                                borderLeft: "1px solid rgba(110,160,255,0.12)",
+src/components/carrier/control/CarrierControlCenter.tsx:                        </aside>
+src/components/carrier/control/CarrierControlCenter.tsx:                        gridTemplateColumns: "repeat(2, minmax(0, 1fr))",

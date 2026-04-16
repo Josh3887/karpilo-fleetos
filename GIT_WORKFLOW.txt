@@ -1,0 +1,63 @@
+KARPILO FLEETOS — GIT WORKFLOW
+
+--------------------------------
+CORE RULE
+--------------------------------
+Only commit when the system is stable and working.
+Never commit broken states.
+
+--------------------------------
+STEP 1 — CHECK STATUS (OPTIONAL)
+--------------------------------
+git status --short
+
+--------------------------------
+STEP 2 — STAGE ONLY TARGET FILES
+--------------------------------
+git add src/components/layout/AppShell.tsx \
+        src/components/carrier/control/CarrierControlCenter.tsx \
+        src/config/carrier/establishment.ts
+
+--------------------------------
+STEP 3 — COMMIT
+--------------------------------
+git commit -m "fix: unified carrier command rail and content separation"
+
+--------------------------------
+RULES
+--------------------------------
+- NEVER use: git add .
+- ALWAYS stage specific files
+- KEEP commits small and intentional
+- EACH commit should represent a working feature or fix
+
+--------------------------------
+COMMIT MESSAGE FORMAT
+--------------------------------
+fix: bug fix
+feat: new feature
+refactor: structure change without behavior change
+chore: cleanup or maintenance
+
+Examples:
+fix: resolve command rail mismatch
+feat: add carrier establishment config
+refactor: move navigation to AppShell
+
+--------------------------------
+WHEN TO COMMIT
+--------------------------------
+✔ Feature works
+✔ UI behaves correctly
+✔ No errors
+
+DO NOT COMMIT:
+✖ mid-debug
+✖ broken UI
+✖ incomplete logic
+
+--------------------------------
+MENTAL MODEL
+--------------------------------
+Git = Save points of your system evolution
+Each commit = a stable checkpoint you can return to
