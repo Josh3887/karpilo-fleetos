@@ -1,9 +1,11 @@
 "use client";
 
+import { Suspense } from "react";
 import { usePathname, useSearchParams } from "next/navigation";
-import Link from "next/link";
 import { getNavigationByMode } from "@/config/navigation/resolver";
-import { carrierEstablishment } from "@/config/carrier/establishment";
+
+
+import Link from "next/link";
 import { hasFeature } from "@/lib/config/features/hasFeature";
 import { SYSTEM_NAME, SYSTEM_TAGLINE, SYSTEM_VERSION } from "@/config/system";
 import StatusModule from "@/components/status/StatusModule";
@@ -16,9 +18,7 @@ type AppShellProps = {
   mode?: "tenant" | "platform" | "authority" | "external" | "mobile" | "demo" | "simulation" | "access" | "carrier";
 };
 
-export default function AppShell({ title = SYSTEM_NAME, eyebrow = SYSTEM_TAGLINE, children, tenantSlug, mode = "tenant" }: AppShellProps) {
-  const pathname = usePathname();
-  const searchParams = useSearchParams();
+function AppShellContent({ title = SYSTEM_NAME, eyebrow = SYSTEM_TAGLINE, children, tenantSlug, mode = "tenant" }: AppShellProps) {
   const shellTitle = mode === "platform" ? "Platform Command" : mode === "authority" ? "Authority Command" : mode === "external" ? "External Access" : mode === "mobile" ? "Mobile Command" : mode === "demo" ? "Demo Environment" : mode === "simulation" ? "Simulation Engine" : mode === "access" ? "Secure Access" : mode === "carrier" ? "Carrier Onboarding" : "Tenant Fleet Command";
   const carrierNavigation = getNavigationByMode(mode, tenantSlug);
   const heroEyebrow = mode === "platform" ? "Platform Command" : mode === "authority" ? "Authority Access Layer" : mode === "external" ? "External Access Gateway" : mode === "mobile" ? "Mobile Command Interface" : mode === "access" ? "Secure Entry Portal" : mode === "carrier" ? "Carrier Onboarding" : "Tenant Command Center";
@@ -26,9 +26,6 @@ export default function AppShell({ title = SYSTEM_NAME, eyebrow = SYSTEM_TAGLINE
   const heroText = mode === "platform" ? "Provision tenants, enforce policy, and operate the platform at scale." : mode === "authority" ? "Review, audit, and validate carrier activity through secure channels." : mode === "external" ? "Collaborate with carriers through structured external access." : mode === "mobile" ? "Operate in the field with real-time data, compliance, and execution tools." : mode === "access" ? "Validate credentials and securely enter your assigned environment." : mode === "carrier" ? "Configure identity, compliance, and operational readiness before execution begins." : "Explore the scaffolded platform, pressure-test route structure, and grow each system inside a live command shell.";
   const tier = typeof window !== "undefined" ? localStorage.getItem("tier") || "tier-1" : "tier-1";
   const customFeatures = typeof window !== "undefined" ? JSON.parse(localStorage.getItem("customFeatures") || "[]") : [];
-  const activeCarrierModule = searchParams.get("module") || "regulatory";
-  const activeCarrierCommand = searchParams.get("command") || "entity";
-  const activeCarrierSection = carrierEstablishment.find((section) => section.key === activeCarrierModule) ?? carrierEstablishment[0];
 
   return (
     <div style={styles.appBg}>
@@ -46,54 +43,23 @@ export default function AppShell({ title = SYSTEM_NAME, eyebrow = SYSTEM_TAGLINE
       <div style={styles.body}>
         <aside style={styles.sidebar}>
           <div style={styles.sidebarHeader}><div style={styles.sidebarTitle}>{shellTitle}</div><div style={styles.sidebarSub}>{eyebrow}</div></div>
-          {mode === "carrier" && pathname === "/carrier" ? (
-            <div style={styles.navGroup}>
-              <div style={styles.navGroupLabel}>Establishment</div>
-              <div style={styles.navList}>
-                {carrierEstablishment.map((section) => {
-                  const isActiveSection = section.key === activeCarrierSection.key;
-                  return (
-                    <div key={section.key} style={{ display: "grid", gap: 8 }}>
-                      <Link href={`/carrier?module=${section.key}&command=${section.commands[0].key}`} style={{ ...styles.navLink, background: isActiveSection ? "linear-gradient(135deg, rgba(28,54,100,0.95) 0%, rgba(15,31,60,0.95) 100%)" : "rgba(18,29,54,0.8)", border: isActiveSection ? "1px solid rgba(126,173,255,0.4)" : "1px solid rgba(77,184,255,0.12)" }}>
-                        <span style={styles.navSignal} />
-                        <span>{section.title}</span>
-                      </Link>
-                      {isActiveSection ? (
-                        <div style={{ marginLeft: 14, display: "grid", gap: 8 }}>
-                          {section.commands.map((command) => {
-                            const isActiveCommand = command.key === activeCarrierCommand;
-                            return (
-                              <Link key={command.key} href={`/carrier?module=${section.key}&command=${command.key}`} style={{ display: "block", textDecoration: "none", padding: "10px 12px", borderRadius: 10, background: isActiveCommand ? "rgba(28,54,100,0.9)" : "rgba(7,13,24,0.85)", border: isActiveCommand ? "1px solid rgba(126,173,255,0.35)" : "1px solid rgba(110,160,255,0.18)", color: "#e8edf7", fontSize: 13 }}>
-                                {command.label}
-                              </Link>
-                            );
-                          })}
-                        </div>
-                      ) : null}
-                    </div>
-                  );
-                })}
-              </div>
-            </div>
-          ) : (
-            carrierNavigation.map((group) => {
-              const visibleItems = group.items.filter((item) => !("feature" in item) || hasFeature(tier, String(item.feature), customFeatures));
-              if (visibleItems.length === 0) return null;
-              return (
-                <div key={group.label} style={styles.navGroup}>
-                  <div style={styles.navGroupLabel}>{group.label}</div>
-                  <div style={styles.navList}>
-                    {visibleItems.map((item) => (
-                      <Link key={("href" in item ? item.href : item.path)} href={("href" in item ? item.href : item.path)} style={styles.navLink}>
-                        <span style={styles.navSignal} />
-                        <span>{item.label}</span>
-                      </Link>
-                    ))}
-                  </div>
+          {carrierNavigation.map((group) => {
+            const visibleItems = group.items.filter((item) => !("feature" in item) || hasFeature(tier, String(item.feature), customFeatures));
+            if (visibleItems.length === 0) return null;
+            return (
+              <div key={group.label} style={styles.navGroup}>
+                <div style={styles.navGroupLabel}>{group.label}</div>
+                <div style={styles.navList}>
+                  {visibleItems.map((item) => (
+                    <Link key={("href" in item ? item.href : item.path)} href={("href" in item ? item.href : item.path)} style={styles.navLink}>
+                      <span style={styles.navSignal} />
+                      <span>{item.label}</span>
+                    </Link>
+                  ))}
                 </div>
-              );
-            })
-          )}
+              </div>
+            );
+          })}
         </aside>
         <main style={styles.main}>
           <section style={styles.heroPanel}><div style={styles.heroPanelInner}><div style={styles.heroEyebrow}>{heroEyebrow}</div><div style={styles.heroHeadline}>{heroHeadline}</div><div style={styles.heroText}>{heroText}</div></div></section>
@@ -101,6 +67,15 @@ export default function AppShell({ title = SYSTEM_NAME, eyebrow = SYSTEM_TAGLINE
         </main>
       </div>
     </div>
+  );
+}
+
+
+export default function AppShell(props: AppShellProps) {
+  return (
+    <Suspense fallback={<div>Loading shell...</div>}>
+      <AppShellContent {...props} />
+    </Suspense>
   );
 }
 
@@ -120,7 +95,7 @@ const styles: Record<string, React.CSSProperties> = {
   statusLabel: { fontSize: 11, textTransform: "uppercase", letterSpacing: 1.3, color: "#a8b3c7", marginBottom: 4 },
   statusValue: { fontSize: 18, fontWeight: 700, color: "#f5f7fb" },
   body: { position: "relative", zIndex: 2, display: "flex", alignItems: "stretch", minHeight: "calc(100vh - 158px)" },
-  sidebar: { width: 290, borderRight: "1px solid rgba(77,184,255,0.16)", background: "linear-gradient(180deg, rgba(10,15,30,0.92) 0%, rgba(8,12,24,0.88) 100%)", padding: 20, backdropFilter: "blur(12px)", overflowY: "auto" },
+  sidebar: { width: 290, borderRight: "1px solid rgba(77,184,255,0.16)", background: "linear-gradient(180deg, rgba(10,15,30,0.92) 0%, rgba(8,12,24,0.88) 100%)", padding: 20, backdropFilter: "blur(12px)" },
   sidebarHeader: { marginBottom: 18, paddingBottom: 14, borderBottom: "1px solid rgba(255,43,43,0.15)" },
   sidebarTitle: { fontSize: 18, fontWeight: 800, color: "#f5f7fb", marginBottom: 6 },
   sidebarSub: { fontSize: 12, color: "#a8b3c7", lineHeight: 1.5 },

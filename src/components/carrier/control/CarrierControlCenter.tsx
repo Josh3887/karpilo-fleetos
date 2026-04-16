@@ -1,9 +1,10 @@
 "use client";
 
+import { Suspense } from "react";
 import { useSearchParams } from "next/navigation";
 import { carrierEstablishment } from "@/config/carrier/establishment";
 
-export default function CarrierControlCenter() {
+function CarrierControlCenterContent() {
   const searchParams = useSearchParams();
   const moduleParam = searchParams.get("module") ?? "regulatory";
   const commandParam = searchParams.get("command") ?? "entity";
@@ -160,3 +161,6 @@ export default function CarrierControlCenter() {
     </main>
   );
 }
+
+
+export default function CarrierControlCenter() { return (<Suspense fallback={<div>Loading carrier control center...</div>}><CarrierControlCenterContent /></Suspense>); }
