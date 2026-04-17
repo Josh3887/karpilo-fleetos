@@ -1,11 +1,12 @@
 "use client";
 
+import { Suspense } from "react";
 import { usePathname, useSearchParams } from "next/navigation";
 import AppShell from "@/components/layout/AppShell";
 import CarrierCommandRail from "@/components/layout/rails/CarrierCommandRail";
 import { carrierEstablishment } from "@/config/carrier/establishment";
 
-export default function CarrierLayout({ children }: { children: React.ReactNode }) {
+function CarrierLayoutContent({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const searchParams = useSearchParams();
 
@@ -28,5 +29,13 @@ export default function CarrierLayout({ children }: { children: React.ReactNode 
     >
       {children}
     </AppShell>
+  );
+}
+
+export default function CarrierLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <Suspense fallback={<div>Loading carrier shell...</div>}>
+      <CarrierLayoutContent>{children}</CarrierLayoutContent>
+    </Suspense>
   );
 }
