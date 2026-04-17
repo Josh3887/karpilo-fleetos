@@ -1,31 +1,37 @@
 "use client";
 
-import { Suspense } from "react";
+
 import { usePathname, useSearchParams } from "next/navigation";
-import { getNavigationByMode } from "@/config/navigation/resolver";
-
-
+import { Suspense } from "react";
 import Link from "next/link";
+import { getNavigationByMode } from "@/config/navigation/resolver";
+import { shellModeConfig } from "@/config/shell/modeConfig";
+import { carrierEstablishment } from "@/config/carrier/establishment";
 import { hasFeature } from "@/lib/config/features/hasFeature";
 import { SYSTEM_NAME, SYSTEM_TAGLINE, SYSTEM_VERSION } from "@/config/system";
 import StatusModule from "@/components/status/StatusModule";
+import CarrierCommandRail from "@/components/layout/rails/CarrierCommandRail";
 
 type AppShellProps = {
   title?: string;
   eyebrow?: string;
   children: React.ReactNode;
+  sidebarSlot?: React.ReactNode;
   tenantSlug?: string;
   mode?: "tenant" | "platform" | "authority" | "external" | "mobile" | "demo" | "simulation" | "access" | "carrier";
 };
 
-function AppShellContent({ title = SYSTEM_NAME, eyebrow = SYSTEM_TAGLINE, children, tenantSlug, mode = "tenant" }: AppShellProps) {
-  const shellTitle = mode === "platform" ? "Platform Command" : mode === "authority" ? "Authority Command" : mode === "external" ? "External Access" : mode === "mobile" ? "Mobile Command" : mode === "demo" ? "Demo Environment" : mode === "simulation" ? "Simulation Engine" : mode === "access" ? "Secure Access" : mode === "carrier" ? "Carrier Onboarding" : "Tenant Fleet Command";
+function AppShellContent({ title = SYSTEM_NAME, eyebrow = SYSTEM_TAGLINE, children, tenantSlug, mode = "tenant", sidebarSlot }: AppShellProps) {
+  const pathname = usePathname();
+  const searchParams = useSearchParams();
+
   const carrierNavigation = getNavigationByMode(mode, tenantSlug);
-  const heroEyebrow = mode === "platform" ? "Platform Command" : mode === "authority" ? "Authority Access Layer" : mode === "external" ? "External Access Gateway" : mode === "mobile" ? "Mobile Command Interface" : mode === "access" ? "Secure Entry Portal" : mode === "carrier" ? "Carrier Onboarding" : "Tenant Command Center";
-  const heroHeadline = mode === "platform" ? "Control the system behind every fleet." : mode === "authority" ? "Regulated access to carrier intelligence." : mode === "external" ? "Connected access to carrier operations." : mode === "mobile" ? "Driver-first operational interface." : mode === "access" ? "Enter the system through verified access." : mode === "carrier" ? "Build and configure your carrier foundation." : "Digital fleet operations, armored by design.";
-  const heroText = mode === "platform" ? "Provision tenants, enforce policy, and operate the platform at scale." : mode === "authority" ? "Review, audit, and validate carrier activity through secure channels." : mode === "external" ? "Collaborate with carriers through structured external access." : mode === "mobile" ? "Operate in the field with real-time data, compliance, and execution tools." : mode === "access" ? "Validate credentials and securely enter your assigned environment." : mode === "carrier" ? "Configure identity, compliance, and operational readiness before execution begins." : "Explore the scaffolded platform, pressure-test route structure, and grow each system inside a live command shell.";
+  const config = shellModeConfig[mode];
   const tier = typeof window !== "undefined" ? localStorage.getItem("tier") || "tier-1" : "tier-1";
   const customFeatures = typeof window !== "undefined" ? JSON.parse(localStorage.getItem("customFeatures") || "[]") : [];
+  const activeCarrierModule = searchParams.get("module") || "regulatory";
+  const activeCarrierCommand = searchParams.get("command") || "entity";
+  const activeCarrierSection = carrierEstablishment.find((section) => section.key === activeCarrierModule) ?? carrierEstablishment[0];
 
   return (
     <div style={styles.appBg}>
@@ -42,27 +48,37 @@ function AppShellContent({ title = SYSTEM_NAME, eyebrow = SYSTEM_TAGLINE, childr
       </header>
       <div style={styles.body}>
         <aside style={styles.sidebar}>
-          <div style={styles.sidebarHeader}><div style={styles.sidebarTitle}>{shellTitle}</div><div style={styles.sidebarSub}>{eyebrow}</div></div>
-          {carrierNavigation.map((group) => {
-            const visibleItems = group.items.filter((item) => !("feature" in item) || hasFeature(tier, String(item.feature), customFeatures));
-            if (visibleItems.length === 0) return null;
-            return (
-              <div key={group.label} style={styles.navGroup}>
-                <div style={styles.navGroupLabel}>{group.label}</div>
-                <div style={styles.navList}>
-                  {visibleItems.map((item) => (
-                    <Link key={("href" in item ? item.href : item.path)} href={("href" in item ? item.href : item.path)} style={styles.navLink}>
-                      <span style={styles.navSignal} />
-                      <span>{item.label}</span>
-                    </Link>
-                  ))}
+          <div style={styles.sidebarHeader}><div style={styles.sidebarTitle}>{config.shellTitle}</div><div style={styles.sidebarSub}>{eyebrow}</div></div>
+          {sidebarSlot ?? (
+            carrierNavigation.map((group) => {
+              const visibleItems = group.items.filter((item) =>
+                !("feature" in item) || hasFeature(tier, String(item.feature), customFeatures)
+              );
+
+              if (visibleItems.length === 0) return null;
+
+              return (
+                <div key={group.label} style={styles.navGroup}>
+                  <div style={styles.navGroupLabel}>{group.label}</div>
+                  <div style={styles.navList}>
+                    {visibleItems.map((item) => (
+                      <Link
+                        key={"href" in item ? item.href : item.path}
+                        href={"href" in item ? item.href : item.path}
+                        style={styles.navLink}
+                      >
+                        <span style={styles.navSignal} />
+                        <span>{item.label}</span>
+                      </Link>
+                    ))}
+                  </div>
                 </div>
-              </div>
-            );
-          })}
+              );
+            })
+          )}
         </aside>
         <main style={styles.main}>
-          <section style={styles.heroPanel}><div style={styles.heroPanelInner}><div style={styles.heroEyebrow}>{heroEyebrow}</div><div style={styles.heroHeadline}>{heroHeadline}</div><div style={styles.heroText}>{heroText}</div></div></section>
+          <section style={styles.heroPanel}><div style={styles.heroPanelInner}><div style={styles.heroEyebrow}>{config.heroEyebrow}</div><div style={styles.heroHeadline}>{config.heroHeadline}</div><div style={styles.heroText}>{config.heroText}</div></div></section>
           <section style={styles.contentPanel}>{children}</section>
         </main>
       </div>
@@ -78,7 +94,6 @@ export default function AppShell(props: AppShellProps) {
     </Suspense>
   );
 }
-
 const styles: Record<string, React.CSSProperties> = {
   appBg: { minHeight: "100vh", background: "radial-gradient(circle at top, rgba(31,66,140,0.22) 0%, rgba(8,12,24,1) 38%, rgba(5,8,18,1) 100%)", color: "#f5f7fb", fontFamily: "Arial, Helvetica, sans-serif", position: "relative", overflow: "hidden" },
   bgGrid: { position: "fixed", inset: 0, pointerEvents: "none", backgroundImage: "linear-gradient(rgba(77, 184, 255, 0.06) 1px, transparent 1px), linear-gradient(90deg, rgba(77, 184, 255, 0.06) 1px, transparent 1px)", backgroundSize: "28px 28px", maskImage: "linear-gradient(to bottom, rgba(0,0,0,0.75), rgba(0,0,0,0.12))" },
@@ -95,7 +110,7 @@ const styles: Record<string, React.CSSProperties> = {
   statusLabel: { fontSize: 11, textTransform: "uppercase", letterSpacing: 1.3, color: "#a8b3c7", marginBottom: 4 },
   statusValue: { fontSize: 18, fontWeight: 700, color: "#f5f7fb" },
   body: { position: "relative", zIndex: 2, display: "flex", alignItems: "stretch", minHeight: "calc(100vh - 158px)" },
-  sidebar: { width: 290, borderRight: "1px solid rgba(77,184,255,0.16)", background: "linear-gradient(180deg, rgba(10,15,30,0.92) 0%, rgba(8,12,24,0.88) 100%)", padding: 20, backdropFilter: "blur(12px)" },
+  sidebar: { width: 290, borderRight: "1px solid rgba(77,184,255,0.16)", background: "linear-gradient(180deg, rgba(10,15,30,0.92) 0%, rgba(8,12,24,0.88) 100%)", padding: 20, backdropFilter: "blur(12px)", overflowY: "auto" },
   sidebarHeader: { marginBottom: 18, paddingBottom: 14, borderBottom: "1px solid rgba(255,43,43,0.15)" },
   sidebarTitle: { fontSize: 18, fontWeight: 800, color: "#f5f7fb", marginBottom: 6 },
   sidebarSub: { fontSize: 12, color: "#a8b3c7", lineHeight: 1.5 },
