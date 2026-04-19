@@ -3,7 +3,7 @@ import { getNavigationByMode } from "@/config/navigation/resolver";
 
 import Link from "next/link";
 import { hasFeature } from "@/lib/config/features/hasFeature";
-import { SYSTEM_NAME, SYSTEM_TAGLINE, SYSTEM_VERSION } from "@/config/system";
+import { SYSTEM_NAME, SYSTEM_TAGLINE, BUILD_VERSION.label } from "@/config/system";
 import StatusModule from "@/components/status/StatusModule";
 
 type AppShellProps = {
@@ -30,7 +30,6 @@ export default function AppShell({ title = SYSTEM_NAME, eyebrow = SYSTEM_TAGLINE
       <div style={styles.bgGlowRed} />
       <header style={styles.header}>
         <div>
-          <div style={styles.brandTopRow}><span style={styles.versionBadge}>{SYSTEM_VERSION}</span></div>
           <h1 style={styles.brandTitle}>{title}</h1>
           <p style={styles.brandTagline}>Fleet intelligence — <span style={styles.brandTaglineRed}>built on the road.</span></p>
         </div>
@@ -73,7 +72,6 @@ const styles: Record<string, React.CSSProperties> = {
   bgGlowRed: { position: "fixed", width: 460, height: 460, top: 10, right: -80, borderRadius: "50%", background: "radial-gradient(circle, rgba(255,43,43,0.16) 0%, rgba(255,43,43,0) 72%)", pointerEvents: "none", filter: "blur(20px)" },
   header: { position: "relative", zIndex: 2, display: "flex", justifyContent: "space-between", alignItems: "flex-start", gap: 24, padding: "28px 32px 18px", borderBottom: "1px solid rgba(77,184,255,0.16)", background: "linear-gradient(180deg, rgba(8,12,24,0.9) 0%, rgba(8,12,24,0.64) 100%)", backdropFilter: "blur(10px)" },
   brandTopRow: { display: "flex", alignItems: "center", gap: 12, marginBottom: 8 },
-  versionBadge: { display: "inline-flex", alignItems: "center", padding: "6px 12px", borderRadius: 999, fontSize: 12, letterSpacing: 1.2, fontWeight: 700, color: "#fff", background: "linear-gradient(135deg, rgba(110,0,0,0.95) 0%, rgba(190,20,20,0.95) 100%)", border: "1px solid rgba(255,43,43,0.45)", boxShadow: "0 0 24px rgba(255,43,43,0.18)" },
   brandTitle: { margin: 0, fontSize: 52, lineHeight: 0.95, fontWeight: 900, letterSpacing: -2, background: "linear-gradient(180deg, #ffffff 0%, #dfe6f7 48%, #8f98ad 100%)", WebkitBackgroundClip: "text", WebkitTextFillColor: "transparent" },
   brandTagline: { margin: "10px 0 0", fontSize: 18, fontStyle: "italic", color: "#f5f7fb", letterSpacing: 0.3 },
   brandTaglineRed: { color: "#ff2b2b" },

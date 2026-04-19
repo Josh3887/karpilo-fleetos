@@ -55,12 +55,6 @@ function AppShellContent({
 
           <h1 style={styles.brandTitle}>{title}</h1>
 
-          <div style={styles.versionMetaRow}>
-            <span style={styles.versionMetaText}>{BUILD_VERSION.gitBranch}</span>
-            <span style={styles.versionMetaDivider}>•</span>
-            <span style={styles.versionMetaText}>{BUILD_VERSION.gitCommit}</span>
-          </div>
-
           <p style={styles.brandTagline}>
             Fleet intelligence — <span style={styles.brandTaglineRed}>built on the road.</span>
           </p>
@@ -217,23 +211,6 @@ const styles: Record<string, React.CSSProperties> = {
     background: "linear-gradient(180deg, #ffffff 0%, #dfe6f7 48%, #8f98ad 100%)",
     WebkitBackgroundClip: "text",
     WebkitTextFillColor: "transparent",
-  },
-  versionMetaRow: {
-    display: "flex",
-    alignItems: "center",
-    gap: 8,
-    marginTop: 10,
-  },
-  versionMetaText: {
-    fontSize: 12,
-    letterSpacing: 1.1,
-    textTransform: "uppercase",
-    color: "#7ef9ff",
-    fontWeight: 700,
-  },
-  versionMetaDivider: {
-    fontSize: 12,
-    color: "rgba(255,255,255,0.35)",
   },
   brandTagline: {
     margin: "10px 0 0",
