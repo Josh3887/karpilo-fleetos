@@ -10,6 +10,7 @@ import { hasFeature } from "@/lib/config/features/hasFeature";
 import { SYSTEM_NAME, SYSTEM_TAGLINE } from "@/config/system";
 import { BUILD_VERSION } from "@/config/version.generated";
 import StatusModule from "@/components/status/StatusModule";
+import { resolveSystemContext } from "@/lib/system/resolveSystemContext";
 
 type AppShellProps = {
   title?: string;
@@ -17,7 +18,16 @@ type AppShellProps = {
   children: React.ReactNode;
   sidebarSlot?: React.ReactNode;
   tenantSlug?: string;
-  mode?: "tenant" | "platform" | "authority" | "external" | "mobile" | "demo" | "simulation" | "access" | "carrier";
+  mode?:
+    | "tenant"
+    | "platform"
+    | "authority"
+    | "external"
+    | "mobile"
+    | "demo"
+    | "simulation"
+    | "access"
+    | "carrier";
 };
 
 function AppShellContent({
@@ -29,17 +39,29 @@ function AppShellContent({
   sidebarSlot,
 }: AppShellProps) {
   const pathname = usePathname();
+  const systemContext = resolveSystemContext(pathname || "/");
+
+  if (typeof window !== "undefined") {
+    console.debug("[FleetOS:SystemContext]", pathname, systemContext);
+  }
   const searchParams = useSearchParams();
 
   const carrierNavigation = getNavigationByMode(mode, tenantSlug);
   const config = shellModeConfig[mode];
-  const tier = typeof window !== "undefined" ? localStorage.getItem("tier") || "tier-1" : "tier-1";
+  const tier =
+    typeof window !== "undefined"
+      ? localStorage.getItem("tier") || "tier-1"
+      : "tier-1";
   const customFeatures =
-    typeof window !== "undefined" ? JSON.parse(localStorage.getItem("customFeatures") || "[]") : [];
+    typeof window !== "undefined"
+      ? JSON.parse(localStorage.getItem("customFeatures") || "[]")
+      : [];
   const activeCarrierModule = searchParams.get("module") || "regulatory";
   const activeCarrierCommand = searchParams.get("command") || "entity";
   const activeCarrierSection =
-    carrierEstablishment.find((section) => section.key === activeCarrierModule) ?? carrierEstablishment[0];
+    carrierEstablishment.find(
+      (section) => section.key === activeCarrierModule,
+    ) ?? carrierEstablishment[0];
 
   return (
     <div style={styles.appBg}>
@@ -56,7 +78,8 @@ function AppShellContent({
           <h1 style={styles.brandTitle}>{title}</h1>
 
           <p style={styles.brandTagline}>
-            Fleet intelligence — <span style={styles.brandTaglineRed}>built on the road.</span>
+            Fleet intelligence —{" "}
+            <span style={styles.brandTaglineRed}>built on the road.</span>
           </p>
         </div>
 
@@ -73,14 +96,20 @@ function AppShellContent({
       <div style={styles.body}>
         <aside style={styles.sidebar}>
           <div style={styles.sidebarHeader}>
-            <div style={styles.sidebarTitle}>{config.shellTitle}</div>
+            <div style={styles.sidebarTitle}>
+              {systemContext.domain !== "unknown"
+                ? `${config.shellTitle} · ${systemContext.domain.toUpperCase()}`
+                : config.shellTitle}
+            </div>
             <div style={styles.sidebarSub}>{eyebrow}</div>
           </div>
 
           {sidebarSlot ??
             carrierNavigation.map((group) => {
               const visibleItems = group.items.filter(
-                (item) => !("feature" in item) || hasFeature(tier, String(item.feature), customFeatures)
+                (item) =>
+                  !("feature" in item) ||
+                  hasFeature(tier, String(item.feature), customFeatures),
               );
 
               if (visibleItems.length === 0) return null;
@@ -92,7 +121,7 @@ function AppShellContent({
                   <div style={styles.navList}>
                     {visibleItems.map((item) => (
                       <Link
-                        key={"href" in item ? item.href : item.path}
+                        key={`${group.label}-${item.label}-${"href" in item ? item.href : item.path}`}
                         href={"href" in item ? item.href : item.path}
                         style={styles.navLink}
                       >
@@ -156,7 +185,8 @@ const styles: Record<string, React.CSSProperties> = {
     top: -120,
     left: "28%",
     borderRadius: "50%",
-    background: "radial-gradient(circle, rgba(77,184,255,0.18) 0%, rgba(77,184,255,0) 70%)",
+    background:
+      "radial-gradient(circle, rgba(77,184,255,0.18) 0%, rgba(77,184,255,0) 70%)",
     pointerEvents: "none",
     filter: "blur(18px)",
   },
@@ -167,7 +197,8 @@ const styles: Record<string, React.CSSProperties> = {
     top: 10,
     right: -80,
     borderRadius: "50%",
-    background: "radial-gradient(circle, rgba(255,43,43,0.16) 0%, rgba(255,43,43,0) 72%)",
+    background:
+      "radial-gradient(circle, rgba(255,43,43,0.16) 0%, rgba(255,43,43,0) 72%)",
     pointerEvents: "none",
     filter: "blur(20px)",
   },
@@ -180,7 +211,8 @@ const styles: Record<string, React.CSSProperties> = {
     gap: 24,
     padding: "28px 32px 18px",
     borderBottom: "1px solid rgba(77,184,255,0.16)",
-    background: "linear-gradient(180deg, rgba(8,12,24,0.9) 0%, rgba(8,12,24,0.64) 100%)",
+    background:
+      "linear-gradient(180deg, rgba(8,12,24,0.9) 0%, rgba(8,12,24,0.64) 100%)",
     backdropFilter: "blur(10px)",
   },
   brandTopRow: {
@@ -198,7 +230,8 @@ const styles: Record<string, React.CSSProperties> = {
     letterSpacing: 1.2,
     fontWeight: 700,
     color: "#fff",
-    background: "linear-gradient(135deg, rgba(110,0,0,0.95) 0%, rgba(190,20,20,0.95) 100%)",
+    background:
+      "linear-gradient(135deg, rgba(110,0,0,0.95) 0%, rgba(190,20,20,0.95) 100%)",
     border: "1px solid rgba(255,43,43,0.45)",
     boxShadow: "0 0 24px rgba(255,43,43,0.18)",
   },
@@ -208,7 +241,8 @@ const styles: Record<string, React.CSSProperties> = {
     lineHeight: 0.95,
     fontWeight: 900,
     letterSpacing: -2,
-    background: "linear-gradient(180deg, #ffffff 0%, #dfe6f7 48%, #8f98ad 100%)",
+    background:
+      "linear-gradient(180deg, #ffffff 0%, #dfe6f7 48%, #8f98ad 100%)",
     WebkitBackgroundClip: "text",
     WebkitTextFillColor: "transparent",
   },
@@ -232,7 +266,8 @@ const styles: Record<string, React.CSSProperties> = {
     borderRadius: 14,
     background: "rgba(11,16,32,0.72)",
     border: "1px solid rgba(77,184,255,0.22)",
-    boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.03), 0 0 18px rgba(77,184,255,0.08)",
+    boxShadow:
+      "inset 0 0 0 1px rgba(255,255,255,0.03), 0 0 18px rgba(77,184,255,0.08)",
   },
   statusLabel: {
     fontSize: 11,
@@ -256,7 +291,8 @@ const styles: Record<string, React.CSSProperties> = {
   sidebar: {
     width: 290,
     borderRight: "1px solid rgba(77,184,255,0.16)",
-    background: "linear-gradient(180deg, rgba(10,15,30,0.92) 0%, rgba(8,12,24,0.88) 100%)",
+    background:
+      "linear-gradient(180deg, rgba(10,15,30,0.92) 0%, rgba(8,12,24,0.88) 100%)",
     padding: 20,
     backdropFilter: "blur(12px)",
     overflowY: "auto",
@@ -323,7 +359,8 @@ const styles: Record<string, React.CSSProperties> = {
   heroPanelInner: {
     borderRadius: 21,
     padding: "22px 24px",
-    background: "linear-gradient(180deg, rgba(9,14,29,0.95) 0%, rgba(12,18,34,0.92) 100%)",
+    background:
+      "linear-gradient(180deg, rgba(9,14,29,0.95) 0%, rgba(12,18,34,0.92) 100%)",
   },
   heroEyebrow: {
     fontSize: 11,
@@ -338,7 +375,8 @@ const styles: Record<string, React.CSSProperties> = {
     fontWeight: 900,
     lineHeight: 1.1,
     marginBottom: 8,
-    background: "linear-gradient(180deg, #ffffff 0%, #dfe6f7 48%, #8f98ad 100%)",
+    background:
+      "linear-gradient(180deg, #ffffff 0%, #dfe6f7 48%, #8f98ad 100%)",
     WebkitBackgroundClip: "text",
     WebkitTextFillColor: "transparent",
   },
@@ -354,7 +392,8 @@ const styles: Record<string, React.CSSProperties> = {
     padding: 24,
     background: "rgba(11,16,32,0.76)",
     border: "1px solid rgba(77,184,255,0.18)",
-    boxShadow: "inset 0 0 0 1px rgba(255,255,255,0.025), 0 0 26px rgba(77,184,255,0.05)",
+    boxShadow:
+      "inset 0 0 0 1px rgba(255,255,255,0.025), 0 0 26px rgba(77,184,255,0.05)",
     backdropFilter: "blur(12px)",
   },
 };

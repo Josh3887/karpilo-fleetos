@@ -1,0 +1,11 @@
+access       1
+api-docs     1
+authority    37
+carrier      90
+demo         7
+external     13
+legal        1
+licensing    1
+mobile       64
+platform     80
+simulation   1

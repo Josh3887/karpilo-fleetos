@@ -1,0 +1,10 @@
+src/analytics
+src/analytics/anomaly-detection
+src/analytics/dashboards
+src/analytics/events
+src/analytics/exports
+src/analytics/kpi
+src/analytics/metrics
+src/analytics/scheduled-reports
+src/analytics/telemetry
+src/analytics/tracing

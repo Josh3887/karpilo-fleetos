@@ -1,0 +1,1942 @@
+src
+├── analytics
+│   ├── anomaly-detection
+│   ├── dashboards
+│   ├── events
+│   ├── exports
+│   ├── kpi
+│   ├── metrics
+│   ├── scheduled-reports
+│   ├── telemetry
+│   └── tracing
+├── app
+│   ├── access
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   ├── api
+│   │   ├── access
+│   │   │   └── validate
+│   │   │       └── route.ts
+│   │   ├── access-map
+│   │   │   └── route.ts
+│   │   ├── ai
+│   │   │   └── route.ts
+│   │   ├── auth
+│   │   │   └── route.ts
+│   │   ├── carrier
+│   │   │   └── [tenantSlug]
+│   │   │       └── leased-fleet
+│   │   │           └── access-keys
+│   │   │               ├── create
+│   │   │               │   └── route.ts
+│   │   │               ├── revoke
+│   │   │               │   └── route.ts
+│   │   │               └── validate
+│   │   │                   └── route.ts
+│   │   ├── contracts
+│   │   │   └── route.ts
+│   │   ├── delivery-logs
+│   │   │   └── route.ts
+│   │   ├── event-registry
+│   │   │   └── route.ts
+│   │   ├── external-platforms
+│   │   │   └── route.ts
+│   │   ├── government
+│   │   │   └── route.ts
+│   │   ├── insurance
+│   │   │   └── route.ts
+│   │   ├── integrations
+│   │   ├── key-rotation
+│   │   │   └── route.ts
+│   │   ├── law-enforcement
+│   │   │   └── route.ts
+│   │   ├── leased-fleet
+│   │   │   ├── access-keys
+│   │   │   ├── dispatch
+│   │   │   ├── fleets
+│   │   │   ├── inheritance
+│   │   │   ├── loads
+│   │   │   │   └── route.ts
+│   │   │   ├── permissions
+│   │   │   ├── settlements
+│   │   │   └── users
+│   │   ├── mobile
+│   │   │   ├── _utils
+│   │   │   └── driver
+│   │   │       ├── alerts
+│   │   │       ├── auth
+│   │   │       ├── bol
+│   │   │       ├── compliance
+│   │   │       ├── dispatch
+│   │   │       ├── documents
+│   │   │       ├── eld
+│   │   │       │   ├── certification
+│   │   │       │   ├── events
+│   │   │       │   ├── logs
+│   │   │       │   ├── status
+│   │   │       │   ├── sync
+│   │   │       │   └── violations
+│   │   │       ├── events
+│   │   │       ├── financials
+│   │   │       ├── fuel
+│   │   │       ├── health
+│   │   │       ├── incidents
+│   │   │       ├── loads
+│   │   │       ├── media
+│   │   │       ├── notifications
+│   │   │       ├── profile
+│   │   │       ├── service
+│   │   │       ├── session
+│   │   │       ├── sync
+│   │   │       ├── tracking
+│   │   │       └── workforce
+│   │   ├── participant
+│   │   │   └── route.ts
+│   │   ├── payload-validation
+│   │   │   └── route.ts
+│   │   ├── platform
+│   │   │   └── control
+│   │   │       ├── access-keys
+│   │   │       │   ├── revoke
+│   │   │       │   │   └── route.ts
+│   │   │       │   └── route.ts
+│   │   │       ├── provisioning
+│   │   │       ├── subscriptions
+│   │   │       └── tenants
+│   │   ├── rate-limits
+│   │   │   └── route.ts
+│   │   ├── sandbox
+│   │   │   └── route.ts
+│   │   ├── schemas
+│   │   │   └── route.ts
+│   │   ├── service-request
+│   │   │   └── route.ts
+│   │   ├── system
+│   │   │   ├── alerts
+│   │   │   ├── automation
+│   │   │   ├── compliance
+│   │   │   ├── config
+│   │   │   ├── events
+│   │   │   ├── financials
+│   │   │   ├── loads
+│   │   │   ├── media
+│   │   │   ├── notifications
+│   │   │   ├── observability
+│   │   │   ├── operations
+│   │   │   ├── security
+│   │   │   └── simulation
+│   │   └── tenant
+│   │       └── route.ts
+│   ├── api-docs
+│   │   └── page.tsx
+│   ├── authority
+│   │   ├── government
+│   │   │   ├── agency-access
+│   │   │   │   └── page.tsx
+│   │   │   ├── audits
+│   │   │   │   └── page.tsx
+│   │   │   ├── compliance-review
+│   │   │   │   └── page.tsx
+│   │   │   ├── hazmat
+│   │   │   │   └── page.tsx
+│   │   │   ├── home
+│   │   │   │   └── page.tsx
+│   │   │   ├── inspections
+│   │   │   │   └── page.tsx
+│   │   │   ├── permits-authority
+│   │   │   │   └── page.tsx
+│   │   │   ├── regulatory-exchange
+│   │   │   │   └── page.tsx
+│   │   │   ├── safety-events
+│   │   │   │   └── page.tsx
+│   │   │   ├── submissions
+│   │   │   │   └── page.tsx
+│   │   │   ├── tax-exchange
+│   │   │   │   └── page.tsx
+│   │   │   └── page.tsx
+│   │   ├── insurance
+│   │   │   ├── access
+│   │   │   │   └── page.tsx
+│   │   │   ├── assigned-cases
+│   │   │   │   └── page.tsx
+│   │   │   ├── audit-access
+│   │   │   │   └── page.tsx
+│   │   │   ├── cargo-claims
+│   │   │   │   └── page.tsx
+│   │   │   ├── claims
+│   │   │   │   └── page.tsx
+│   │   │   ├── damage-evidence
+│   │   │   │   └── page.tsx
+│   │   │   ├── home
+│   │   │   │   └── page.tsx
+│   │   │   ├── liability
+│   │   │   │   └── page.tsx
+│   │   │   ├── policies
+│   │   │   │   └── page.tsx
+│   │   │   ├── repair-estimates
+│   │   │   │   └── page.tsx
+│   │   │   ├── requests
+│   │   │   │   └── page.tsx
+│   │   │   ├── settlements
+│   │   │   │   └── page.tsx
+│   │   │   └── page.tsx
+│   │   ├── law-enforcement
+│   │   │   ├── access
+│   │   │   │   └── page.tsx
+│   │   │   ├── accident-cases
+│   │   │   │   └── page.tsx
+│   │   │   ├── audit-access
+│   │   │   │   └── page.tsx
+│   │   │   ├── criminal-cases
+│   │   │   │   └── page.tsx
+│   │   │   ├── evidence
+│   │   │   │   └── page.tsx
+│   │   │   ├── home
+│   │   │   │   └── page.tsx
+│   │   │   ├── inspections
+│   │   │   │   └── page.tsx
+│   │   │   ├── police-reports
+│   │   │   │   └── page.tsx
+│   │   │   ├── requests
+│   │   │   │   └── page.tsx
+│   │   │   ├── violations
+│   │   │   │   └── page.tsx
+│   │   │   └── page.tsx
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   ├── carrier
+│   │   ├── [tenantSlug]
+│   │   │   ├── admin
+│   │   │   │   ├── activity
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── alerts
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── analytics
+│   │   │   │   │   ├── activity
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── driver-scoring
+│   │   │   │   ├── audit
+│   │   │   │   │   └── global
+│   │   │   │   ├── bol
+│   │   │   │   │   ├── approvals
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── downloads
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── drafts
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── packets
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── published
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── reissued
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── review
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── uploads
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── voided
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── brokerage
+│   │   │   │   │   ├── external
+│   │   │   │   │   │   ├── broker-feed
+│   │   │   │   │   │   ├── conversion
+│   │   │   │   │   │   ├── documents
+│   │   │   │   │   │   ├── exceptions
+│   │   │   │   │   │   ├── intake
+│   │   │   │   │   │   ├── rate-confirmations
+│   │   │   │   │   │   └── tender-review
+│   │   │   │   │   └── internal
+│   │   │   │   │       ├── awards
+│   │   │   │   │       ├── coverage
+│   │   │   │   │       ├── customers
+│   │   │   │   │       ├── invoicing
+│   │   │   │   │       ├── margins
+│   │   │   │   │       ├── quotes
+│   │   │   │   │       ├── shippers
+│   │   │   │   │       └── tenders
+│   │   │   │   ├── communication
+│   │   │   │   │   ├── log
+│   │   │   │   │   └── media
+│   │   │   │   │       ├── alerts-feed
+│   │   │   │   │       ├── archive
+│   │   │   │   │       ├── company-updates
+│   │   │   │   │       ├── driver-announcements
+│   │   │   │   │       ├── featured
+│   │   │   │   │       ├── news
+│   │   │   │   │       ├── podcasts
+│   │   │   │   │       ├── safety-bulletins
+│   │   │   │   │       ├── training-content
+│   │   │   │   │       └── page.tsx
+│   │   │   │   ├── compliance
+│   │   │   │   │   ├── dot
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── fmcsa
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── policies
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── policy-engine
+│   │   │   │   │   ├── procedures
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── safety
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── dashboard
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── documents
+│   │   │   │   │   ├── exports
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── library
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── reports
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── templates
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── uploads
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── drivers
+│   │   │   │   │   ├── directory
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── documents
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── notes
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── onboarding
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── permissions
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── profiles
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── equipment
+│   │   │   │   │   ├── acquisition
+│   │   │   │   │   │   ├── approvals
+│   │   │   │   │   │   ├── dealers
+│   │   │   │   │   │   ├── financing
+│   │   │   │   │   │   ├── lease-evals
+│   │   │   │   │   │   ├── onboarding
+│   │   │   │   │   │   ├── pipeline
+│   │   │   │   │   │   ├── quotes
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── driver-commerce
+│   │   │   │   │   │   ├── agreements
+│   │   │   │   │   │   ├── buyout
+│   │   │   │   │   │   ├── defaults
+│   │   │   │   │   │   ├── escrow
+│   │   │   │   │   │   ├── lease
+│   │   │   │   │   │   ├── lease-purchase
+│   │   │   │   │   │   ├── offers
+│   │   │   │   │   │   ├── payments
+│   │   │   │   │   │   ├── purchase
+│   │   │   │   │   │   ├── returns
+│   │   │   │   │   │   └── transfers
+│   │   │   │   │   ├── fleet
+│   │   │   │   │   │   ├── assignments
+│   │   │   │   │   │   ├── defects
+│   │   │   │   │   │   ├── inspections
+│   │   │   │   │   │   ├── maintenance
+│   │   │   │   │   │   ├── trailers
+│   │   │   │   │   │   └── units
+│   │   │   │   │   ├── lifecycle
+│   │   │   │   │   ├── maintenance
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── sales
+│   │   │   │   │   │   ├── aging-equipment
+│   │   │   │   │   │   ├── buyers
+│   │   │   │   │   │   ├── disposition
+│   │   │   │   │   │   ├── listings
+│   │   │   │   │   │   ├── offers
+│   │   │   │   │   │   ├── transfers
+│   │   │   │   │   │   ├── valuations
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── page.tsx
+│   │   │   │   │   └── page.tsx\012
+│   │   │   │   ├── financials
+│   │   │   │   │   ├── accounting
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── cash-flow
+│   │   │   │   │   │   ├── gap-analysis
+│   │   │   │   │   │   ├── projected-inflow
+│   │   │   │   │   │   └── projected-outflow
+│   │   │   │   │   ├── driver-benefits
+│   │   │   │   │   │   ├── bonuses
+│   │   │   │   │   │   ├── compliance
+│   │   │   │   │   │   ├── cost-allocation
+│   │   │   │   │   │   ├── dental
+│   │   │   │   │   │   ├── documents
+│   │   │   │   │   │   ├── eligibility
+│   │   │   │   │   │   ├── employee-deductions
+│   │   │   │   │   │   ├── employer-contributions
+│   │   │   │   │   │   ├── enrollments
+│   │   │   │   │   │   ├── health
+│   │   │   │   │   │   ├── incentives
+│   │   │   │   │   │   ├── insurance
+│   │   │   │   │   │   │   ├── accident
+│   │   │   │   │   │   │   ├── disability
+│   │   │   │   │   │   │   └── life
+│   │   │   │   │   │   ├── plans
+│   │   │   │   │   │   ├── reimbursements
+│   │   │   │   │   │   ├── retirement
+│   │   │   │   │   │   ├── stipends
+│   │   │   │   │   │   ├── time-off
+│   │   │   │   │   │   │   ├── pto
+│   │   │   │   │   │   │   ├── sick
+│   │   │   │   │   │   │   └── vacation
+│   │   │   │   │   │   └── vision
+│   │   │   │   │   ├── overhead
+│   │   │   │   │   │   ├── allocations
+│   │   │   │   │   │   ├── categories
+│   │   │   │   │   │   ├── cost-centers
+│   │   │   │   │   │   ├── facilities
+│   │   │   │   │   │   ├── fixed-costs
+│   │   │   │   │   │   ├── insurance-overhead
+│   │   │   │   │   │   ├── per-driver
+│   │   │   │   │   │   ├── per-load
+│   │   │   │   │   │   ├── per-truck
+│   │   │   │   │   │   ├── recurring
+│   │   │   │   │   │   ├── subscriptions
+│   │   │   │   │   │   ├── utilities
+│   │   │   │   │   │   └── variable-costs
+│   │   │   │   │   ├── payables
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── payroll
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── receivables
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── settlements
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── tax
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── incidents
+│   │   │   │   │   ├── accidents
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── criminal
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── osd
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── leased-fleet
+│   │   │   │   │   ├── access-keys
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── communications
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── compliance
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── dispatch
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── documents
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── drivers
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── equipment
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── fleets
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── inheritance
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── loads
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── onboarding
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── overview
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── permissions
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── reporting
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── settlements
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── users
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── operations
+│   │   │   │   │   ├── dispatch
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── dispatch-board
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── event-log
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── exceptions
+│   │   │   │   │   ├── fuel
+│   │   │   │   │   │   ├── analytics
+│   │   │   │   │   │   ├── cards
+│   │   │   │   │   │   ├── optimization
+│   │   │   │   │   │   ├── pricing
+│   │   │   │   │   │   ├── providers
+│   │   │   │   │   │   ├── transactions
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── insurance
+│   │   │   │   │   ├── load-lifecycle
+│   │   │   │   │   ├── loads
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── media-intel
+│   │   │   │   │   │   ├── ai-analysis
+│   │   │   │   │   │   ├── alerts
+│   │   │   │   │   │   ├── capture
+│   │   │   │   │   │   │   ├── audio
+│   │   │   │   │   │   │   ├── images
+│   │   │   │   │   │   │   ├── live-stream
+│   │   │   │   │   │   │   ├── screen-recordings
+│   │   │   │   │   │   │   └── video
+│   │   │   │   │   │   ├── coaching
+│   │   │   │   │   │   ├── compliance
+│   │   │   │   │   │   ├── detections
+│   │   │   │   │   │   ├── driver-feedback
+│   │   │   │   │   │   ├── events
+│   │   │   │   │   │   ├── safety
+│   │   │   │   │   │   ├── scoring-inputs
+│   │   │   │   │   │   ├── tagging
+│   │   │   │   │   │   ├── timeline
+│   │   │   │   │   │   ├── transcription
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── readiness
+│   │   │   │   │   ├── revenue-recovery
+│   │   │   │   │   │   ├── accessorials
+│   │   │   │   │   │   ├── detention
+│   │   │   │   │   │   ├── layover
+│   │   │   │   │   │   └── tonu
+│   │   │   │   │   ├── risk-routing
+│   │   │   │   │   ├── tracking
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── trips
+│   │   │   │   │       └── page.tsx
+│   │   │   │   ├── registry
+│   │   │   │   │   ├── contracts
+│   │   │   │   │   ├── customers
+│   │   │   │   │   ├── drivers
+│   │   │   │   │   ├── equipment
+│   │   │   │   │   └── vendors
+│   │   │   │   ├── service
+│   │   │   │   │   ├── requests
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── work-orders
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── system
+│   │   │   │   │   ├── alerts
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── notifications
+│   │   │   │   ├── layout.tsx
+│   │   │   │   └── page.tsx
+│   │   │   ├── leased-fleet
+│   │   │   │   └── [leasedFleetSlug]
+│   │   │   │       ├── communications
+│   │   │   │       │   └── page.tsx
+│   │   │   │       ├── dispatch
+│   │   │   │       │   └── page.tsx
+│   │   │   │       ├── documents
+│   │   │   │       │   └── page.tsx
+│   │   │   │       ├── drivers
+│   │   │   │       │   └── page.tsx
+│   │   │   │       ├── equipment
+│   │   │   │       │   └── page.tsx
+│   │   │   │       ├── loads
+│   │   │   │       │   └── page.tsx
+│   │   │   │       ├── settlements
+│   │   │   │       │   └── page.tsx
+│   │   │   │       ├── layout.tsx
+│   │   │   │       └── page.tsx
+│   │   │   ├── leased-fleet-access
+│   │   │   │   └── page.tsx
+│   │   │   ├── layout.tsx
+│   │   │   └── page.tsx
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   ├── demo
+│   │   ├── custom
+│   │   │   └── page.tsx
+│   │   ├── tier-1
+│   │   │   └── page.tsx
+│   │   ├── tier-2
+│   │   │   └── page.tsx
+│   │   ├── tier-3
+│   │   │   └── page.tsx
+│   │   ├── tier-4
+│   │   │   └── page.tsx
+│   │   ├── tier-5
+│   │   │   └── page.tsx
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   ├── external
+│   │   ├── participant
+│   │   │   ├── access
+│   │   │   │   └── page.tsx
+│   │   │   ├── bol
+│   │   │   │   └── page.tsx
+│   │   │   ├── communication
+│   │   │   │   └── page.tsx
+│   │   │   ├── documents
+│   │   │   │   └── page.tsx
+│   │   │   ├── home
+│   │   │   │   └── page.tsx
+│   │   │   ├── issues
+│   │   │   │   └── page.tsx
+│   │   │   ├── pod
+│   │   │   │   └── page.tsx
+│   │   │   ├── receipts
+│   │   │   │   └── page.tsx
+│   │   │   ├── shipments
+│   │   │   │   └── page.tsx
+│   │   │   ├── support
+│   │   │   │   └── page.tsx
+│   │   │   ├── tracking
+│   │   │   │   └── page.tsx
+│   │   │   └── page.tsx
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   ├── legal
+│   │   └── page.tsx
+│   ├── licensing
+│   │   └── page.tsx
+│   ├── mobile
+│   │   ├── app
+│   │   │   ├── driver
+│   │   │   │   ├── bol
+│   │   │   │   │   ├── active
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── attachments
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── delivery
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── fallback
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── pickup
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── signatures
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── communication
+│   │   │   │   │   ├── alerts
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── dispatch-comms
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── compliance
+│   │   │   │   │   ├── active-load
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── alerts
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── authority
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── cab-card
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── emergency
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── hazmat
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── inspections
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── insurance
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── logs
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── permits
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── placards
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── routing
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── violations
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── dashboard
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── dispatch
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── eld
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── equipment
+│   │   │   │   │   ├── assigned-unit
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── defects
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── inspections
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── maintenance
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── service-status
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── failed-sync
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── financial-lite
+│   │   │   │   │   ├── expenses
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── fuel
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── settlements
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── incidents
+│   │   │   │   │   ├── accidents
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── criminal
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── evidence
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── osd
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── loads
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── local-drafts
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── media
+│   │   │   │   │   ├── feed
+│   │   │   │   │   ├── news
+│   │   │   │   │   ├── performance
+│   │   │   │   │   └── podcasts
+│   │   │   │   ├── navigation
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── offline
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── pending-sync
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── profile
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── receipts-pending
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── recovery
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── retry
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── service
+│   │   │   │   │   ├── history
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── request
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── support
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── tracking
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── trips
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── workforce
+│   │   │   │   │   ├── benefits
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── time-off
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── layout.tsx
+│   │   │   │   └── page.tsx
+│   │   │   └── page.tsx
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   ├── platform
+│   │   ├── (control)
+│   │   │   ├── compliance
+│   │   │   │   └── page.tsx
+│   │   │   ├── support
+│   │   │   │   └── page.tsx
+│   │   │   ├── system
+│   │   │   │   └── page.tsx
+│   │   │   └── users
+│   │   │       └── page.tsx\012
+│   │   ├── automation
+│   │   │   ├── actions
+│   │   │   │   └── page.tsx
+│   │   │   ├── logs
+│   │   │   │   └── page.tsx
+│   │   │   ├── rules
+│   │   │   │   └── page.tsx
+│   │   │   ├── simulator
+│   │   │   │   └── page.tsx
+│   │   │   ├── triggers
+│   │   │   │   └── page.tsx
+│   │   │   └── page.tsx
+│   │   ├── billing
+│   │   │   └── page.tsx
+│   │   ├── branding
+│   │   │   └── page.tsx
+│   │   ├── command-center
+│   │   │   ├── activity
+│   │   │   │   └── page.tsx
+│   │   │   ├── pinned-entities
+│   │   │   │   └── page.tsx
+│   │   │   ├── quick-actions
+│   │   │   │   └── page.tsx
+│   │   │   ├── recent-activity
+│   │   │   │   └── page.tsx
+│   │   │   ├── search
+│   │   │   │   └── page.tsx
+│   │   │   ├── status
+│   │   │   │   └── page.tsx
+│   │   │   └── page.tsx
+│   │   ├── control
+│   │   │   ├── access-keys
+│   │   │   │   └── page.tsx
+│   │   │   ├── feature-flags
+│   │   │   │   └── page.tsx
+│   │   │   ├── logs
+│   │   │   │   └── page.tsx
+│   │   │   ├── provisioning
+│   │   │   │   └── page.tsx
+│   │   │   ├── subscriptions
+│   │   │   │   └── page.tsx
+│   │   │   └── tenants
+│   │   │       └── page.tsx
+│   │   ├── health
+│   │   │   └── page.tsx
+│   │   ├── integrations
+│   │   │   └── page.tsx
+│   │   ├── modules
+│   │   │   └── page.tsx
+│   │   ├── notifications
+│   │   │   ├── alert-rules
+│   │   │   │   └── page.tsx
+│   │   │   ├── channels
+│   │   │   │   └── page.tsx
+│   │   │   ├── delivery-logs
+│   │   │   │   └── page.tsx
+│   │   │   ├── escalation
+│   │   │   │   └── page.tsx
+│   │   │   ├── templates
+│   │   │   │   └── page.tsx
+│   │   │   └── page.tsx
+│   │   ├── onboarding
+│   │   │   └── page.tsx
+│   │   ├── registry
+│   │   │   ├── contacts
+│   │   │   │   └── page.tsx
+│   │   │   ├── contracts
+│   │   │   │   └── page.tsx
+│   │   │   ├── entities
+│   │   │   │   └── page.tsx
+│   │   │   ├── identifiers
+│   │   │   │   └── page.tsx
+│   │   │   ├── mappings
+│   │   │   │   └── page.tsx
+│   │   │   ├── policies
+│   │   │   │   └── page.tsx
+│   │   │   ├── presets
+│   │   │   │   └── page.tsx
+│   │   │   ├── relationships
+│   │   │   │   └── page.tsx
+│   │   │   ├── schemas
+│   │   │   │   └── page.tsx
+│   │   │   └── page.tsx
+│   │   ├── security
+│   │   │   ├── audit
+│   │   │   │   └── page.tsx
+│   │   │   ├── authentication
+│   │   │   │   └── page.tsx
+│   │   │   ├── authorization
+│   │   │   │   └── page.tsx
+│   │   │   ├── identity
+│   │   │   │   └── page.tsx
+│   │   │   ├── mfa
+│   │   │   │   └── page.tsx
+│   │   │   ├── policy-engine
+│   │   │   │   └── page.tsx
+│   │   │   ├── sessions
+│   │   │   │   └── page.tsx
+│   │   │   ├── testing-logs
+│   │   │   │   └── page.tsx
+│   │   │   ├── trust-zones
+│   │   │   │   └── page.tsx
+│   │   │   ├── zero-trust
+│   │   │   │   └── page.tsx
+│   │   │   └── page.tsx
+│   │   ├── subscriptions
+│   │   │   ├── add-ons
+│   │   │   │   └── page.tsx
+│   │   │   ├── billing-rules
+│   │   │   │   └── page.tsx
+│   │   │   ├── credits
+│   │   │   │   └── page.tsx
+│   │   │   ├── entitlements
+│   │   │   │   └── page.tsx
+│   │   │   ├── external
+│   │   │   │   └── page.tsx
+│   │   │   ├── government
+│   │   │   │   └── page.tsx
+│   │   │   ├── plans
+│   │   │   │   └── page.tsx
+│   │   │   ├── settlements
+│   │   │   │   └── page.tsx
+│   │   │   ├── subsidies
+│   │   │   │   └── page.tsx
+│   │   │   ├── tenant
+│   │   │   │   └── page.tsx
+│   │   │   ├── usage
+│   │   │   │   └── page.tsx
+│   │   │   └── page.tsx
+│   │   ├── tenant-config
+│   │   │   ├── capability-mapping
+│   │   │   │   └── page.tsx
+│   │   │   ├── disabled
+│   │   │   │   └── page.tsx
+│   │   │   ├── enabled
+│   │   │   │   └── page.tsx
+│   │   │   ├── entitlements
+│   │   │   │   └── page.tsx
+│   │   │   ├── feature-flags
+│   │   │   │   └── page.tsx
+│   │   │   ├── module-dependencies
+│   │   │   │   └── page.tsx
+│   │   │   ├── overrides
+│   │   │   │   └── page.tsx
+│   │   │   └── page.tsx
+│   │   ├── tenants
+│   │   │   ├── [tenantSlug]
+│   │   │   │   └── page.tsx
+│   │   │   └── page.tsx
+│   │   ├── trust
+│   │   │   └── page.tsx
+│   │   ├── users
+│   │   │   └── page.tsx
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   ├── simulation
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   ├── layout.tsx
+│   ├── page.WELCOME.backup.tsx
+│   ├── page.backup.tsx
+│   ├── page.tsx
+│   └── page.tsx.bak
+├── components
+│   ├── asset-service
+│   │   ├── apu
+│   │   ├── assignments
+│   │   ├── defects
+│   │   ├── inspections
+│   │   ├── inventory
+│   │   ├── maintenance
+│   │   ├── parts
+│   │   ├── service
+│   │   ├── trailers
+│   │   ├── units
+│   │   ├── vendors
+│   │   └── work-orders
+│   ├── audit
+│   ├── automation
+│   ├── carrier
+│   │   └── control
+│   │       ├── cards
+│   │       │   ├── ControlStatCard.tsx
+│   │       │   └── StatusBadge.tsx
+│   │       ├── lists
+│   │       │   ├── ModuleRegistryList.tsx
+│   │       │   └── RoleAccessList.tsx
+│   │       ├── sections
+│   │       │   ├── AccessControlSection.tsx
+│   │       │   ├── BrandingSection.tsx
+│   │       │   ├── CarrierIdentitySection.tsx
+│   │       │   ├── ControlHero.tsx
+│   │       │   ├── LaunchReadinessSection.tsx
+│   │       │   ├── ModuleGovernanceSection.tsx
+│   │       │   └── SystemSetupSection.tsx
+│   │       └── CarrierControlCenter.tsx
+│   ├── charts
+│   │   ├── bar
+│   │   ├── heatmap
+│   │   ├── kpi
+│   │   ├── line
+│   │   ├── pie
+│   │   └── trend
+│   ├── communication
+│   ├── compliance
+│   │   ├── audits
+│   │   ├── authority
+│   │   ├── cab-cards
+│   │   ├── corrective-actions
+│   │   ├── dot
+│   │   ├── expirations
+│   │   ├── findings
+│   │   ├── fmcsa
+│   │   ├── hazmat
+│   │   ├── insurance
+│   │   ├── permits
+│   │   └── violations
+│   ├── documents
+│   │   ├── annotations
+│   │   ├── builders
+│   │   │   ├── bol
+│   │   │   ├── compliance-packets
+│   │   │   ├── incident-packets
+│   │   │   ├── payroll
+│   │   │   └── settlements
+│   │   ├── file-preview
+│   │   ├── image-viewer
+│   │   ├── pdf-viewer
+│   │   ├── signatures
+│   │   ├── stamps
+│   │   ├── uploaders
+│   │   │   ├── camera-capture
+│   │   │   ├── drag-drop
+│   │   │   ├── file-upload
+│   │   │   └── scanners
+│   │   └── viewers
+│   ├── domain
+│   ├── evidence
+│   ├── exceptions
+│   ├── financial
+│   │   ├── 1099
+│   │   ├── adjustments
+│   │   ├── bills
+│   │   ├── bonuses
+│   │   ├── deductions
+│   │   ├── disputes
+│   │   ├── hvut-2290
+│   │   ├── ifta
+│   │   ├── invoices
+│   │   ├── irp
+│   │   ├── payments
+│   │   ├── payroll
+│   │   ├── publish-actions
+│   │   ├── reconciliation
+│   │   ├── reissue-actions
+│   │   ├── settlement-builder
+│   │   ├── summary
+│   │   ├── tax
+│   │   ├── trip-lines
+│   │   └── void-actions
+│   ├── incident-case
+│   │   ├── accidents
+│   │   ├── attachments
+│   │   ├── case-panel
+│   │   ├── chain-of-custody
+│   │   ├── claims
+│   │   ├── criminal
+│   │   ├── evidence
+│   │   ├── legal-hold
+│   │   ├── liability
+│   │   ├── osd
+│   │   └── timeline
+│   ├── integrations
+│   ├── layout
+│   │   ├── columns
+│   │   ├── containers
+│   │   ├── dividers
+│   │   ├── frames
+│   │   ├── grid
+│   │   ├── page-frame
+│   │   ├── panel-frame
+│   │   ├── rails
+│   │   │   └── CarrierCommandRail.tsx
+│   │   ├── section-frame
+│   │   ├── shells
+│   │   ├── spacing
+│   │   ├── stack
+│   │   ├── surfaces
+│   │   ├── tiles
+│   │   ├── AppShell.backup.txt
+│   │   ├── AppShell.overlay.backup.txt
+│   │   ├── AppShell.tsx
+│   │   ├── LeasedFleetShell.tsx
+│   │   └── PlatformShell.tsx
+│   ├── leased-fleet
+│   ├── maps
+│   │   ├── clusters
+│   │   ├── geofencing
+│   │   ├── pins
+│   │   ├── route-map
+│   │   └── tracking-map
+│   ├── media
+│   │   ├── clips
+│   │   ├── feed
+│   │   ├── news
+│   │   ├── player
+│   │   ├── podcast
+│   │   ├── recorder
+│   │   ├── stream
+│   │   └── upload
+│   ├── mobile
+│   ├── navigation
+│   │   ├── admin
+│   │   ├── breadcrumbs
+│   │   ├── command
+│   │   ├── driver
+│   │   ├── pills
+│   │   ├── quick-actions
+│   │   ├── search-launcher
+│   │   ├── shared
+│   │   ├── sidebar
+│   │   ├── steps
+│   │   ├── tabs
+│   │   └── topbar
+│   ├── observability
+│   ├── operations
+│   ├── records
+│   ├── security
+│   │   ├── access-control
+│   │   ├── audit
+│   │   ├── auth
+│   │   ├── guards
+│   │   ├── mfa
+│   │   ├── permissions
+│   │   ├── roles
+│   │   ├── session
+│   │   ├── sso
+│   │   ├── AccessOverlay.tsx
+│   │   ├── FeatureGuard.tsx
+│   │   └── LeasedFleetGuard.tsx
+│   ├── simulation
+│   ├── status
+│   │   └── StatusModule.tsx
+│   ├── system
+│   │   ├── alerts
+│   │   └── notifications
+│   ├── ui
+│   │   ├── alerts
+│   │   ├── badges
+│   │   ├── buttons
+│   │   ├── cards
+│   │   ├── chips
+│   │   ├── drawers
+│   │   ├── dropdowns
+│   │   ├── empty-states
+│   │   ├── error-states
+│   │   ├── filters
+│   │   ├── inputs
+│   │   ├── lists
+│   │   ├── loading
+│   │   ├── menus
+│   │   ├── modals
+│   │   ├── pagination
+│   │   ├── search
+│   │   ├── selects
+│   │   ├── sheets
+│   │   ├── skeletons
+│   │   ├── sort
+│   │   ├── tables
+│   │   ├── toasts
+│   │   ├── toggles
+│   │   ├── tooltips
+│   │   └── DevPlaceholder.tsx
+│   └── workflow
+├── config
+│   ├── api
+│   ├── carrier
+│   │   └── establishment.ts
+│   ├── database
+│   ├── deployment
+│   ├── environment
+│   ├── feature-flags
+│   ├── logging
+│   ├── monitoring
+│   ├── navigation
+│   │   ├── admin.ts
+│   │   ├── carrier.ts
+│   │   ├── driver.ts
+│   │   ├── leasedFleet.ts
+│   │   ├── platform.ts
+│   │   ├── resolver.ts
+│   │   └── welcome.ts
+│   ├── routing
+│   ├── runtime
+│   ├── security
+│   ├── shell
+│   │   └── modeConfig.ts
+│   ├── storage
+│   ├── system
+│   │   └── commandPreviewMap.ts
+│   ├── version
+│   ├── workers
+│   ├── system.ts
+│   └── version.generated.ts
+├── database
+│   ├── audit
+│   ├── functions
+│   ├── migrations
+│   ├── rls
+│   ├── schema
+│   │   ├── asset
+│   │   ├── auth
+│   │   ├── compliance
+│   │   ├── document
+│   │   ├── financial
+│   │   ├── incident
+│   │   ├── integrations
+│   │   ├── operations
+│   │   └── tenant
+│   └── seed
+├── design
+│   ├── icons
+│   ├── illustrations
+│   ├── themes
+│   └── tokens
+├── engines
+│   ├── asset-service
+│   │   ├── apu
+│   │   ├── assignments
+│   │   ├── defects
+│   │   ├── inspections
+│   │   ├── inventory
+│   │   ├── maintenance
+│   │   ├── parts
+│   │   ├── service-requests
+│   │   ├── trailers
+│   │   ├── units
+│   │   ├── vendors
+│   │   └── work-orders
+│   ├── compliance-authority
+│   │   ├── audits
+│   │   ├── authority
+│   │   ├── cab-cards
+│   │   ├── corrective-actions
+│   │   ├── credentials
+│   │   ├── dot
+│   │   ├── expirations
+│   │   ├── findings
+│   │   ├── fmcsa
+│   │   ├── hazmat
+│   │   ├── permits
+│   │   └── safety
+│   ├── conflict-resolution
+│   │   ├── audit
+│   │   ├── disputes
+│   │   ├── exceptions
+│   │   ├── flags
+│   │   ├── holds
+│   │   ├── mismatches
+│   │   ├── reconciliation
+│   │   ├── resolution
+│   │   └── retry
+│   ├── document-evidence
+│   │   ├── annotations
+│   │   ├── chain-of-custody
+│   │   ├── downloads
+│   │   ├── evidence
+│   │   ├── export-log
+│   │   ├── legal-hold
+│   │   ├── library
+│   │   ├── packets
+│   │   ├── reports
+│   │   ├── retention
+│   │   ├── signatures
+│   │   ├── templates
+│   │   └── uploads
+│   ├── financial
+│   │   ├── accounting
+│   │   ├── audit
+│   │   ├── exports
+│   │   ├── payables
+│   │   ├── payroll
+│   │   ├── pricing
+│   │   ├── receivables
+│   │   ├── reconciliation
+│   │   ├── settlements
+│   │   └── tax
+│   ├── iation-core
+│   │   ├── audit
+│   │   ├── classification
+│   │   ├── explanations
+│   │   ├── orchestration
+│   │   ├── prompting
+│   │   ├── recommendations
+│   │   └── tool-routing
+│   ├── identity-access
+│   │   ├── audit
+│   │   ├── auth
+│   │   ├── enforcement
+│   │   ├── external-access
+│   │   ├── mfa
+│   │   ├── permissions
+│   │   ├── policies
+│   │   ├── roles
+│   │   ├── sessions
+│   │   └── tenant-isolation
+│   ├── incident-case
+│   │   ├── accidents
+│   │   ├── audit
+│   │   ├── chain-of-custody
+│   │   ├── claims
+│   │   ├── criminal
+│   │   ├── evidence
+│   │   ├── liability
+│   │   ├── linked-records
+│   │   ├── osd
+│   │   └── timeline
+│   ├── integration-reliability
+│   │   ├── api
+│   │   ├── audit
+│   │   ├── contracts
+│   │   ├── delivery
+│   │   ├── external-platforms
+│   │   ├── idempotency
+│   │   ├── payload-validation
+│   │   ├── rate-limits
+│   │   ├── reconciliation
+│   │   ├── replay
+│   │   ├── retries
+│   │   ├── sandbox
+│   │   ├── schemas
+│   │   ├── simulation
+│   │   └── webhooks
+│   ├── mobility-sync
+│   │   ├── capture
+│   │   ├── driver-app
+│   │   ├── failed-sync
+│   │   ├── local-drafts
+│   │   ├── offline
+│   │   ├── pending-sync
+│   │   ├── receipts
+│   │   ├── recovery
+│   │   ├── retry
+│   │   └── sync-queue
+│   ├── operations
+│   │   ├── arrivals-departures
+│   │   ├── breakdowns
+│   │   ├── cash-advances
+│   │   ├── detention-layover
+│   │   ├── dispatch
+│   │   ├── fuel
+│   │   ├── loads
+│   │   ├── navigation
+│   │   ├── service-request
+│   │   │   └── index.ts
+│   │   ├── shipment-visibility
+│   │   ├── tracking
+│   │   └── trips
+│   ├── tenant-platform
+│   │   ├── branding
+│   │   ├── capability-mapping
+│   │   ├── entitlements
+│   │   ├── feature-flags
+│   │   ├── module-dependencies
+│   │   ├── overrides
+│   │   ├── subscriptions
+│   │   ├── tenants
+│   │   └── tiers
+│   └── workflow-orchestration
+│       ├── actions
+│       ├── approvals
+│       ├── dependencies
+│       ├── lifecycle
+│       ├── queues
+│       ├── retries
+│       ├── schedulers
+│       ├── state-machines
+│       ├── triggers
+│       └── workflows
+├── globals
+│   ├── branding
+│   ├── command
+│   ├── errors
+│   ├── exports
+│   ├── footer
+│   ├── header
+│   ├── layout
+│   ├── metadata
+│   ├── modals
+│   ├── notifications
+│   ├── preview
+│   ├── providers
+│   └── styles
+├── hooks
+│   ├── asset-service
+│   ├── auth
+│   │   ├── useAuthUser
+│   │   ├── useMfaState
+│   │   ├── useRefreshSession
+│   │   ├── useRequireAuth
+│   │   ├── useRequirePermission
+│   │   ├── useRequireRole
+│   │   ├── useSession
+│   │   └── useSsoState
+│   ├── compliance
+│   │   ├── useAudits
+│   │   ├── useAuthorityStatus
+│   │   ├── useCabCards
+│   │   ├── useCorrectiveActions
+│   │   ├── useDOTCompliance
+│   │   ├── useExpirations
+│   │   ├── useFMCSACompliance
+│   │   ├── useFindings
+│   │   ├── useHazmatRouting
+│   │   ├── useInsuranceCompliance
+│   │   ├── usePermits
+│   │   └── useViolations
+│   ├── compliance-authority
+│   ├── conflict-resolution
+│   ├── data
+│   │   ├── useDebounce
+│   │   ├── useInfiniteScroll
+│   │   ├── useMutationState
+│   │   ├── useOptimisticState
+│   │   ├── usePolling
+│   │   ├── useQueryState
+│   │   ├── useRealtimeChannel
+│   │   ├── useSelectionState
+│   │   └── useThrottle
+│   ├── document-evidence
+│   ├── documents
+│   │   ├── useAnnotations
+│   │   ├── useBolBuilder
+│   │   ├── useCameraCapture
+│   │   ├── useCompliancePacket
+│   │   ├── useDocumentLibrary
+│   │   ├── useDocumentViewer
+│   │   ├── useDragDropUpload
+│   │   ├── useFilePreview
+│   │   ├── useImageViewer
+│   │   ├── useIncidentPacket
+│   │   ├── usePayrollDocument
+│   │   ├── usePdfViewer
+│   │   ├── useScannerCapture
+│   │   ├── useSettlementDocument
+│   │   ├── useSignatureCapture
+│   │   └── useUploadFile
+│   ├── equipment
+│   │   ├── useAPU
+│   │   ├── useAssignments
+│   │   ├── useDefects
+│   │   ├── useInspections
+│   │   ├── useMaintenance
+│   │   ├── usePartsInventory
+│   │   ├── useServiceRequests
+│   │   ├── useTrailers
+│   │   ├── useUnits
+│   │   ├── useVendors
+│   │   └── useWorkOrders
+│   ├── externals
+│   │   ├── useExternalAcknowledgements
+│   │   ├── useExternalAuditLog
+│   │   ├── useExternalPermissions
+│   │   ├── useExternalRequests
+│   │   ├── useExternalResponses
+│   │   ├── useExternalVisibility
+│   │   ├── useGovernmentAccess
+│   │   ├── useInsuranceAccess
+│   │   ├── useLawEnforcementAccess
+│   │   └── useParticipantAccess
+│   ├── financial
+│   ├── financials
+│   │   ├── useForm1099
+│   │   ├── useHVUT2290
+│   │   ├── useIFTA
+│   │   ├── useIRP
+│   │   ├── useLedger
+│   │   ├── usePayables
+│   │   ├── usePayrollBuilder
+│   │   ├── usePayrollCalculations
+│   │   ├── usePayrollDisputes
+│   │   ├── usePayrollPublish
+│   │   ├── usePayrollReissue
+│   │   ├── usePayrollVoid
+│   │   ├── useReceivables
+│   │   ├── useReconciliation
+│   │   ├── useSettlementBuilder
+│   │   ├── useSettlementCalculations
+│   │   ├── useSettlementDisputes
+│   │   ├── useSettlementPublish
+│   │   ├── useSettlementReissue
+│   │   ├── useSettlementVoid
+│   │   └── useTaxFilings
+│   ├── iation-core
+│   ├── identity-access
+│   ├── incident-case
+│   ├── incidents
+│   │   ├── useAccidentCase
+│   │   ├── useAttachments
+│   │   ├── useCaseTimeline
+│   │   ├── useChainOfCustody
+│   │   ├── useClaimsCase
+│   │   ├── useCriminalCase
+│   │   ├── useEvidenceCollection
+│   │   ├── useLegalHold
+│   │   ├── useLiabilityCase
+│   │   └── useOSDCase
+│   ├── integration-reliability
+│   ├── integrations
+│   │   ├── useBestpassIntegration
+│   │   ├── useELDIntegration
+│   │   ├── useExportGenerator
+│   │   ├── useImportParser
+│   │   ├── useMotiveIntegration
+│   │   ├── useReconciliationMonitor
+│   │   ├── useWebhookState
+│   │   └── useWexIntegration
+│   ├── mobile
+│   │   ├── useDriverBOL
+│   │   ├── useDriverCommunication
+│   │   ├── useDriverCompliance
+│   │   ├── useDriverDashboard
+│   │   ├── useDriverDispatch
+│   │   ├── useDriverELD
+│   │   ├── useDriverEquipment
+│   │   ├── useDriverFinancialLite
+│   │   ├── useDriverIncidents
+│   │   ├── useDriverNavigation
+│   │   ├── useDriverProfile
+│   │   ├── useDriverSupport
+│   │   ├── useDriverTracking
+│   │   ├── useDriverTrips
+│   │   ├── useDriverWorkforce
+│   │   ├── useFailedSync
+│   │   ├── useOfflineState
+│   │   ├── usePendingSync
+│   │   ├── useRecoveryState
+│   │   ├── useRetrySync
+│   │   └── useSyncQueue
+│   ├── mobility-sync
+│   ├── navigation
+│   │   ├── useBreadcrumbs
+│   │   ├── useCommandPalette
+│   │   ├── usePageFilters
+│   │   ├── usePageMeta
+│   │   ├── usePageTitle
+│   │   ├── usePagination
+│   │   ├── useQuickActions
+│   │   ├── useRouteState
+│   │   └── useSearchLauncher
+│   ├── operations
+│   │   ├── useArrivalsDepartures
+│   │   ├── useBreakdowns
+│   │   ├── useCashAdvances
+│   │   ├── useDetentionLayover
+│   │   ├── useDispatch
+│   │   ├── useFuelOperations
+│   │   ├── useLoads
+│   │   ├── useNavigation
+│   │   ├── useShipmentVisibility
+│   │   ├── useTracking
+│   │   └── useTrips
+│   ├── security
+│   │   ├── useAccessControl
+│   │   ├── useAuditTrail
+│   │   ├── useGuards
+│   │   ├── usePermissions
+│   │   ├── useRoles
+│   │   ├── useSessionSecurity
+│   │   └── useZeroTrust
+│   ├── system
+│   │   ├── useConnectivity
+│   │   ├── useDeviceType
+│   │   ├── useKeyboardShortcuts
+│   │   ├── useNetworkState
+│   │   ├── usePdfMode
+│   │   ├── usePrintMode
+│   │   ├── useReducedMotion
+│   │   ├── useThemeMode
+│   │   └── useViewport
+│   ├── tenant
+│   │   ├── useTenant
+│   │   ├── useTenantBranding
+│   │   ├── useTenantCapabilities
+│   │   ├── useTenantContext
+│   │   ├── useTenantIsolation
+│   │   ├── useTenantModules
+│   │   ├── useTenantOverrides
+│   │   └── useTenantSubscription
+│   ├── tenant-platform
+│   ├── ui
+│   │   ├── useBanner
+│   │   ├── useConfirm
+│   │   ├── useDrawer
+│   │   ├── useEmptyState
+│   │   ├── useErrorState
+│   │   ├── useLoadingState
+│   │   ├── useModal
+│   │   ├── useSheet
+│   │   ├── useToast
+│   │   └── useTooltip
+│   └── workflow-orchestration
+├── lib
+│   ├── audit
+│   ├── auth
+│   ├── automation
+│   │   ├── actions
+│   │   ├── engine
+│   │   ├── rules
+│   │   │   └── types.ts
+│   │   ├── scheduler
+│   │   ├── triggers
+│   │   └── workflows
+│   ├── carrier
+│   │   └── control
+│   │       └── mockControlData.ts
+│   ├── config
+│   │   ├── env
+│   │   │   └── types.ts
+│   │   ├── features
+│   │   │   ├── hasFeature.ts
+│   │   │   ├── tierFeatures.ts
+│   │   │   └── types.ts
+│   │   ├── flags
+│   │   ├── runtime
+│   │   └── tenants
+│   ├── domain
+│   │   ├── compliance
+│   │   ├── financials
+│   │   ├── loads
+│   │   │   └── types.ts
+│   │   ├── media
+│   │   │   └── types.ts
+│   │   └── operations
+│   ├── domain-colors
+│   ├── eld
+│   │   ├── calculations
+│   │   ├── engine
+│   │   ├── storage
+│   │   ├── transitions
+│   │   └── validators
+│   ├── exports
+│   ├── feature-flags
+│   ├── formatting
+│   ├── integrations
+│   │   ├── accounting
+│   │   ├── adapters
+│   │   ├── brokerage
+│   │   ├── eld
+│   │   │   ├── adapters
+│   │   │   ├── motive
+│   │   │   ├── normalizers
+│   │   │   ├── samsara
+│   │   │   └── webhooks
+│   │   ├── fuel
+│   │   ├── normalizers
+│   │   ├── notifications
+│   │   ├── tracking
+│   │   ├── webhooks
+│   │   └── types.ts
+│   ├── leased-fleet
+│   │   ├── access-keys
+│   │   │   ├── createRecord.ts
+│   │   │   ├── generate.ts
+│   │   │   ├── types.ts
+│   │   │   └── validate.ts
+│   │   ├── features
+│   │   ├── inheritance
+│   │   ├── permissions
+│   │   ├── scoping
+│   │   └── types
+│   ├── navigation
+│   ├── observability
+│   │   ├── audit
+│   │   │   └── types.ts
+│   │   ├── health
+│   │   ├── logs
+│   │   │   └── types.ts
+│   │   ├── metrics
+│   │   └── traces
+│   ├── permissions
+│   ├── platform
+│   │   └── tenant
+│   │       ├── record.ts
+│   │       └── types.ts
+│   ├── routing
+│   ├── security
+│   │   ├── access-keys
+│   │   │   ├── createRecord.ts
+│   │   │   ├── generate.ts
+│   │   │   ├── hash.ts
+│   │   │   ├── store.ts
+│   │   │   ├── types.ts
+│   │   │   └── validate.ts
+│   │   ├── auth
+│   │   ├── guards
+│   │   ├── permissions
+│   │   │   └── permissions.ts
+│   │   ├── policies
+│   │   ├── roles
+│   │   │   └── roles.ts
+│   │   ├── access-audit.ts
+│   │   ├── enforceLeasedFleetAccess.ts
+│   │   ├── rate-limit.ts
+│   │   ├── resolveRoutePolicy.ts
+│   │   ├── routePolicy.ts
+│   │   ├── useAccessGuard.ts
+│   │   └── useRouteGuard.ts
+│   ├── simulation
+│   │   ├── engine
+│   │   ├── generators
+│   │   ├── mocks
+│   │   ├── scenarios
+│   │   │   └── types.ts
+│   │   └── streams
+│   ├── storage
+│   │   └── pipeline
+│   │       └── runStoragePipeline.ts
+│   ├── system
+│   │   ├── alerts
+│   │   │   └── types.ts
+│   │   ├── events
+│   │   │   └── types.ts
+│   │   └── notifications
+│   │       └── types.ts
+│   ├── temp
+│   │   └── service-request-store.ts
+│   ├── uploads
+│   └── validation
+├── storage
+│   ├── audit
+│   ├── buckets
+│   │   ├── financial-records
+│   │   ├── general-documents
+│   │   ├── usadefense
+│   │   └── vaulted-vitals
+│   ├── chunking
+│   ├── compression
+│   ├── deletion
+│   ├── encryption
+│   ├── intake
+│   ├── malware-scan
+│   ├── previews
+│   ├── quarantine
+│   ├── restore
+│   ├── retention
+│   ├── sanitization
+│   ├── signed-urls
+│   └── validation
+├── store
+│   ├── alerts
+│   ├── analytics
+│   ├── assets
+│   ├── automation
+│   ├── client
+│   │   ├── alerts
+│   │   ├── eld
+│   │   ├── events
+│   │   ├── media
+│   │   └── notifications
+│   ├── compliance
+│   ├── config
+│   ├── conflicts
+│   ├── documents
+│   ├── eld
+│   ├── events
+│   ├── financial
+│   ├── financials
+│   ├── incidents
+│   ├── integrations
+│   ├── leased-fleet
+│   ├── loads
+│   ├── media
+│   ├── mobility
+│   ├── navigation
+│   ├── notifications
+│   ├── observability
+│   ├── operations
+│   ├── security
+│   ├── server
+│   │   ├── alerts
+│   │   ├── eld
+│   │   ├── events
+│   │   ├── media
+│   │   └── notifications
+│   ├── session
+│   ├── simulation
+│   ├── tenant
+│   ├── ui
+│   └── workflow
+├── types
+│   ├── api
+│   │   ├── contract
+│   │   ├── error
+│   │   ├── request
+│   │   ├── response
+│   │   ├── schema
+│   │   ├── signature
+│   │   └── webhook
+│   ├── asset-service
+│   ├── auth
+│   │   ├── mfa
+│   │   ├── permissions
+│   │   ├── roles
+│   │   ├── session
+│   │   ├── sso
+│   │   ├── tokens
+│   │   └── user
+│   ├── compliance
+│   │   ├── audit
+│   │   ├── authority
+│   │   ├── cab-card
+│   │   ├── claim
+│   │   ├── classification
+│   │   ├── corrective-action
+│   │   ├── dot
+│   │   ├── expiration
+│   │   ├── finding
+│   │   ├── fmcsa
+│   │   ├── hazmat
+│   │   ├── insurance
+│   │   ├── permit
+│   │   ├── policy
+│   │   ├── restriction
+│   │   ├── routing
+│   │   └── violation
+│   ├── compliance-authority
+│   ├── conflict-resolution
+│   ├── core
+│   │   ├── errors
+│   │   ├── filters
+│   │   ├── ids
+│   │   ├── pagination
+│   │   ├── responses
+│   │   ├── sorting
+│   │   ├── status
+│   │   └── timestamps
+│   ├── document-evidence
+│   ├── documents
+│   │   ├── archive
+│   │   ├── bol
+│   │   ├── compliance-packet
+│   │   ├── document
+│   │   ├── incident-packet
+│   │   ├── payroll
+│   │   ├── seal
+│   │   ├── settlement
+│   │   ├── stamp
+│   │   ├── template
+│   │   └── version
+│   ├── equipment
+│   │   ├── apu
+│   │   ├── assignment
+│   │   ├── defect
+│   │   ├── inspection
+│   │   ├── inventory
+│   │   ├── maintenance
+│   │   ├── part
+│   │   ├── service
+│   │   ├── trailer
+│   │   ├── unit
+│   │   ├── vendor
+│   │   └── work-order
+│   ├── externals
+│   │   ├── access
+│   │   ├── acknowledgement
+│   │   ├── audit
+│   │   ├── government
+│   │   ├── insurance
+│   │   ├── law-enforcement
+│   │   ├── participant
+│   │   ├── permission
+│   │   ├── request
+│   │   ├── response
+│   │   └── visibility
+│   ├── financial
+│   ├── financials
+│   │   ├── adjustment
+│   │   ├── bill
+│   │   ├── bonus
+│   │   ├── deduction
+│   │   ├── entry
+│   │   ├── form-1099
+│   │   ├── hvut-2290
+│   │   ├── ifta
+│   │   ├── invoice
+│   │   ├── irp
+│   │   ├── journal
+│   │   ├── ledger
+│   │   ├── payable
+│   │   ├── payment
+│   │   ├── payroll
+│   │   ├── pricing
+│   │   ├── receivable
+│   │   ├── reconciliation
+│   │   ├── settlement
+│   │   ├── tax
+│   │   └── trip
+│   ├── iation-core
+│   ├── identity-access
+│   ├── incident-case
+│   ├── incidents
+│   │   ├── accident
+│   │   ├── attachment
+│   │   ├── chain-of-custody
+│   │   ├── claim
+│   │   ├── criminal
+│   │   ├── evidence
+│   │   ├── legal-hold
+│   │   ├── liability
+│   │   ├── osd
+│   │   └── timeline
+│   ├── integration-reliability
+│   ├── integrations
+│   │   ├── bestpass
+│   │   ├── eld
+│   │   ├── event
+│   │   ├── export
+│   │   ├── import
+│   │   ├── mapping
+│   │   ├── motive
+│   │   ├── payload
+│   │   ├── reconciliation
+│   │   ├── webhook
+│   │   └── wex
+│   ├── mobile
+│   │   ├── cache
+│   │   ├── conflict
+│   │   ├── driver
+│   │   ├── failed
+│   │   ├── offline
+│   │   ├── pending
+│   │   ├── queue
+│   │   ├── recovery
+│   │   ├── retry
+│   │   └── sync
+│   ├── mobility-sync
+│   ├── operations
+│   │   └── service-request.ts
+│   ├── operations-core
+│   │   ├── arrival
+│   │   ├── breakdown
+│   │   ├── cash-advance
+│   │   ├── detention
+│   │   ├── dispatch
+│   │   ├── fuel
+│   │   ├── load
+│   │   ├── navigation
+│   │   ├── shipment
+│   │   ├── tracking
+│   │   ├── trip
+│   │   └── visibility
+│   ├── security
+│   │   ├── audit
+│   │   ├── decryption
+│   │   ├── encryption
+│   │   ├── key
+│   │   ├── policy
+│   │   ├── secret
+│   │   ├── session
+│   │   └── vault
+│   ├── shared
+│   ├── system
+│   │   ├── config
+│   │   ├── environment
+│   │   ├── event
+│   │   ├── feature-flags
+│   │   ├── log
+│   │   ├── metadata
+│   │   ├── telemetry
+│   │   └── trace
+│   ├── tenant
+│   │   ├── branding
+│   │   ├── capabilities
+│   │   ├── entitlements
+│   │   ├── isolation
+│   │   ├── modules
+│   │   ├── overrides
+│   │   ├── subscription
+│   │   ├── tenant
+│   │   └── tiers
+│   ├── tenant-platform
+│   └── workflow-orchestration
+└── workers
+    ├── dead-letter
+    ├── integrations
+    │   ├── bestpass
+    │   ├── motive
+    │   └── wex
+    ├── monitoring
+    ├── notifications
+    │   ├── email
+    │   ├── push
+    │   └── sms
+    ├── orchestration
+    │   ├── pipelines
+    │   └── steps
+    ├── queues
+    ├── retries
+    ├── schedulers
+    │   ├── cron
+    │   └── intervals
+    └── security
+
+1525 directories, 415 files

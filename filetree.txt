@@ -1,2191 +1,1937 @@
 src
-src/globals
-src/globals/footer
-src/globals/footer/.gitkeep
-src/globals/branding
-src/globals/branding/.gitkeep
-src/globals/layout
-src/globals/layout/.gitkeep
-src/globals/providers
-src/globals/providers/.gitkeep
-src/globals/.gitkeep
-src/globals/modals
-src/globals/modals/.gitkeep
-src/globals/exports
-src/globals/exports/.gitkeep
-src/globals/styles
-src/globals/styles/.gitkeep
-src/globals/preview
-src/globals/preview/.gitkeep
-src/globals/command
-src/globals/command/.gitkeep
-src/globals/errors
-src/globals/errors/.gitkeep
-src/globals/metadata
-src/globals/metadata/.gitkeep
-src/globals/notifications
-src/globals/notifications/.gitkeep
-src/globals/header
-src/globals/header/.gitkeep
-src/database
-src/database/rls
-src/database/migrations
-src/database/seed
-src/database/schema
-src/database/schema/tenant
-src/database/schema/asset
-src/database/schema/financial
-src/database/schema/auth
-src/database/schema/document
-src/database/schema/compliance
-src/database/schema/operations
-src/database/schema/integrations
-src/database/schema/incident
-src/database/audit
-src/database/functions
-src/design
-src/design/illustrations
-src/design/illustrations/.gitkeep
-src/design/.gitkeep
-src/design/icons
-src/design/icons/.gitkeep
-src/design/themes
-src/design/themes/.gitkeep
-src/design/tokens
-src/design/tokens/.gitkeep
-src/types
-src/types/tenant
-src/types/tenant/overrides
-src/types/tenant/tenant
-src/types/tenant/branding
-src/types/tenant/capabilities
-src/types/tenant/tiers
-src/types/tenant/subscription
-src/types/tenant/entitlements
-src/types/tenant/isolation
-src/types/tenant/modules
-src/types/core
-src/types/core/filters
-src/types/core/pagination
-src/types/core/timestamps
-src/types/core/responses
-src/types/core/status
-src/types/core/ids
-src/types/core/sorting
-src/types/core/errors
-src/types/financials
-src/types/financials/journal
-src/types/financials/reconciliation
-src/types/financials/bonus
-src/types/financials/ledger
-src/types/financials/adjustment
-src/types/financials/bill
-src/types/financials/settlement
-src/types/financials/ifta
-src/types/financials/irp
-src/types/financials/entry
-src/types/financials/payment
-src/types/financials/receivable
-src/types/financials/tax
-src/types/financials/trip
-src/types/financials/deduction
-src/types/financials/payroll
-src/types/financials/pricing
-src/types/financials/form-1099
-src/types/financials/hvut-2290
-src/types/financials/payable
-src/types/financials/invoice
-src/types/financial
-src/types/financial/.gitkeep
-src/types/document-evidence
-src/types/document-evidence/.gitkeep
-src/types/security
-src/types/security/encryption
-src/types/security/key
-src/types/security/decryption
-src/types/security/audit
-src/types/security/secret
-src/types/security/policy
-src/types/security/vault
-src/types/security/session
-src/types/auth
-src/types/auth/roles
-src/types/auth/user
-src/types/auth/mfa
-src/types/auth/permissions
-src/types/auth/sso
-src/types/auth/tokens
-src/types/auth/session
-src/types/mobility-sync
-src/types/mobility-sync/.gitkeep
-src/types/tenant-platform
-src/types/tenant-platform/.gitkeep
-src/types/operations-core
-src/types/operations-core/fuel
-src/types/operations-core/detention
-src/types/operations-core/cash-advance
-src/types/operations-core/visibility
-src/types/operations-core/dispatch
-src/types/operations-core/breakdown
-src/types/operations-core/navigation
-src/types/operations-core/load
-src/types/operations-core/trip
-src/types/operations-core/tracking
-src/types/operations-core/shipment
-src/types/operations-core/arrival
-src/types/.gitkeep
-src/types/externals
-src/types/externals/government
-src/types/externals/response
-src/types/externals/access
-src/types/externals/visibility
-src/types/externals/participant
-src/types/externals/law-enforcement
-src/types/externals/audit
-src/types/externals/request
-src/types/externals/acknowledgement
-src/types/externals/permission
-src/types/externals/insurance
-src/types/compliance-authority
-src/types/compliance-authority/.gitkeep
-src/types/shared
-src/types/shared/.gitkeep
-src/types/incident-case
-src/types/incident-case/.gitkeep
-src/types/compliance
-src/types/compliance/classification
-src/types/compliance/hazmat
-src/types/compliance/cab-card
-src/types/compliance/dot
-src/types/compliance/fmcsa
-src/types/compliance/finding
-src/types/compliance/corrective-action
-src/types/compliance/permit
-src/types/compliance/audit
-src/types/compliance/restriction
-src/types/compliance/expiration
-src/types/compliance/routing
-src/types/compliance/authority
-src/types/compliance/violation
-src/types/compliance/insurance
-src/types/compliance/policy
-src/types/compliance/claim
-src/types/operations
-src/types/operations/service-request.ts
-src/types/operations/.gitkeep
-src/types/integration-reliability
-src/types/integration-reliability/.gitkeep
-src/types/integrations
-src/types/integrations/webhook
-src/types/integrations/reconciliation
-src/types/integrations/mapping
-src/types/integrations/motive
-src/types/integrations/wex
-src/types/integrations/payload
-src/types/integrations/eld
-src/types/integrations/export
-src/types/integrations/bestpass
-src/types/integrations/import
-src/types/integrations/event
-src/types/system
-src/types/system/trace
-src/types/system/config
-src/types/system/feature-flags
-src/types/system/environment
-src/types/system/log
-src/types/system/telemetry
-src/types/system/event
-src/types/system/metadata
-src/types/identity-access
-src/types/identity-access/.gitkeep
-src/types/mobile
-src/types/mobile/cache
-src/types/mobile/retry
-src/types/mobile/driver
-src/types/mobile/recovery
-src/types/mobile/conflict
-src/types/mobile/failed
-src/types/mobile/queue
-src/types/mobile/sync
-src/types/mobile/offline
-src/types/mobile/pending
-src/types/api
-src/types/api/webhook
-src/types/api/contract
-src/types/api/response
-src/types/api/signature
-src/types/api/schema
-src/types/api/request
-src/types/api/error
-src/types/documents
-src/types/documents/settlement
-src/types/documents/archive
-src/types/documents/bol
-src/types/documents/template
-src/types/documents/document
-src/types/documents/seal
-src/types/documents/compliance-packet
-src/types/documents/version
-src/types/documents/incident-packet
-src/types/documents/stamp
-src/types/documents/payroll
-src/types/iation-core
-src/types/iation-core/.gitkeep
-src/types/asset-service
-src/types/asset-service/.gitkeep
-src/types/equipment
-src/types/equipment/unit
-src/types/equipment/work-order
-src/types/equipment/defect
-src/types/equipment/assignment
-src/types/equipment/trailer
-src/types/equipment/inspection
-src/types/equipment/inventory
-src/types/equipment/apu
-src/types/equipment/maintenance
-src/types/equipment/part
-src/types/equipment/service
-src/types/equipment/vendor
-src/types/conflict-resolution
-src/types/conflict-resolution/.gitkeep
-src/types/workflow-orchestration
-src/types/workflow-orchestration/.gitkeep
-src/types/incidents
-src/types/incidents/accident
-src/types/incidents/liability
-src/types/incidents/evidence
-src/types/incidents/osd
-src/types/incidents/attachment
-src/types/incidents/chain-of-custody
-src/types/incidents/legal-hold
-src/types/incidents/timeline
-src/types/incidents/criminal
-src/types/incidents/claim
-src/app
-src/app/demo
-src/app/demo/tier-1
-src/app/demo/tier-1/page.tsx
-src/app/demo/layout.tsx
-src/app/demo/custom
-src/app/demo/custom/page.tsx
-src/app/demo/page.tsx
-src/app/demo/tier-3
-src/app/demo/tier-3/page.tsx
-src/app/demo/tier-4
-src/app/demo/tier-4/page.tsx
-src/app/demo/tier-5
-src/app/demo/tier-5/page.tsx
-src/app/demo/tier-2
-src/app/demo/tier-2/page.tsx
-src/app/access
-src/app/access/layout.tsx
-src/app/access/page.tsx
-src/app/platform
-src/app/platform/command-center
-src/app/platform/command-center/pinned-entities
-src/app/platform/command-center/pinned-entities/page.tsx
-src/app/platform/command-center/activity
-src/app/platform/command-center/activity/page.tsx
-src/app/platform/command-center/status
-src/app/platform/command-center/status/page.tsx
-src/app/platform/command-center/search
-src/app/platform/command-center/search/page.tsx
-src/app/platform/command-center/recent-activity
-src/app/platform/command-center/recent-activity/page.tsx
-src/app/platform/command-center/quick-actions
-src/app/platform/command-center/quick-actions/page.tsx
-src/app/platform/command-center/page.tsx
-src/app/platform/(control)
-src/app/platform/(control)/tenants
-src/app/platform/(control)/tenants/page.tsx
-src/app/platform/(control)/compliance
-src/app/platform/(control)/compliance/page.tsx
-src/app/platform/(control)/system
-src/app/platform/(control)/system/page.tsx
-src/app/platform/(control)/support
-src/app/platform/(control)/support/page.tsx
-src/app/platform/(control)/users
-src/app/platform/(control)/users/page.tsx
+├── analytics
+│   ├── anomaly-detection
+│   ├── dashboards
+│   ├── events
+│   ├── exports
+│   ├── kpi
+│   ├── metrics
+│   ├── scheduled-reports
+│   ├── telemetry
+│   └── tracing
+├── app
+│   ├── access
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   ├── api
+│   │   ├── access
+│   │   │   └── validate
+│   │   │       └── route.ts
+│   │   ├── access-map
+│   │   │   └── route.ts
+│   │   ├── ai
+│   │   │   └── route.ts
+│   │   ├── auth
+│   │   │   └── route.ts
+│   │   ├── carrier
+│   │   │   └── [tenantSlug]
+│   │   │       └── leased-fleet
+│   │   │           └── access-keys
+│   │   │               ├── create
+│   │   │               │   └── route.ts
+│   │   │               ├── revoke
+│   │   │               │   └── route.ts
+│   │   │               └── validate
+│   │   │                   └── route.ts
+│   │   ├── contracts
+│   │   │   └── route.ts
+│   │   ├── delivery-logs
+│   │   │   └── route.ts
+│   │   ├── event-registry
+│   │   │   └── route.ts
+│   │   ├── external-platforms
+│   │   │   └── route.ts
+│   │   ├── government
+│   │   │   └── route.ts
+│   │   ├── insurance
+│   │   │   └── route.ts
+│   │   ├── integrations
+│   │   ├── key-rotation
+│   │   │   └── route.ts
+│   │   ├── law-enforcement
+│   │   │   └── route.ts
+│   │   ├── leased-fleet
+│   │   │   ├── access-keys
+│   │   │   ├── dispatch
+│   │   │   ├── fleets
+│   │   │   ├── inheritance
+│   │   │   ├── loads
+│   │   │   │   └── route.ts
+│   │   │   ├── permissions
+│   │   │   ├── settlements
+│   │   │   └── users
+│   │   ├── mobile
+│   │   │   ├── _utils
+│   │   │   └── driver
+│   │   │       ├── alerts
+│   │   │       ├── auth
+│   │   │       ├── bol
+│   │   │       ├── compliance
+│   │   │       ├── dispatch
+│   │   │       ├── documents
+│   │   │       ├── eld
+│   │   │       │   ├── certification
+│   │   │       │   ├── events
+│   │   │       │   ├── logs
+│   │   │       │   ├── status
+│   │   │       │   ├── sync
+│   │   │       │   └── violations
+│   │   │       ├── events
+│   │   │       ├── financials
+│   │   │       ├── fuel
+│   │   │       ├── health
+│   │   │       ├── incidents
+│   │   │       ├── loads
+│   │   │       ├── media
+│   │   │       ├── notifications
+│   │   │       ├── profile
+│   │   │       ├── service
+│   │   │       ├── session
+│   │   │       ├── sync
+│   │   │       ├── tracking
+│   │   │       └── workforce
+│   │   ├── participant
+│   │   │   └── route.ts
+│   │   ├── payload-validation
+│   │   │   └── route.ts
+│   │   ├── platform
+│   │   │   └── control
+│   │   │       ├── access-keys
+│   │   │       │   ├── revoke
+│   │   │       │   │   └── route.ts
+│   │   │       │   └── route.ts
+│   │   │       ├── provisioning
+│   │   │       ├── subscriptions
+│   │   │       └── tenants
+│   │   ├── rate-limits
+│   │   │   └── route.ts
+│   │   ├── sandbox
+│   │   │   └── route.ts
+│   │   ├── schemas
+│   │   │   └── route.ts
+│   │   ├── service-request
+│   │   │   └── route.ts
+│   │   ├── system
+│   │   │   ├── alerts
+│   │   │   ├── automation
+│   │   │   ├── compliance
+│   │   │   ├── config
+│   │   │   ├── events
+│   │   │   ├── financials
+│   │   │   ├── loads
+│   │   │   ├── media
+│   │   │   ├── notifications
+│   │   │   ├── observability
+│   │   │   ├── operations
+│   │   │   ├── security
+│   │   │   └── simulation
+│   │   └── tenant
+│   │       └── route.ts
+│   ├── api-docs
+│   │   └── page.tsx
+│   ├── authority
+│   │   ├── government
+│   │   │   ├── agency-access
+│   │   │   │   └── page.tsx
+│   │   │   ├── audits
+│   │   │   │   └── page.tsx
+│   │   │   ├── compliance-review
+│   │   │   │   └── page.tsx
+│   │   │   ├── hazmat
+│   │   │   │   └── page.tsx
+│   │   │   ├── home
+│   │   │   │   └── page.tsx
+│   │   │   ├── inspections
+│   │   │   │   └── page.tsx
+│   │   │   ├── permits-authority
+│   │   │   │   └── page.tsx
+│   │   │   ├── regulatory-exchange
+│   │   │   │   └── page.tsx
+│   │   │   ├── safety-events
+│   │   │   │   └── page.tsx
+│   │   │   ├── submissions
+│   │   │   │   └── page.tsx
+│   │   │   ├── tax-exchange
+│   │   │   │   └── page.tsx
+│   │   │   └── page.tsx
+│   │   ├── insurance
+│   │   │   ├── access
+│   │   │   │   └── page.tsx
+│   │   │   ├── assigned-cases
+│   │   │   │   └── page.tsx
+│   │   │   ├── audit-access
+│   │   │   │   └── page.tsx
+│   │   │   ├── cargo-claims
+│   │   │   │   └── page.tsx
+│   │   │   ├── claims
+│   │   │   │   └── page.tsx
+│   │   │   ├── damage-evidence
+│   │   │   │   └── page.tsx
+│   │   │   ├── home
+│   │   │   │   └── page.tsx
+│   │   │   ├── liability
+│   │   │   │   └── page.tsx
+│   │   │   ├── policies
+│   │   │   │   └── page.tsx
+│   │   │   ├── repair-estimates
+│   │   │   │   └── page.tsx
+│   │   │   ├── requests
+│   │   │   │   └── page.tsx
+│   │   │   ├── settlements
+│   │   │   │   └── page.tsx
+│   │   │   └── page.tsx
+│   │   ├── law-enforcement
+│   │   │   ├── access
+│   │   │   │   └── page.tsx
+│   │   │   ├── accident-cases
+│   │   │   │   └── page.tsx
+│   │   │   ├── audit-access
+│   │   │   │   └── page.tsx
+│   │   │   ├── criminal-cases
+│   │   │   │   └── page.tsx
+│   │   │   ├── evidence
+│   │   │   │   └── page.tsx
+│   │   │   ├── home
+│   │   │   │   └── page.tsx
+│   │   │   ├── inspections
+│   │   │   │   └── page.tsx
+│   │   │   ├── police-reports
+│   │   │   │   └── page.tsx
+│   │   │   ├── requests
+│   │   │   │   └── page.tsx
+│   │   │   ├── violations
+│   │   │   │   └── page.tsx
+│   │   │   └── page.tsx
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   ├── carrier
+│   │   ├── [tenantSlug]
+│   │   │   ├── admin
+│   │   │   │   ├── activity
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── alerts
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── analytics
+│   │   │   │   │   ├── activity
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── driver-scoring
+│   │   │   │   ├── audit
+│   │   │   │   │   └── global
+│   │   │   │   ├── bol
+│   │   │   │   │   ├── approvals
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── downloads
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── drafts
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── packets
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── published
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── reissued
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── review
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── uploads
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── voided
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── brokerage
+│   │   │   │   │   ├── external
+│   │   │   │   │   │   ├── broker-feed
+│   │   │   │   │   │   ├── conversion
+│   │   │   │   │   │   ├── documents
+│   │   │   │   │   │   ├── exceptions
+│   │   │   │   │   │   ├── intake
+│   │   │   │   │   │   ├── rate-confirmations
+│   │   │   │   │   │   └── tender-review
+│   │   │   │   │   └── internal
+│   │   │   │   │       ├── awards
+│   │   │   │   │       ├── coverage
+│   │   │   │   │       ├── customers
+│   │   │   │   │       ├── invoicing
+│   │   │   │   │       ├── margins
+│   │   │   │   │       ├── quotes
+│   │   │   │   │       ├── shippers
+│   │   │   │   │       └── tenders
+│   │   │   │   ├── communication
+│   │   │   │   │   ├── log
+│   │   │   │   │   └── media
+│   │   │   │   │       ├── alerts-feed
+│   │   │   │   │       ├── archive
+│   │   │   │   │       ├── company-updates
+│   │   │   │   │       ├── driver-announcements
+│   │   │   │   │       ├── featured
+│   │   │   │   │       ├── news
+│   │   │   │   │       ├── podcasts
+│   │   │   │   │       ├── safety-bulletins
+│   │   │   │   │       ├── training-content
+│   │   │   │   │       └── page.tsx
+│   │   │   │   ├── compliance
+│   │   │   │   │   ├── dot
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── fmcsa
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── policies
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── policy-engine
+│   │   │   │   │   ├── procedures
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── safety
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── dashboard
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── documents
+│   │   │   │   │   ├── exports
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── library
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── reports
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── templates
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── uploads
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── drivers
+│   │   │   │   │   ├── directory
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── documents
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── notes
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── onboarding
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── permissions
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── profiles
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── equipment
+│   │   │   │   │   ├── acquisition
+│   │   │   │   │   │   ├── approvals
+│   │   │   │   │   │   ├── dealers
+│   │   │   │   │   │   ├── financing
+│   │   │   │   │   │   ├── lease-evals
+│   │   │   │   │   │   ├── onboarding
+│   │   │   │   │   │   ├── pipeline
+│   │   │   │   │   │   ├── quotes
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── driver-commerce
+│   │   │   │   │   │   ├── agreements
+│   │   │   │   │   │   ├── buyout
+│   │   │   │   │   │   ├── defaults
+│   │   │   │   │   │   ├── escrow
+│   │   │   │   │   │   ├── lease
+│   │   │   │   │   │   ├── lease-purchase
+│   │   │   │   │   │   ├── offers
+│   │   │   │   │   │   ├── payments
+│   │   │   │   │   │   ├── purchase
+│   │   │   │   │   │   ├── returns
+│   │   │   │   │   │   └── transfers
+│   │   │   │   │   ├── fleet
+│   │   │   │   │   │   ├── assignments
+│   │   │   │   │   │   ├── defects
+│   │   │   │   │   │   ├── inspections
+│   │   │   │   │   │   ├── maintenance
+│   │   │   │   │   │   ├── trailers
+│   │   │   │   │   │   └── units
+│   │   │   │   │   ├── lifecycle
+│   │   │   │   │   ├── maintenance
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── sales
+│   │   │   │   │   │   ├── aging-equipment
+│   │   │   │   │   │   ├── buyers
+│   │   │   │   │   │   ├── disposition
+│   │   │   │   │   │   ├── listings
+│   │   │   │   │   │   ├── offers
+│   │   │   │   │   │   ├── transfers
+│   │   │   │   │   │   ├── valuations
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── page.tsx
+│   │   │   │   │   └── page.tsx\012
+│   │   │   │   ├── financials
+│   │   │   │   │   ├── accounting
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── cash-flow
+│   │   │   │   │   │   ├── gap-analysis
+│   │   │   │   │   │   ├── projected-inflow
+│   │   │   │   │   │   └── projected-outflow
+│   │   │   │   │   ├── driver-benefits
+│   │   │   │   │   │   ├── bonuses
+│   │   │   │   │   │   ├── compliance
+│   │   │   │   │   │   ├── cost-allocation
+│   │   │   │   │   │   ├── dental
+│   │   │   │   │   │   ├── documents
+│   │   │   │   │   │   ├── eligibility
+│   │   │   │   │   │   ├── employee-deductions
+│   │   │   │   │   │   ├── employer-contributions
+│   │   │   │   │   │   ├── enrollments
+│   │   │   │   │   │   ├── health
+│   │   │   │   │   │   ├── incentives
+│   │   │   │   │   │   ├── insurance
+│   │   │   │   │   │   │   ├── accident
+│   │   │   │   │   │   │   ├── disability
+│   │   │   │   │   │   │   └── life
+│   │   │   │   │   │   ├── plans
+│   │   │   │   │   │   ├── reimbursements
+│   │   │   │   │   │   ├── retirement
+│   │   │   │   │   │   ├── stipends
+│   │   │   │   │   │   ├── time-off
+│   │   │   │   │   │   │   ├── pto
+│   │   │   │   │   │   │   ├── sick
+│   │   │   │   │   │   │   └── vacation
+│   │   │   │   │   │   └── vision
+│   │   │   │   │   ├── overhead
+│   │   │   │   │   │   ├── allocations
+│   │   │   │   │   │   ├── categories
+│   │   │   │   │   │   ├── cost-centers
+│   │   │   │   │   │   ├── facilities
+│   │   │   │   │   │   ├── fixed-costs
+│   │   │   │   │   │   ├── insurance-overhead
+│   │   │   │   │   │   ├── per-driver
+│   │   │   │   │   │   ├── per-load
+│   │   │   │   │   │   ├── per-truck
+│   │   │   │   │   │   ├── recurring
+│   │   │   │   │   │   ├── subscriptions
+│   │   │   │   │   │   ├── utilities
+│   │   │   │   │   │   └── variable-costs
+│   │   │   │   │   ├── payables
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── payroll
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── receivables
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── settlements
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── tax
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── incidents
+│   │   │   │   │   ├── accidents
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── criminal
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── osd
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── leased-fleet
+│   │   │   │   │   ├── access-keys
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── communications
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── compliance
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── dispatch
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── documents
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── drivers
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── equipment
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── fleets
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── inheritance
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── loads
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── onboarding
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── overview
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── permissions
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── reporting
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── settlements
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── users
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── operations
+│   │   │   │   │   ├── dispatch
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── dispatch-board
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── event-log
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── exceptions
+│   │   │   │   │   ├── fuel
+│   │   │   │   │   │   ├── analytics
+│   │   │   │   │   │   ├── cards
+│   │   │   │   │   │   ├── optimization
+│   │   │   │   │   │   ├── pricing
+│   │   │   │   │   │   ├── providers
+│   │   │   │   │   │   ├── transactions
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── insurance
+│   │   │   │   │   ├── load-lifecycle
+│   │   │   │   │   ├── loads
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── media-intel
+│   │   │   │   │   │   ├── ai-analysis
+│   │   │   │   │   │   ├── alerts
+│   │   │   │   │   │   ├── capture
+│   │   │   │   │   │   │   ├── audio
+│   │   │   │   │   │   │   ├── images
+│   │   │   │   │   │   │   ├── live-stream
+│   │   │   │   │   │   │   ├── screen-recordings
+│   │   │   │   │   │   │   └── video
+│   │   │   │   │   │   ├── coaching
+│   │   │   │   │   │   ├── compliance
+│   │   │   │   │   │   ├── detections
+│   │   │   │   │   │   ├── driver-feedback
+│   │   │   │   │   │   ├── events
+│   │   │   │   │   │   ├── safety
+│   │   │   │   │   │   ├── scoring-inputs
+│   │   │   │   │   │   ├── tagging
+│   │   │   │   │   │   ├── timeline
+│   │   │   │   │   │   ├── transcription
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── readiness
+│   │   │   │   │   ├── revenue-recovery
+│   │   │   │   │   │   ├── accessorials
+│   │   │   │   │   │   ├── detention
+│   │   │   │   │   │   ├── layover
+│   │   │   │   │   │   └── tonu
+│   │   │   │   │   ├── risk-routing
+│   │   │   │   │   ├── tracking
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── trips
+│   │   │   │   │       └── page.tsx
+│   │   │   │   ├── registry
+│   │   │   │   │   ├── contracts
+│   │   │   │   │   ├── customers
+│   │   │   │   │   ├── drivers
+│   │   │   │   │   ├── equipment
+│   │   │   │   │   └── vendors
+│   │   │   │   ├── service
+│   │   │   │   │   ├── requests
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── work-orders
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── system
+│   │   │   │   │   ├── alerts
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── notifications
+│   │   │   │   ├── layout.tsx
+│   │   │   │   └── page.tsx
+│   │   │   ├── leased-fleet
+│   │   │   │   └── [leasedFleetSlug]
+│   │   │   │       ├── communications
+│   │   │   │       │   └── page.tsx
+│   │   │   │       ├── dispatch
+│   │   │   │       │   └── page.tsx
+│   │   │   │       ├── documents
+│   │   │   │       │   └── page.tsx
+│   │   │   │       ├── drivers
+│   │   │   │       │   └── page.tsx
+│   │   │   │       ├── equipment
+│   │   │   │       │   └── page.tsx
+│   │   │   │       ├── loads
+│   │   │   │       │   └── page.tsx
+│   │   │   │       ├── settlements
+│   │   │   │       │   └── page.tsx
+│   │   │   │       ├── layout.tsx
+│   │   │   │       └── page.tsx
+│   │   │   ├── leased-fleet-access
+│   │   │   │   └── page.tsx
+│   │   │   ├── layout.tsx
+│   │   │   └── page.tsx
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   ├── demo
+│   │   ├── custom
+│   │   │   └── page.tsx
+│   │   ├── tier-1
+│   │   │   └── page.tsx
+│   │   ├── tier-2
+│   │   │   └── page.tsx
+│   │   ├── tier-3
+│   │   │   └── page.tsx
+│   │   ├── tier-4
+│   │   │   └── page.tsx
+│   │   ├── tier-5
+│   │   │   └── page.tsx
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   ├── external
+│   │   ├── participant
+│   │   │   ├── access
+│   │   │   │   └── page.tsx
+│   │   │   ├── bol
+│   │   │   │   └── page.tsx
+│   │   │   ├── communication
+│   │   │   │   └── page.tsx
+│   │   │   ├── documents
+│   │   │   │   └── page.tsx
+│   │   │   ├── home
+│   │   │   │   └── page.tsx
+│   │   │   ├── issues
+│   │   │   │   └── page.tsx
+│   │   │   ├── pod
+│   │   │   │   └── page.tsx
+│   │   │   ├── receipts
+│   │   │   │   └── page.tsx
+│   │   │   ├── shipments
+│   │   │   │   └── page.tsx
+│   │   │   ├── support
+│   │   │   │   └── page.tsx
+│   │   │   ├── tracking
+│   │   │   │   └── page.tsx
+│   │   │   └── page.tsx
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   ├── legal
+│   │   └── page.tsx
+│   ├── licensing
+│   │   └── page.tsx
+│   ├── mobile
+│   │   ├── app
+│   │   │   ├── driver
+│   │   │   │   ├── bol
+│   │   │   │   │   ├── active
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── attachments
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── delivery
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── fallback
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── pickup
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── signatures
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── communication
+│   │   │   │   │   ├── alerts
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── dispatch-comms
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── compliance
+│   │   │   │   │   ├── active-load
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── alerts
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── authority
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── cab-card
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── emergency
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── hazmat
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── inspections
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── insurance
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── logs
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── permits
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── placards
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── routing
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── violations
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── dashboard
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── dispatch
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── eld
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── equipment
+│   │   │   │   │   ├── assigned-unit
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── defects
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── inspections
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── maintenance
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── service-status
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── failed-sync
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── financial-lite
+│   │   │   │   │   ├── expenses
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── fuel
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── settlements
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── incidents
+│   │   │   │   │   ├── accidents
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── criminal
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── evidence
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── osd
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── loads
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── local-drafts
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── media
+│   │   │   │   │   ├── feed
+│   │   │   │   │   ├── news
+│   │   │   │   │   ├── performance
+│   │   │   │   │   └── podcasts
+│   │   │   │   ├── navigation
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── offline
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── pending-sync
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── profile
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── receipts-pending
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── recovery
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── retry
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── service
+│   │   │   │   │   ├── history
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── request
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── support
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── tracking
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── trips
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── workforce
+│   │   │   │   │   ├── benefits
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   ├── time-off
+│   │   │   │   │   │   └── page.tsx
+│   │   │   │   │   └── page.tsx
+│   │   │   │   ├── layout.tsx
+│   │   │   │   └── page.tsx
+│   │   │   └── page.tsx
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   ├── platform
+│   │   ├── (control)
+│   │   │   ├── compliance
+│   │   │   │   └── page.tsx
+│   │   │   ├── support
+│   │   │   │   └── page.tsx
+│   │   │   ├── system
+│   │   │   │   └── page.tsx
+│   │   │   └── users
+│   │   │       └── page.tsx\012
+│   │   ├── automation
+│   │   │   ├── actions
+│   │   │   │   └── page.tsx
+│   │   │   ├── logs
+│   │   │   │   └── page.tsx
+│   │   │   ├── rules
+│   │   │   │   └── page.tsx
+│   │   │   ├── simulator
+│   │   │   │   └── page.tsx
+│   │   │   ├── triggers
+│   │   │   │   └── page.tsx
+│   │   │   └── page.tsx
+│   │   ├── billing
+│   │   │   └── page.tsx
+│   │   ├── branding
+│   │   │   └── page.tsx
+│   │   ├── command-center
+│   │   │   ├── activity
+│   │   │   │   └── page.tsx
+│   │   │   ├── pinned-entities
+│   │   │   │   └── page.tsx
+│   │   │   ├── quick-actions
+│   │   │   │   └── page.tsx
+│   │   │   ├── recent-activity
+│   │   │   │   └── page.tsx
+│   │   │   ├── search
+│   │   │   │   └── page.tsx
+│   │   │   ├── status
+│   │   │   │   └── page.tsx
+│   │   │   └── page.tsx
+│   │   ├── control
+│   │   │   ├── access-keys
+│   │   │   │   └── page.tsx
+│   │   │   ├── feature-flags
+│   │   │   │   └── page.tsx
+│   │   │   ├── logs
+│   │   │   │   └── page.tsx
+│   │   │   ├── provisioning
+│   │   │   │   └── page.tsx
+│   │   │   ├── subscriptions
+│   │   │   │   └── page.tsx
+│   │   │   └── tenants
+│   │   │       └── page.tsx
+│   │   ├── health
+│   │   │   └── page.tsx
+│   │   ├── integrations
+│   │   │   └── page.tsx
+│   │   ├── modules
+│   │   │   └── page.tsx
+│   │   ├── notifications
+│   │   │   ├── alert-rules
+│   │   │   │   └── page.tsx
+│   │   │   ├── channels
+│   │   │   │   └── page.tsx
+│   │   │   ├── delivery-logs
+│   │   │   │   └── page.tsx
+│   │   │   ├── escalation
+│   │   │   │   └── page.tsx
+│   │   │   ├── templates
+│   │   │   │   └── page.tsx
+│   │   │   └── page.tsx
+│   │   ├── onboarding
+│   │   │   └── page.tsx
+│   │   ├── registry
+│   │   │   ├── contacts
+│   │   │   │   └── page.tsx
+│   │   │   ├── contracts
+│   │   │   │   └── page.tsx
+│   │   │   ├── entities
+│   │   │   │   └── page.tsx
+│   │   │   ├── identifiers
+│   │   │   │   └── page.tsx
+│   │   │   ├── mappings
+│   │   │   │   └── page.tsx
+│   │   │   ├── policies
+│   │   │   │   └── page.tsx
+│   │   │   ├── presets
+│   │   │   │   └── page.tsx
+│   │   │   ├── relationships
+│   │   │   │   └── page.tsx
+│   │   │   ├── schemas
+│   │   │   │   └── page.tsx
+│   │   │   └── page.tsx
+│   │   ├── security
+│   │   │   ├── audit
+│   │   │   │   └── page.tsx
+│   │   │   ├── authentication
+│   │   │   │   └── page.tsx
+│   │   │   ├── authorization
+│   │   │   │   └── page.tsx
+│   │   │   ├── identity
+│   │   │   │   └── page.tsx
+│   │   │   ├── mfa
+│   │   │   │   └── page.tsx
+│   │   │   ├── policy-engine
+│   │   │   │   └── page.tsx
+│   │   │   ├── sessions
+│   │   │   │   └── page.tsx
+│   │   │   ├── testing-logs
+│   │   │   │   └── page.tsx
+│   │   │   ├── trust-zones
+│   │   │   │   └── page.tsx
+│   │   │   ├── zero-trust
+│   │   │   │   └── page.tsx
+│   │   │   └── page.tsx
+│   │   ├── subscriptions
+│   │   │   ├── add-ons
+│   │   │   │   └── page.tsx
+│   │   │   ├── billing-rules
+│   │   │   │   └── page.tsx
+│   │   │   ├── credits
+│   │   │   │   └── page.tsx
+│   │   │   ├── entitlements
+│   │   │   │   └── page.tsx
+│   │   │   ├── external
+│   │   │   │   └── page.tsx
+│   │   │   ├── government
+│   │   │   │   └── page.tsx
+│   │   │   ├── plans
+│   │   │   │   └── page.tsx
+│   │   │   ├── settlements
+│   │   │   │   └── page.tsx
+│   │   │   ├── subsidies
+│   │   │   │   └── page.tsx
+│   │   │   ├── tenant
+│   │   │   │   └── page.tsx
+│   │   │   ├── usage
+│   │   │   │   └── page.tsx
+│   │   │   └── page.tsx
+│   │   ├── tenant-config
+│   │   │   ├── capability-mapping
+│   │   │   │   └── page.tsx
+│   │   │   ├── disabled
+│   │   │   │   └── page.tsx
+│   │   │   ├── enabled
+│   │   │   │   └── page.tsx
+│   │   │   ├── entitlements
+│   │   │   │   └── page.tsx
+│   │   │   ├── feature-flags
+│   │   │   │   └── page.tsx
+│   │   │   ├── module-dependencies
+│   │   │   │   └── page.tsx
+│   │   │   ├── overrides
+│   │   │   │   └── page.tsx
+│   │   │   └── page.tsx
+│   │   ├── tenants
+│   │   │   ├── [tenantSlug]
+│   │   │   │   └── page.tsx
+│   │   │   └── page.tsx
+│   │   ├── trust
+│   │   │   └── page.tsx
+│   │   ├── users
+│   │   │   └── page.tsx
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   ├── simulation
+│   │   ├── layout.tsx
+│   │   └── page.tsx
+│   ├── layout.tsx
+│   └── page.tsx
+├── components
+│   ├── asset-service
+│   │   ├── apu
+│   │   ├── assignments
+│   │   ├── defects
+│   │   ├── inspections
+│   │   ├── inventory
+│   │   ├── maintenance
+│   │   ├── parts
+│   │   ├── service
+│   │   ├── trailers
+│   │   ├── units
+│   │   ├── vendors
+│   │   └── work-orders
+│   ├── audit
+│   ├── automation
+│   ├── carrier
+│   │   └── control
+│   │       ├── cards
+│   │       │   ├── ControlStatCard.tsx
+│   │       │   └── StatusBadge.tsx
+│   │       ├── lists
+│   │       │   ├── ModuleRegistryList.tsx
+│   │       │   └── RoleAccessList.tsx
+│   │       ├── sections
+│   │       │   ├── AccessControlSection.tsx
+│   │       │   ├── BrandingSection.tsx
+│   │       │   ├── CarrierIdentitySection.tsx
+│   │       │   ├── ControlHero.tsx
+│   │       │   ├── LaunchReadinessSection.tsx
+│   │       │   ├── ModuleGovernanceSection.tsx
+│   │       │   └── SystemSetupSection.tsx
+│   │       └── CarrierControlCenter.tsx
+│   ├── charts
+│   │   ├── bar
+│   │   ├── heatmap
+│   │   ├── kpi
+│   │   ├── line
+│   │   ├── pie
+│   │   └── trend
+│   ├── communication
+│   ├── compliance
+│   │   ├── audits
+│   │   ├── authority
+│   │   ├── cab-cards
+│   │   ├── corrective-actions
+│   │   ├── dot
+│   │   ├── expirations
+│   │   ├── findings
+│   │   ├── fmcsa
+│   │   ├── hazmat
+│   │   ├── insurance
+│   │   ├── permits
+│   │   └── violations
+│   ├── documents
+│   │   ├── annotations
+│   │   ├── builders
+│   │   │   ├── bol
+│   │   │   ├── compliance-packets
+│   │   │   ├── incident-packets
+│   │   │   ├── payroll
+│   │   │   └── settlements
+│   │   ├── file-preview
+│   │   ├── image-viewer
+│   │   ├── pdf-viewer
+│   │   ├── signatures
+│   │   ├── stamps
+│   │   ├── uploaders
+│   │   │   ├── camera-capture
+│   │   │   ├── drag-drop
+│   │   │   ├── file-upload
+│   │   │   └── scanners
+│   │   └── viewers
+│   ├── domain
+│   ├── evidence
+│   ├── exceptions
+│   ├── financial
+│   │   ├── 1099
+│   │   ├── adjustments
+│   │   ├── bills
+│   │   ├── bonuses
+│   │   ├── deductions
+│   │   ├── disputes
+│   │   ├── hvut-2290
+│   │   ├── ifta
+│   │   ├── invoices
+│   │   ├── irp
+│   │   ├── payments
+│   │   ├── payroll
+│   │   ├── publish-actions
+│   │   ├── reconciliation
+│   │   ├── reissue-actions
+│   │   ├── settlement-builder
+│   │   ├── summary
+│   │   ├── tax
+│   │   ├── trip-lines
+│   │   └── void-actions
+│   ├── incident-case
+│   │   ├── accidents
+│   │   ├── attachments
+│   │   ├── case-panel
+│   │   ├── chain-of-custody
+│   │   ├── claims
+│   │   ├── criminal
+│   │   ├── evidence
+│   │   ├── legal-hold
+│   │   ├── liability
+│   │   ├── osd
+│   │   └── timeline
+│   ├── integrations
+│   ├── layout
+│   │   ├── columns
+│   │   ├── containers
+│   │   ├── dividers
+│   │   ├── frames
+│   │   ├── grid
+│   │   ├── page-frame
+│   │   ├── panel-frame
+│   │   ├── rails
+│   │   │   └── CarrierCommandRail.tsx
+│   │   ├── section-frame
+│   │   ├── shells
+│   │   ├── spacing
+│   │   ├── stack
+│   │   ├── surfaces
+│   │   ├── tiles
+│   │   ├── AppShell.tsx
+│   │   ├── LeasedFleetShell.tsx
+│   │   └── PlatformShell.tsx
+│   ├── leased-fleet
+│   ├── maps
+│   │   ├── clusters
+│   │   ├── geofencing
+│   │   ├── pins
+│   │   ├── route-map
+│   │   └── tracking-map
+│   ├── media
+│   │   ├── clips
+│   │   ├── feed
+│   │   ├── news
+│   │   ├── player
+│   │   ├── podcast
+│   │   ├── recorder
+│   │   ├── stream
+│   │   └── upload
+│   ├── mobile
+│   ├── navigation
+│   │   ├── admin
+│   │   ├── breadcrumbs
+│   │   ├── command
+│   │   ├── driver
+│   │   ├── pills
+│   │   ├── quick-actions
+│   │   ├── search-launcher
+│   │   ├── shared
+│   │   ├── sidebar
+│   │   ├── steps
+│   │   ├── tabs
+│   │   └── topbar
+│   ├── observability
+│   ├── operations
+│   ├── records
+│   ├── security
+│   │   ├── access-control
+│   │   ├── audit
+│   │   ├── auth
+│   │   ├── guards
+│   │   ├── mfa
+│   │   ├── permissions
+│   │   ├── roles
+│   │   ├── session
+│   │   ├── sso
+│   │   ├── AccessOverlay.tsx
+│   │   ├── FeatureGuard.tsx
+│   │   └── LeasedFleetGuard.tsx
+│   ├── simulation
+│   ├── status
+│   │   └── StatusModule.tsx
+│   ├── system
+│   │   ├── alerts
+│   │   └── notifications
+│   ├── ui
+│   │   ├── alerts
+│   │   ├── badges
+│   │   ├── buttons
+│   │   ├── cards
+│   │   ├── chips
+│   │   ├── drawers
+│   │   ├── dropdowns
+│   │   ├── empty-states
+│   │   ├── error-states
+│   │   ├── filters
+│   │   ├── inputs
+│   │   ├── lists
+│   │   ├── loading
+│   │   ├── menus
+│   │   ├── modals
+│   │   ├── pagination
+│   │   ├── search
+│   │   ├── selects
+│   │   ├── sheets
+│   │   ├── skeletons
+│   │   ├── sort
+│   │   ├── tables
+│   │   ├── toasts
+│   │   ├── toggles
+│   │   ├── tooltips
+│   │   └── DevPlaceholder.tsx
+│   └── workflow
+├── config
+│   ├── api
+│   ├── carrier
+│   │   └── establishment.ts
+│   ├── database
+│   ├── deployment
+│   ├── environment
+│   ├── feature-flags
+│   ├── logging
+│   ├── monitoring
+│   ├── navigation
+│   │   ├── admin.ts
+│   │   ├── carrier.ts
+│   │   ├── driver.ts
+│   │   ├── leasedFleet.ts
+│   │   ├── platform.ts
+│   │   ├── resolver.ts
+│   │   └── welcome.ts
+│   ├── routing
+│   ├── runtime
+│   ├── security
+│   ├── shell
+│   │   └── modeConfig.ts
+│   ├── storage
+│   ├── system
+│   │   └── commandPreviewMap.ts
+│   ├── version
+│   ├── workers
+│   ├── system.ts
+│   └── version.generated.ts
+├── database
+│   ├── audit
+│   ├── functions
+│   ├── migrations
+│   ├── rls
+│   ├── schema
+│   │   ├── asset
+│   │   ├── auth
+│   │   ├── compliance
+│   │   ├── document
+│   │   ├── financial
+│   │   ├── incident
+│   │   ├── integrations
+│   │   ├── operations
+│   │   └── tenant
+│   └── seed
+├── design
+│   ├── icons
+│   ├── illustrations
+│   ├── themes
+│   └── tokens
+├── engines
+│   ├── asset-service
+│   │   ├── apu
+│   │   ├── assignments
+│   │   ├── defects
+│   │   ├── inspections
+│   │   ├── inventory
+│   │   ├── maintenance
+│   │   ├── parts
+│   │   ├── service-requests
+│   │   ├── trailers
+│   │   ├── units
+│   │   ├── vendors
+│   │   └── work-orders
+│   ├── compliance-authority
+│   │   ├── audits
+│   │   ├── authority
+│   │   ├── cab-cards
+│   │   ├── corrective-actions
+│   │   ├── credentials
+│   │   ├── dot
+│   │   ├── expirations
+│   │   ├── findings
+│   │   ├── fmcsa
+│   │   ├── hazmat
+│   │   ├── permits
+│   │   └── safety
+│   ├── conflict-resolution
+│   │   ├── audit
+│   │   ├── disputes
+│   │   ├── exceptions
+│   │   ├── flags
+│   │   ├── holds
+│   │   ├── mismatches
+│   │   ├── reconciliation
+│   │   ├── resolution
+│   │   └── retry
+│   ├── document-evidence
+│   │   ├── annotations
+│   │   ├── chain-of-custody
+│   │   ├── downloads
+│   │   ├── evidence
+│   │   ├── export-log
+│   │   ├── legal-hold
+│   │   ├── library
+│   │   ├── packets
+│   │   ├── reports
+│   │   ├── retention
+│   │   ├── signatures
+│   │   ├── templates
+│   │   └── uploads
+│   ├── financial
+│   │   ├── accounting
+│   │   ├── audit
+│   │   ├── exports
+│   │   ├── payables
+│   │   ├── payroll
+│   │   ├── pricing
+│   │   ├── receivables
+│   │   ├── reconciliation
+│   │   ├── settlements
+│   │   └── tax
+│   ├── iation-core
+│   │   ├── audit
+│   │   ├── classification
+│   │   ├── explanations
+│   │   ├── orchestration
+│   │   ├── prompting
+│   │   ├── recommendations
+│   │   └── tool-routing
+│   ├── identity-access
+│   │   ├── audit
+│   │   ├── auth
+│   │   ├── enforcement
+│   │   ├── external-access
+│   │   ├── mfa
+│   │   ├── permissions
+│   │   ├── policies
+│   │   ├── roles
+│   │   ├── sessions
+│   │   └── tenant-isolation
+│   ├── incident-case
+│   │   ├── accidents
+│   │   ├── audit
+│   │   ├── chain-of-custody
+│   │   ├── claims
+│   │   ├── criminal
+│   │   ├── evidence
+│   │   ├── liability
+│   │   ├── linked-records
+│   │   ├── osd
+│   │   └── timeline
+│   ├── integration-reliability
+│   │   ├── api
+│   │   ├── audit
+│   │   ├── contracts
+│   │   ├── delivery
+│   │   ├── external-platforms
+│   │   ├── idempotency
+│   │   ├── payload-validation
+│   │   ├── rate-limits
+│   │   ├── reconciliation
+│   │   ├── replay
+│   │   ├── retries
+│   │   ├── sandbox
+│   │   ├── schemas
+│   │   ├── simulation
+│   │   └── webhooks
+│   ├── mobility-sync
+│   │   ├── capture
+│   │   ├── driver-app
+│   │   ├── failed-sync
+│   │   ├── local-drafts
+│   │   ├── offline
+│   │   ├── pending-sync
+│   │   ├── receipts
+│   │   ├── recovery
+│   │   ├── retry
+│   │   └── sync-queue
+│   ├── operations
+│   │   ├── arrivals-departures
+│   │   ├── breakdowns
+│   │   ├── cash-advances
+│   │   ├── detention-layover
+│   │   ├── dispatch
+│   │   ├── fuel
+│   │   ├── loads
+│   │   ├── navigation
+│   │   ├── service-request
+│   │   │   └── index.ts
+│   │   ├── shipment-visibility
+│   │   ├── tracking
+│   │   └── trips
+│   ├── tenant-platform
+│   │   ├── branding
+│   │   ├── capability-mapping
+│   │   ├── entitlements
+│   │   ├── feature-flags
+│   │   ├── module-dependencies
+│   │   ├── overrides
+│   │   ├── subscriptions
+│   │   ├── tenants
+│   │   └── tiers
+│   └── workflow-orchestration
+│       ├── actions
+│       ├── approvals
+│       ├── dependencies
+│       ├── lifecycle
+│       ├── queues
+│       ├── retries
+│       ├── schedulers
+│       ├── state-machines
+│       ├── triggers
+│       └── workflows
+├── globals
+│   ├── branding
+│   ├── command
+│   ├── errors
+│   ├── exports
+│   ├── footer
+│   ├── header
+│   ├── layout
+│   ├── metadata
+│   ├── modals
+│   ├── notifications
+│   ├── preview
+│   ├── providers
+│   └── styles
+├── hooks
+│   ├── asset-service
+│   ├── auth
+│   │   ├── useAuthUser
+│   │   ├── useMfaState
+│   │   ├── useRefreshSession
+│   │   ├── useRequireAuth
+│   │   ├── useRequirePermission
+│   │   ├── useRequireRole
+│   │   ├── useSession
+│   │   └── useSsoState
+│   ├── compliance
+│   │   ├── useAudits
+│   │   ├── useAuthorityStatus
+│   │   ├── useCabCards
+│   │   ├── useCorrectiveActions
+│   │   ├── useDOTCompliance
+│   │   ├── useExpirations
+│   │   ├── useFMCSACompliance
+│   │   ├── useFindings
+│   │   ├── useHazmatRouting
+│   │   ├── useInsuranceCompliance
+│   │   ├── usePermits
+│   │   └── useViolations
+│   ├── compliance-authority
+│   ├── conflict-resolution
+│   ├── data
+│   │   ├── useDebounce
+│   │   ├── useInfiniteScroll
+│   │   ├── useMutationState
+│   │   ├── useOptimisticState
+│   │   ├── usePolling
+│   │   ├── useQueryState
+│   │   ├── useRealtimeChannel
+│   │   ├── useSelectionState
+│   │   └── useThrottle
+│   ├── document-evidence
+│   ├── documents
+│   │   ├── useAnnotations
+│   │   ├── useBolBuilder
+│   │   ├── useCameraCapture
+│   │   ├── useCompliancePacket
+│   │   ├── useDocumentLibrary
+│   │   ├── useDocumentViewer
+│   │   ├── useDragDropUpload
+│   │   ├── useFilePreview
+│   │   ├── useImageViewer
+│   │   ├── useIncidentPacket
+│   │   ├── usePayrollDocument
+│   │   ├── usePdfViewer
+│   │   ├── useScannerCapture
+│   │   ├── useSettlementDocument
+│   │   ├── useSignatureCapture
+│   │   └── useUploadFile
+│   ├── equipment
+│   │   ├── useAPU
+│   │   ├── useAssignments
+│   │   ├── useDefects
+│   │   ├── useInspections
+│   │   ├── useMaintenance
+│   │   ├── usePartsInventory
+│   │   ├── useServiceRequests
+│   │   ├── useTrailers
+│   │   ├── useUnits
+│   │   ├── useVendors
+│   │   └── useWorkOrders
+│   ├── externals
+│   │   ├── useExternalAcknowledgements
+│   │   ├── useExternalAuditLog
+│   │   ├── useExternalPermissions
+│   │   ├── useExternalRequests
+│   │   ├── useExternalResponses
+│   │   ├── useExternalVisibility
+│   │   ├── useGovernmentAccess
+│   │   ├── useInsuranceAccess
+│   │   ├── useLawEnforcementAccess
+│   │   └── useParticipantAccess
+│   ├── financial
+│   ├── financials
+│   │   ├── useForm1099
+│   │   ├── useHVUT2290
+│   │   ├── useIFTA
+│   │   ├── useIRP
+│   │   ├── useLedger
+│   │   ├── usePayables
+│   │   ├── usePayrollBuilder
+│   │   ├── usePayrollCalculations
+│   │   ├── usePayrollDisputes
+│   │   ├── usePayrollPublish
+│   │   ├── usePayrollReissue
+│   │   ├── usePayrollVoid
+│   │   ├── useReceivables
+│   │   ├── useReconciliation
+│   │   ├── useSettlementBuilder
+│   │   ├── useSettlementCalculations
+│   │   ├── useSettlementDisputes
+│   │   ├── useSettlementPublish
+│   │   ├── useSettlementReissue
+│   │   ├── useSettlementVoid
+│   │   └── useTaxFilings
+│   ├── iation-core
+│   ├── identity-access
+│   ├── incident-case
+│   ├── incidents
+│   │   ├── useAccidentCase
+│   │   ├── useAttachments
+│   │   ├── useCaseTimeline
+│   │   ├── useChainOfCustody
+│   │   ├── useClaimsCase
+│   │   ├── useCriminalCase
+│   │   ├── useEvidenceCollection
+│   │   ├── useLegalHold
+│   │   ├── useLiabilityCase
+│   │   └── useOSDCase
+│   ├── integration-reliability
+│   ├── integrations
+│   │   ├── useBestpassIntegration
+│   │   ├── useELDIntegration
+│   │   ├── useExportGenerator
+│   │   ├── useImportParser
+│   │   ├── useMotiveIntegration
+│   │   ├── useReconciliationMonitor
+│   │   ├── useWebhookState
+│   │   └── useWexIntegration
+│   ├── mobile
+│   │   ├── useDriverBOL
+│   │   ├── useDriverCommunication
+│   │   ├── useDriverCompliance
+│   │   ├── useDriverDashboard
+│   │   ├── useDriverDispatch
+│   │   ├── useDriverELD
+│   │   ├── useDriverEquipment
+│   │   ├── useDriverFinancialLite
+│   │   ├── useDriverIncidents
+│   │   ├── useDriverNavigation
+│   │   ├── useDriverProfile
+│   │   ├── useDriverSupport
+│   │   ├── useDriverTracking
+│   │   ├── useDriverTrips
+│   │   ├── useDriverWorkforce
+│   │   ├── useFailedSync
+│   │   ├── useOfflineState
+│   │   ├── usePendingSync
+│   │   ├── useRecoveryState
+│   │   ├── useRetrySync
+│   │   └── useSyncQueue
+│   ├── mobility-sync
+│   ├── navigation
+│   │   ├── useBreadcrumbs
+│   │   ├── useCommandPalette
+│   │   ├── usePageFilters
+│   │   ├── usePageMeta
+│   │   ├── usePageTitle
+│   │   ├── usePagination
+│   │   ├── useQuickActions
+│   │   ├── useRouteState
+│   │   └── useSearchLauncher
+│   ├── operations
+│   │   ├── useArrivalsDepartures
+│   │   ├── useBreakdowns
+│   │   ├── useCashAdvances
+│   │   ├── useDetentionLayover
+│   │   ├── useDispatch
+│   │   ├── useFuelOperations
+│   │   ├── useLoads
+│   │   ├── useNavigation
+│   │   ├── useShipmentVisibility
+│   │   ├── useTracking
+│   │   └── useTrips
+│   ├── security
+│   │   ├── useAccessControl
+│   │   ├── useAuditTrail
+│   │   ├── useGuards
+│   │   ├── usePermissions
+│   │   ├── useRoles
+│   │   ├── useSessionSecurity
+│   │   └── useZeroTrust
+│   ├── system
+│   │   ├── useConnectivity
+│   │   ├── useDeviceType
+│   │   ├── useKeyboardShortcuts
+│   │   ├── useNetworkState
+│   │   ├── usePdfMode
+│   │   ├── usePrintMode
+│   │   ├── useReducedMotion
+│   │   ├── useThemeMode
+│   │   └── useViewport
+│   ├── tenant
+│   │   ├── useTenant
+│   │   ├── useTenantBranding
+│   │   ├── useTenantCapabilities
+│   │   ├── useTenantContext
+│   │   ├── useTenantIsolation
+│   │   ├── useTenantModules
+│   │   ├── useTenantOverrides
+│   │   └── useTenantSubscription
+│   ├── tenant-platform
+│   ├── ui
+│   │   ├── useBanner
+│   │   ├── useConfirm
+│   │   ├── useDrawer
+│   │   ├── useEmptyState
+│   │   ├── useErrorState
+│   │   ├── useLoadingState
+│   │   ├── useModal
+│   │   ├── useSheet
+│   │   ├── useToast
+│   │   └── useTooltip
+│   └── workflow-orchestration
+├── lib
+│   ├── audit
+│   ├── auth
+│   ├── automation
+│   │   ├── actions
+│   │   ├── engine
+│   │   ├── rules
+│   │   │   └── types.ts
+│   │   ├── scheduler
+│   │   ├── triggers
+│   │   └── workflows
+│   ├── carrier
+│   │   └── control
+│   │       └── mockControlData.ts
+│   ├── config
+│   │   ├── env
+│   │   │   └── types.ts
+│   │   ├── features
+│   │   │   ├── hasFeature.ts
+│   │   │   ├── tierFeatures.ts
+│   │   │   └── types.ts
+│   │   ├── flags
+│   │   ├── runtime
+│   │   └── tenants
+│   ├── domain
+│   │   ├── compliance
+│   │   ├── financials
+│   │   ├── loads
+│   │   │   └── types.ts
+│   │   ├── media
+│   │   │   └── types.ts
+│   │   └── operations
+│   ├── domain-colors
+│   ├── eld
+│   │   ├── calculations
+│   │   ├── engine
+│   │   ├── storage
+│   │   ├── transitions
+│   │   └── validators
+│   ├── exports
+│   ├── feature-flags
+│   ├── formatting
+│   ├── integrations
+│   │   ├── accounting
+│   │   ├── adapters
+│   │   ├── brokerage
+│   │   ├── eld
+│   │   │   ├── adapters
+│   │   │   ├── motive
+│   │   │   ├── normalizers
+│   │   │   ├── samsara
+│   │   │   └── webhooks
+│   │   ├── fuel
+│   │   ├── normalizers
+│   │   ├── notifications
+│   │   ├── tracking
+│   │   ├── webhooks
+│   │   └── types.ts
+│   ├── leased-fleet
+│   │   ├── access-keys
+│   │   │   ├── createRecord.ts
+│   │   │   ├── generate.ts
+│   │   │   ├── types.ts
+│   │   │   └── validate.ts
+│   │   ├── features
+│   │   ├── inheritance
+│   │   ├── permissions
+│   │   ├── scoping
+│   │   └── types
+│   ├── navigation
+│   ├── observability
+│   │   ├── audit
+│   │   │   └── types.ts
+│   │   ├── health
+│   │   ├── logs
+│   │   │   └── types.ts
+│   │   ├── metrics
+│   │   └── traces
+│   ├── permissions
+│   ├── platform
+│   │   └── tenant
+│   │       ├── record.ts
+│   │       └── types.ts
+│   ├── routing
+│   ├── security
+│   │   ├── access-keys
+│   │   │   ├── createRecord.ts
+│   │   │   ├── generate.ts
+│   │   │   ├── hash.ts
+│   │   │   ├── store.ts
+│   │   │   ├── types.ts
+│   │   │   └── validate.ts
+│   │   ├── auth
+│   │   ├── guards
+│   │   ├── permissions
+│   │   │   └── permissions.ts
+│   │   ├── policies
+│   │   ├── roles
+│   │   │   └── roles.ts
+│   │   ├── access-audit.ts
+│   │   ├── enforceLeasedFleetAccess.ts
+│   │   ├── rate-limit.ts
+│   │   ├── resolveRoutePolicy.ts
+│   │   ├── routePolicy.ts
+│   │   ├── useAccessGuard.ts
+│   │   └── useRouteGuard.ts
+│   ├── simulation
+│   │   ├── engine
+│   │   ├── generators
+│   │   ├── mocks
+│   │   ├── scenarios
+│   │   │   └── types.ts
+│   │   └── streams
+│   ├── storage
+│   │   └── pipeline
+│   │       └── runStoragePipeline.ts
+│   ├── system
+│   │   ├── alerts
+│   │   │   └── types.ts
+│   │   ├── events
+│   │   │   └── types.ts
+│   │   └── notifications
+│   │       └── types.ts
+│   ├── temp
+│   │   └── service-request-store.ts
+│   ├── uploads
+│   └── validation
+├── storage
+│   ├── audit
+│   ├── buckets
+│   │   ├── financial-records
+│   │   ├── general-documents
+│   │   ├── usadefense
+│   │   └── vaulted-vitals
+│   ├── chunking
+│   ├── compression
+│   ├── deletion
+│   ├── encryption
+│   ├── intake
+│   ├── malware-scan
+│   ├── previews
+│   ├── quarantine
+│   ├── restore
+│   ├── retention
+│   ├── sanitization
+│   ├── signed-urls
+│   └── validation
+├── store
+│   ├── alerts
+│   ├── analytics
+│   ├── assets
+│   ├── automation
+│   ├── client
+│   │   ├── alerts
+│   │   ├── eld
+│   │   ├── events
+│   │   ├── media
+│   │   └── notifications
+│   ├── compliance
+│   ├── config
+│   ├── conflicts
+│   ├── documents
+│   ├── eld
+│   ├── events
+│   ├── financial
+│   ├── financials
+│   ├── incidents
+│   ├── integrations
+│   ├── leased-fleet
+│   ├── loads
+│   ├── media
+│   ├── mobility
+│   ├── navigation
+│   ├── notifications
+│   ├── observability
+│   ├── operations
+│   ├── security
+│   ├── server
+│   │   ├── alerts
+│   │   ├── eld
+│   │   ├── events
+│   │   ├── media
+│   │   └── notifications
+│   ├── session
+│   ├── simulation
+│   ├── tenant
+│   ├── ui
+│   └── workflow
+├── types
+│   ├── api
+│   │   ├── contract
+│   │   ├── error
+│   │   ├── request
+│   │   ├── response
+│   │   ├── schema
+│   │   ├── signature
+│   │   └── webhook
+│   ├── asset-service
+│   ├── auth
+│   │   ├── mfa
+│   │   ├── permissions
+│   │   ├── roles
+│   │   ├── session
+│   │   ├── sso
+│   │   ├── tokens
+│   │   └── user
+│   ├── compliance
+│   │   ├── audit
+│   │   ├── authority
+│   │   ├── cab-card
+│   │   ├── claim
+│   │   ├── classification
+│   │   ├── corrective-action
+│   │   ├── dot
+│   │   ├── expiration
+│   │   ├── finding
+│   │   ├── fmcsa
+│   │   ├── hazmat
+│   │   ├── insurance
+│   │   ├── permit
+│   │   ├── policy
+│   │   ├── restriction
+│   │   ├── routing
+│   │   └── violation
+│   ├── compliance-authority
+│   ├── conflict-resolution
+│   ├── core
+│   │   ├── errors
+│   │   ├── filters
+│   │   ├── ids
+│   │   ├── pagination
+│   │   ├── responses
+│   │   ├── sorting
+│   │   ├── status
+│   │   └── timestamps
+│   ├── document-evidence
+│   ├── documents
+│   │   ├── archive
+│   │   ├── bol
+│   │   ├── compliance-packet
+│   │   ├── document
+│   │   ├── incident-packet
+│   │   ├── payroll
+│   │   ├── seal
+│   │   ├── settlement
+│   │   ├── stamp
+│   │   ├── template
+│   │   └── version
+│   ├── equipment
+│   │   ├── apu
+│   │   ├── assignment
+│   │   ├── defect
+│   │   ├── inspection
+│   │   ├── inventory
+│   │   ├── maintenance
+│   │   ├── part
+│   │   ├── service
+│   │   ├── trailer
+│   │   ├── unit
+│   │   ├── vendor
+│   │   └── work-order
+│   ├── externals
+│   │   ├── access
+│   │   ├── acknowledgement
+│   │   ├── audit
+│   │   ├── government
+│   │   ├── insurance
+│   │   ├── law-enforcement
+│   │   ├── participant
+│   │   ├── permission
+│   │   ├── request
+│   │   ├── response
+│   │   └── visibility
+│   ├── financial
+│   ├── financials
+│   │   ├── adjustment
+│   │   ├── bill
+│   │   ├── bonus
+│   │   ├── deduction
+│   │   ├── entry
+│   │   ├── form-1099
+│   │   ├── hvut-2290
+│   │   ├── ifta
+│   │   ├── invoice
+│   │   ├── irp
+│   │   ├── journal
+│   │   ├── ledger
+│   │   ├── payable
+│   │   ├── payment
+│   │   ├── payroll
+│   │   ├── pricing
+│   │   ├── receivable
+│   │   ├── reconciliation
+│   │   ├── settlement
+│   │   ├── tax
+│   │   └── trip
+│   ├── iation-core
+│   ├── identity-access
+│   ├── incident-case
+│   ├── incidents
+│   │   ├── accident
+│   │   ├── attachment
+│   │   ├── chain-of-custody
+│   │   ├── claim
+│   │   ├── criminal
+│   │   ├── evidence
+│   │   ├── legal-hold
+│   │   ├── liability
+│   │   ├── osd
+│   │   └── timeline
+│   ├── integration-reliability
+│   ├── integrations
+│   │   ├── bestpass
+│   │   ├── eld
+│   │   ├── event
+│   │   ├── export
+│   │   ├── import
+│   │   ├── mapping
+│   │   ├── motive
+│   │   ├── payload
+│   │   ├── reconciliation
+│   │   ├── webhook
+│   │   └── wex
+│   ├── mobile
+│   │   ├── cache
+│   │   ├── conflict
+│   │   ├── driver
+│   │   ├── failed
+│   │   ├── offline
+│   │   ├── pending
+│   │   ├── queue
+│   │   ├── recovery
+│   │   ├── retry
+│   │   └── sync
+│   ├── mobility-sync
+│   ├── operations
+│   │   └── service-request.ts
+│   ├── operations-core
+│   │   ├── arrival
+│   │   ├── breakdown
+│   │   ├── cash-advance
+│   │   ├── detention
+│   │   ├── dispatch
+│   │   ├── fuel
+│   │   ├── load
+│   │   ├── navigation
+│   │   ├── shipment
+│   │   ├── tracking
+│   │   ├── trip
+│   │   └── visibility
+│   ├── security
+│   │   ├── audit
+│   │   ├── decryption
+│   │   ├── encryption
+│   │   ├── key
+│   │   ├── policy
+│   │   ├── secret
+│   │   ├── session
+│   │   └── vault
+│   ├── shared
+│   ├── system
+│   │   ├── config
+│   │   ├── environment
+│   │   ├── event
+│   │   ├── feature-flags
+│   │   ├── log
+│   │   ├── metadata
+│   │   ├── telemetry
+│   │   └── trace
+│   ├── tenant
+│   │   ├── branding
+│   │   ├── capabilities
+│   │   ├── entitlements
+│   │   ├── isolation
+│   │   ├── modules
+│   │   ├── overrides
+│   │   ├── subscription
+│   │   ├── tenant
+│   │   └── tiers
+│   ├── tenant-platform
+│   └── workflow-orchestration
+└── workers
+    ├── dead-letter
+    ├── integrations
+    │   ├── bestpass
+    │   ├── motive
+    │   └── wex
+    ├── monitoring
+    ├── notifications
+    │   ├── email
+    │   ├── push
+    │   └── sms
+    ├── orchestration
+    │   ├── pipelines
+    │   └── steps
+    ├── queues
+    ├── retries
+    ├── schedulers
+    │   ├── cron
+    │   └── intervals
+    └── security
 
-src/app/platform/(control)/users/page.tsx
-src/app/platform/(control)/page.tsx
-src/app/platform/(control)/billing
-src/app/platform/(control)/billing/page.tsx
-src/app/platform/branding
-src/app/platform/branding/page.tsx
-src/app/platform/security
-src/app/platform/security/policy-engine
-src/app/platform/security/policy-engine/page.tsx
-src/app/platform/security/identity
-src/app/platform/security/identity/page.tsx
-src/app/platform/security/trust-zones
-src/app/platform/security/trust-zones/page.tsx
-src/app/platform/security/testing-logs
-src/app/platform/security/testing-logs/page.tsx
-src/app/platform/security/mfa
-src/app/platform/security/mfa/page.tsx
-src/app/platform/security/sessions
-src/app/platform/security/sessions/page.tsx
-src/app/platform/security/audit
-src/app/platform/security/audit/page.tsx
-src/app/platform/security/authorization
-src/app/platform/security/authorization/page.tsx
-src/app/platform/security/page.tsx
-src/app/platform/security/authentication
-src/app/platform/security/authentication/page.tsx
-src/app/platform/security/zero-trust
-src/app/platform/security/zero-trust/page.tsx
-src/app/platform/health
-src/app/platform/health/page.tsx
-src/app/platform/tenant-config
-src/app/platform/tenant-config/overrides
-src/app/platform/tenant-config/overrides/page.tsx
-src/app/platform/tenant-config/capability-mapping
-src/app/platform/tenant-config/capability-mapping/page.tsx
-src/app/platform/tenant-config/module-dependencies
-src/app/platform/tenant-config/module-dependencies/page.tsx
-src/app/platform/tenant-config/feature-flags
-src/app/platform/tenant-config/feature-flags/page.tsx
-src/app/platform/tenant-config/entitlements
-src/app/platform/tenant-config/entitlements/page.tsx
-src/app/platform/tenant-config/disabled
-src/app/platform/tenant-config/disabled/page.tsx
-src/app/platform/tenant-config/page.tsx
-src/app/platform/tenant-config/enabled
-src/app/platform/tenant-config/enabled/page.tsx
-src/app/platform/tenants
-src/app/platform/tenants/[tenantSlug]
-src/app/platform/tenants/[tenantSlug]/page.tsx
-src/app/platform/tenants/page.tsx
-src/app/platform/subscriptions
-src/app/platform/subscriptions/tenant
-src/app/platform/subscriptions/tenant/page.tsx
-src/app/platform/subscriptions/government
-src/app/platform/subscriptions/government/page.tsx
-src/app/platform/subscriptions/plans
-src/app/platform/subscriptions/plans/page.tsx
-src/app/platform/subscriptions/settlements
-src/app/platform/subscriptions/settlements/page.tsx
-src/app/platform/subscriptions/usage
-src/app/platform/subscriptions/usage/page.tsx
-src/app/platform/subscriptions/add-ons
-src/app/platform/subscriptions/add-ons/page.tsx
-src/app/platform/subscriptions/entitlements
-src/app/platform/subscriptions/entitlements/page.tsx
-src/app/platform/subscriptions/external
-src/app/platform/subscriptions/external/page.tsx
-src/app/platform/subscriptions/billing-rules
-src/app/platform/subscriptions/billing-rules/page.tsx
-src/app/platform/subscriptions/page.tsx
-src/app/platform/subscriptions/subsidies
-src/app/platform/subscriptions/subsidies/page.tsx
-src/app/platform/subscriptions/credits
-src/app/platform/subscriptions/credits/page.tsx
-src/app/platform/integrations
-src/app/platform/integrations/page.tsx
-src/app/platform/layout.tsx
-src/app/platform/users
-src/app/platform/users/page.tsx
-src/app/platform/registry
-src/app/platform/registry/contracts
-src/app/platform/registry/contracts/page.tsx
-src/app/platform/registry/contacts
-src/app/platform/registry/contacts/page.tsx
-src/app/platform/registry/policies
-src/app/platform/registry/policies/page.tsx
-src/app/platform/registry/identifiers
-src/app/platform/registry/identifiers/page.tsx
-src/app/platform/registry/schemas
-src/app/platform/registry/schemas/page.tsx
-src/app/platform/registry/mappings
-src/app/platform/registry/mappings/page.tsx
-src/app/platform/registry/presets
-src/app/platform/registry/presets/page.tsx
-src/app/platform/registry/page.tsx
-src/app/platform/registry/relationships
-src/app/platform/registry/relationships/page.tsx
-src/app/platform/registry/entities
-src/app/platform/registry/entities/page.tsx
-src/app/platform/trust
-src/app/platform/trust/page.tsx
-src/app/platform/automation
-src/app/platform/automation/triggers
-src/app/platform/automation/triggers/page.tsx
-src/app/platform/automation/logs
-src/app/platform/automation/logs/page.tsx
-src/app/platform/automation/simulator
-src/app/platform/automation/simulator/page.tsx
-src/app/platform/automation/actions
-src/app/platform/automation/actions/page.tsx
-src/app/platform/automation/rules
-src/app/platform/automation/rules/page.tsx
-src/app/platform/automation/page.tsx
-src/app/platform/modules
-src/app/platform/modules/page.tsx
-src/app/platform/page.tsx
-src/app/platform/control
-src/app/platform/control/feature-flags
-src/app/platform/control/provisioning
-src/app/platform/control/tenants
-src/app/platform/control/subscriptions
-src/app/platform/control/logs
-src/app/platform/control/access-keys
-src/app/platform/notifications
-src/app/platform/notifications/delivery-logs
-src/app/platform/notifications/delivery-logs/page.tsx
-src/app/platform/notifications/templates
-src/app/platform/notifications/templates/page.tsx
-src/app/platform/notifications/escalation
-src/app/platform/notifications/escalation/page.tsx
-src/app/platform/notifications/page.tsx
-src/app/platform/notifications/alert-rules
-src/app/platform/notifications/alert-rules/page.tsx
-src/app/platform/notifications/channels
-src/app/platform/notifications/channels/page.tsx
-src/app/platform/billing
-src/app/platform/billing/page.tsx
-src/app/platform/onboarding
-src/app/platform/onboarding/page.tsx
-src/app/simulation
-src/app/simulation/layout.tsx
-src/app/simulation/page.tsx
-src/app/[tenantSlug]
-src/app/[tenantSlug]/page.tsx
-src/app/mobile
-src/app/mobile/app
-src/app/mobile/app/driver
-src/app/mobile/app/driver/loads
-src/app/mobile/app/driver/loads/page.tsx
-src/app/mobile/app/driver/retry
-src/app/mobile/app/driver/retry/page.tsx
-src/app/mobile/app/driver/bol
-src/app/mobile/app/driver/bol/fallback
-src/app/mobile/app/driver/bol/fallback/page.tsx
-src/app/mobile/app/driver/bol/signatures
-src/app/mobile/app/driver/bol/signatures/page.tsx
-src/app/mobile/app/driver/bol/pickup
-src/app/mobile/app/driver/bol/pickup/page.tsx
-src/app/mobile/app/driver/bol/delivery
-src/app/mobile/app/driver/bol/delivery/page.tsx
-src/app/mobile/app/driver/bol/active
-src/app/mobile/app/driver/bol/active/page.tsx
-src/app/mobile/app/driver/bol/attachments
-src/app/mobile/app/driver/bol/attachments/page.tsx
-src/app/mobile/app/driver/bol/page.tsx
-src/app/mobile/app/driver/recovery
-src/app/mobile/app/driver/recovery/page.tsx
-src/app/mobile/app/driver/dispatch
-src/app/mobile/app/driver/dispatch/page.tsx
-src/app/mobile/app/driver/workforce
-src/app/mobile/app/driver/workforce/time-off
-src/app/mobile/app/driver/workforce/time-off/page.tsx
-src/app/mobile/app/driver/workforce/benefits
-src/app/mobile/app/driver/workforce/benefits/page.tsx
-src/app/mobile/app/driver/workforce/page.tsx
-src/app/mobile/app/driver/navigation
-src/app/mobile/app/driver/navigation/page.tsx
-src/app/mobile/app/driver/eld
-src/app/mobile/app/driver/eld/page.tsx
-src/app/mobile/app/driver/compliance
-src/app/mobile/app/driver/compliance/hazmat
-src/app/mobile/app/driver/compliance/hazmat/page.tsx
-src/app/mobile/app/driver/compliance/cab-card
-src/app/mobile/app/driver/compliance/cab-card/page.tsx
-src/app/mobile/app/driver/compliance/active-load
-src/app/mobile/app/driver/compliance/active-load/page.tsx
-src/app/mobile/app/driver/compliance/permits
-src/app/mobile/app/driver/compliance/permits/page.tsx
-src/app/mobile/app/driver/compliance/emergency
-src/app/mobile/app/driver/compliance/emergency/page.tsx
-src/app/mobile/app/driver/compliance/inspections
-src/app/mobile/app/driver/compliance/inspections/page.tsx
-src/app/mobile/app/driver/compliance/alerts
-src/app/mobile/app/driver/compliance/alerts/page.tsx
-src/app/mobile/app/driver/compliance/placards
-src/app/mobile/app/driver/compliance/placards/page.tsx
-src/app/mobile/app/driver/compliance/logs
-src/app/mobile/app/driver/compliance/logs/page.tsx
-src/app/mobile/app/driver/compliance/routing
-src/app/mobile/app/driver/compliance/routing/page.tsx
-src/app/mobile/app/driver/compliance/authority
-src/app/mobile/app/driver/compliance/authority/page.tsx
-src/app/mobile/app/driver/compliance/page.tsx
-src/app/mobile/app/driver/compliance/insurance
-src/app/mobile/app/driver/compliance/insurance/page.tsx
-src/app/mobile/app/driver/compliance/violations
-src/app/mobile/app/driver/compliance/violations/page.tsx
-src/app/mobile/app/driver/receipts-pending
-src/app/mobile/app/driver/receipts-pending/page.tsx
-src/app/mobile/app/driver/dashboard
-src/app/mobile/app/driver/dashboard/page.tsx
-src/app/mobile/app/driver/pending-sync
-src/app/mobile/app/driver/pending-sync/page.tsx
-src/app/mobile/app/driver/profile
-src/app/mobile/app/driver/profile/page.tsx
-src/app/mobile/app/driver/support
-src/app/mobile/app/driver/support/page.tsx
-src/app/mobile/app/driver/layout.tsx
-src/app/mobile/app/driver/tracking
-src/app/mobile/app/driver/tracking/page.tsx
-src/app/mobile/app/driver/communication
-src/app/mobile/app/driver/communication/alerts
-src/app/mobile/app/driver/communication/alerts/page.tsx
-src/app/mobile/app/driver/communication/dispatch-comms
-src/app/mobile/app/driver/communication/dispatch-comms/page.tsx
-src/app/mobile/app/driver/communication/page.tsx
-src/app/mobile/app/driver/service
-src/app/mobile/app/driver/service/history
-src/app/mobile/app/driver/service/history/page.tsx
-src/app/mobile/app/driver/service/request
-src/app/mobile/app/driver/service/request/page.tsx
-src/app/mobile/app/driver/service/page.tsx
-src/app/mobile/app/driver/trips
-src/app/mobile/app/driver/trips/page.tsx
-src/app/mobile/app/driver/page.tsx
-src/app/mobile/app/driver/local-drafts
-src/app/mobile/app/driver/local-drafts/page.tsx
-src/app/mobile/app/driver/financial-lite
-src/app/mobile/app/driver/financial-lite/fuel
-src/app/mobile/app/driver/financial-lite/fuel/page.tsx
-src/app/mobile/app/driver/financial-lite/settlements
-src/app/mobile/app/driver/financial-lite/settlements/page.tsx
-src/app/mobile/app/driver/financial-lite/expenses
-src/app/mobile/app/driver/financial-lite/expenses/page.tsx
-src/app/mobile/app/driver/financial-lite/page.tsx
-src/app/mobile/app/driver/equipment
-src/app/mobile/app/driver/equipment/service-status
-src/app/mobile/app/driver/equipment/service-status/page.tsx
-src/app/mobile/app/driver/equipment/defects
-src/app/mobile/app/driver/equipment/defects/page.tsx
-src/app/mobile/app/driver/equipment/inspections
-src/app/mobile/app/driver/equipment/inspections/page.tsx
-src/app/mobile/app/driver/equipment/assigned-unit
-src/app/mobile/app/driver/equipment/assigned-unit/page.tsx
-src/app/mobile/app/driver/equipment/maintenance
-src/app/mobile/app/driver/equipment/maintenance/page.tsx
-src/app/mobile/app/driver/equipment/page.tsx
-src/app/mobile/app/driver/failed-sync
-src/app/mobile/app/driver/failed-sync/page.tsx
-src/app/mobile/app/driver/incidents
-src/app/mobile/app/driver/incidents/evidence
-src/app/mobile/app/driver/incidents/evidence/page.tsx
-src/app/mobile/app/driver/incidents/osd
-src/app/mobile/app/driver/incidents/osd/page.tsx
-src/app/mobile/app/driver/incidents/accidents
-src/app/mobile/app/driver/incidents/accidents/page.tsx
-src/app/mobile/app/driver/incidents/page.tsx
-src/app/mobile/app/driver/incidents/criminal
-src/app/mobile/app/driver/incidents/criminal/page.tsx
-src/app/mobile/app/driver/offline
-src/app/mobile/app/driver/offline/page.tsx
-src/app/mobile/app/driver/media
-src/app/mobile/app/driver/media/podcasts
-src/app/mobile/app/driver/media/news
-src/app/mobile/app/driver/media/feed
-src/app/mobile/app/driver/media/performance
-src/app/mobile/app/page.tsx
-src/app/mobile/layout.tsx
-src/app/mobile/page.tsx
-src/app/layout.tsx
-src/app/api
-src/app/api/external-platforms
-src/app/api/external-platforms/route.ts
-src/app/api/tenant
-src/app/api/tenant/route.ts
-src/app/api/rate-limits
-src/app/api/rate-limits/route.ts
-src/app/api/access-map
-src/app/api/access-map/route.ts
-src/app/api/government
-src/app/api/government/route.ts
-src/app/api/delivery-logs
-src/app/api/delivery-logs/route.ts
-src/app/api/access
-src/app/api/access/validate
-src/app/api/access/validate/route.ts
-src/app/api/auth
-src/app/api/auth/route.ts
-src/app/api/participant
-src/app/api/participant/route.ts
-src/app/api/leased-fleet
-src/app/api/leased-fleet/loads
-src/app/api/leased-fleet/loads/route.ts
-src/app/api/leased-fleet/fleets
-src/app/api/leased-fleet/settlements
-src/app/api/leased-fleet/dispatch
-src/app/api/leased-fleet/permissions
-src/app/api/leased-fleet/inheritance
-src/app/api/leased-fleet/users
-src/app/api/leased-fleet/access-keys
-src/app/api/contracts
-src/app/api/contracts/route.ts
-src/app/api/platform
-src/app/api/platform/control
-src/app/api/platform/control/provisioning
-src/app/api/platform/control/tenants
-src/app/api/platform/control/subscriptions
-src/app/api/platform/control/access-keys
-src/app/api/platform/control/access-keys/route.ts
-src/app/api/schemas
-src/app/api/schemas/route.ts
-src/app/api/law-enforcement
-src/app/api/law-enforcement/route.ts
-src/app/api/integrations
-src/app/api/system
-src/app/api/system/loads
-src/app/api/system/financials
-src/app/api/system/config
-src/app/api/system/security
-src/app/api/system/simulation
-src/app/api/system/observability
-src/app/api/system/compliance
-src/app/api/system/operations
-src/app/api/system/alerts
-src/app/api/system/automation
-src/app/api/system/events
-src/app/api/system/notifications
-src/app/api/system/media
-src/app/api/payload-validation
-src/app/api/payload-validation/route.ts
-src/app/api/sandbox
-src/app/api/sandbox/route.ts
-src/app/api/mobile
-src/app/api/mobile/_utils
-src/app/api/mobile/driver
-src/app/api/mobile/driver/loads
-src/app/api/mobile/driver/fuel
-src/app/api/mobile/driver/financials
-src/app/api/mobile/driver/bol
-src/app/api/mobile/driver/auth
-src/app/api/mobile/driver/dispatch
-src/app/api/mobile/driver/health
-src/app/api/mobile/driver/workforce
-src/app/api/mobile/driver/eld
-src/app/api/mobile/driver/eld/status
-src/app/api/mobile/driver/eld/logs
-src/app/api/mobile/driver/eld/sync
-src/app/api/mobile/driver/eld/events
-src/app/api/mobile/driver/eld/certification
-src/app/api/mobile/driver/eld/violations
-src/app/api/mobile/driver/compliance
-src/app/api/mobile/driver/alerts
-src/app/api/mobile/driver/profile
-src/app/api/mobile/driver/tracking
-src/app/api/mobile/driver/documents
-src/app/api/mobile/driver/sync
-src/app/api/mobile/driver/service
-src/app/api/mobile/driver/events
-src/app/api/mobile/driver/notifications
-src/app/api/mobile/driver/incidents
-src/app/api/mobile/driver/media
-src/app/api/mobile/driver/session
-src/app/api/ai
-src/app/api/ai/route.ts
-src/app/api/event-registry
-src/app/api/event-registry/route.ts
-src/app/api/key-rotation
-src/app/api/key-rotation/route.ts
-src/app/api/carrier
-src/app/api/carrier/[tenantSlug]
-src/app/api/carrier/[tenantSlug]/leased-fleet
-src/app/api/carrier/[tenantSlug]/leased-fleet/access-keys
-src/app/api/carrier/[tenantSlug]/leased-fleet/access-keys/validate
-src/app/api/carrier/[tenantSlug]/leased-fleet/access-keys/validate/route.ts
-src/app/api/carrier/[tenantSlug]/leased-fleet/access-keys/revoke
-src/app/api/carrier/[tenantSlug]/leased-fleet/access-keys/revoke/route.ts
-src/app/api/carrier/[tenantSlug]/leased-fleet/access-keys/create
-src/app/api/carrier/[tenantSlug]/leased-fleet/access-keys/create/route.ts
-src/app/api/service-request
-src/app/api/service-request/route.ts
-src/app/api/insurance
-src/app/api/insurance/route.ts
-src/app/external
-src/app/external/participant
-src/app/external/participant/receipts
-src/app/external/participant/receipts/page.tsx
-src/app/external/participant/pod
-src/app/external/participant/pod/page.tsx
-src/app/external/participant/home
-src/app/external/participant/home/page.tsx
-src/app/external/participant/shipments
-src/app/external/participant/shipments/page.tsx
-src/app/external/participant/access
-src/app/external/participant/access/page.tsx
-src/app/external/participant/bol
-src/app/external/participant/bol/page.tsx
-src/app/external/participant/support
-src/app/external/participant/support/page.tsx
-src/app/external/participant/tracking
-src/app/external/participant/tracking/page.tsx
-src/app/external/participant/documents
-src/app/external/participant/documents/page.tsx
-src/app/external/participant/communication
-src/app/external/participant/communication/page.tsx
-src/app/external/participant/page.tsx
-src/app/external/participant/issues
-src/app/external/participant/issues/page.tsx
-src/app/external/layout.tsx
-src/app/external/page.tsx
-src/app/carrier
-src/app/carrier/[tenantSlug]
-src/app/carrier/[tenantSlug]/leased-fleet
-src/app/carrier/[tenantSlug]/leased-fleet/[leasedFleetSlug]
-src/app/carrier/[tenantSlug]/leased-fleet/[leasedFleetSlug]/loads
-src/app/carrier/[tenantSlug]/leased-fleet/[leasedFleetSlug]/loads/page.tsx
-src/app/carrier/[tenantSlug]/leased-fleet/[leasedFleetSlug]/drivers
-src/app/carrier/[tenantSlug]/leased-fleet/[leasedFleetSlug]/drivers/page.tsx
-src/app/carrier/[tenantSlug]/leased-fleet/[leasedFleetSlug]/settlements
-src/app/carrier/[tenantSlug]/leased-fleet/[leasedFleetSlug]/settlements/page.tsx
-src/app/carrier/[tenantSlug]/leased-fleet/[leasedFleetSlug]/dispatch
-src/app/carrier/[tenantSlug]/leased-fleet/[leasedFleetSlug]/dispatch/page.tsx
-src/app/carrier/[tenantSlug]/leased-fleet/[leasedFleetSlug]/layout.tsx
-src/app/carrier/[tenantSlug]/leased-fleet/[leasedFleetSlug]/documents
-src/app/carrier/[tenantSlug]/leased-fleet/[leasedFleetSlug]/documents/page.tsx
-src/app/carrier/[tenantSlug]/leased-fleet/[leasedFleetSlug]/page.tsx
-src/app/carrier/[tenantSlug]/leased-fleet/[leasedFleetSlug]/equipment
-src/app/carrier/[tenantSlug]/leased-fleet/[leasedFleetSlug]/equipment/page.tsx
-src/app/carrier/[tenantSlug]/leased-fleet/[leasedFleetSlug]/communications
-src/app/carrier/[tenantSlug]/leased-fleet/[leasedFleetSlug]/communications/page.tsx
-src/app/carrier/[tenantSlug]/admin
-src/app/carrier/[tenantSlug]/admin/drivers
-src/app/carrier/[tenantSlug]/admin/drivers/permissions
-src/app/carrier/[tenantSlug]/admin/drivers/permissions/page.tsx
-src/app/carrier/[tenantSlug]/admin/drivers/directory
-src/app/carrier/[tenantSlug]/admin/drivers/directory/page.tsx
-src/app/carrier/[tenantSlug]/admin/drivers/notes
-src/app/carrier/[tenantSlug]/admin/drivers/notes/page.tsx
-src/app/carrier/[tenantSlug]/admin/drivers/documents
-src/app/carrier/[tenantSlug]/admin/drivers/documents/page.tsx
-src/app/carrier/[tenantSlug]/admin/drivers/profiles
-src/app/carrier/[tenantSlug]/admin/drivers/profiles/page.tsx
-src/app/carrier/[tenantSlug]/admin/drivers/page.tsx
-src/app/carrier/[tenantSlug]/admin/drivers/onboarding
-src/app/carrier/[tenantSlug]/admin/drivers/onboarding/page.tsx
-src/app/carrier/[tenantSlug]/admin/brokerage
-src/app/carrier/[tenantSlug]/admin/brokerage/internal
-src/app/carrier/[tenantSlug]/admin/brokerage/internal/customers
-src/app/carrier/[tenantSlug]/admin/brokerage/internal/tenders
-src/app/carrier/[tenantSlug]/admin/brokerage/internal/quotes
-src/app/carrier/[tenantSlug]/admin/brokerage/internal/margins
-src/app/carrier/[tenantSlug]/admin/brokerage/internal/shippers
-src/app/carrier/[tenantSlug]/admin/brokerage/internal/awards
-src/app/carrier/[tenantSlug]/admin/brokerage/internal/invoicing
-src/app/carrier/[tenantSlug]/admin/brokerage/internal/coverage
-src/app/carrier/[tenantSlug]/admin/brokerage/external
-src/app/carrier/[tenantSlug]/admin/brokerage/external/rate-confirmations
-src/app/carrier/[tenantSlug]/admin/brokerage/external/tender-review
-src/app/carrier/[tenantSlug]/admin/brokerage/external/exceptions
-src/app/carrier/[tenantSlug]/admin/brokerage/external/intake
-src/app/carrier/[tenantSlug]/admin/brokerage/external/conversion
-src/app/carrier/[tenantSlug]/admin/brokerage/external/documents
-src/app/carrier/[tenantSlug]/admin/brokerage/external/broker-feed
-src/app/carrier/[tenantSlug]/admin/financials
-src/app/carrier/[tenantSlug]/admin/financials/accounting
-src/app/carrier/[tenantSlug]/admin/financials/accounting/page.tsx
-src/app/carrier/[tenantSlug]/admin/financials/receivables
-src/app/carrier/[tenantSlug]/admin/financials/receivables/page.tsx
-src/app/carrier/[tenantSlug]/admin/financials/settlements
-src/app/carrier/[tenantSlug]/admin/financials/settlements/page.tsx
-src/app/carrier/[tenantSlug]/admin/financials/tax
-src/app/carrier/[tenantSlug]/admin/financials/tax/page.tsx
-src/app/carrier/[tenantSlug]/admin/financials/driver-benefits
-src/app/carrier/[tenantSlug]/admin/financials/driver-benefits/enrollments
-src/app/carrier/[tenantSlug]/admin/financials/driver-benefits/employer-contributions
-src/app/carrier/[tenantSlug]/admin/financials/driver-benefits/incentives
-src/app/carrier/[tenantSlug]/admin/financials/driver-benefits/plans
-src/app/carrier/[tenantSlug]/admin/financials/driver-benefits/time-off
-src/app/carrier/[tenantSlug]/admin/financials/driver-benefits/time-off/sick
-src/app/carrier/[tenantSlug]/admin/financials/driver-benefits/time-off/vacation
-src/app/carrier/[tenantSlug]/admin/financials/driver-benefits/time-off/pto
-src/app/carrier/[tenantSlug]/admin/financials/driver-benefits/health
-src/app/carrier/[tenantSlug]/admin/financials/driver-benefits/retirement
-src/app/carrier/[tenantSlug]/admin/financials/driver-benefits/cost-allocation
-src/app/carrier/[tenantSlug]/admin/financials/driver-benefits/vision
-src/app/carrier/[tenantSlug]/admin/financials/driver-benefits/reimbursements
-src/app/carrier/[tenantSlug]/admin/financials/driver-benefits/compliance
-src/app/carrier/[tenantSlug]/admin/financials/driver-benefits/eligibility
-src/app/carrier/[tenantSlug]/admin/financials/driver-benefits/employee-deductions
-src/app/carrier/[tenantSlug]/admin/financials/driver-benefits/bonuses
-src/app/carrier/[tenantSlug]/admin/financials/driver-benefits/documents
-src/app/carrier/[tenantSlug]/admin/financials/driver-benefits/dental
-src/app/carrier/[tenantSlug]/admin/financials/driver-benefits/insurance
-src/app/carrier/[tenantSlug]/admin/financials/driver-benefits/insurance/accident
-src/app/carrier/[tenantSlug]/admin/financials/driver-benefits/insurance/life
-src/app/carrier/[tenantSlug]/admin/financials/driver-benefits/insurance/disability
-src/app/carrier/[tenantSlug]/admin/financials/driver-benefits/stipends
-src/app/carrier/[tenantSlug]/admin/financials/cash-flow
-src/app/carrier/[tenantSlug]/admin/financials/cash-flow/projected-inflow
-src/app/carrier/[tenantSlug]/admin/financials/cash-flow/projected-outflow
-src/app/carrier/[tenantSlug]/admin/financials/cash-flow/gap-analysis
-src/app/carrier/[tenantSlug]/admin/financials/payables
-src/app/carrier/[tenantSlug]/admin/financials/payables/page.tsx
-src/app/carrier/[tenantSlug]/admin/financials/payroll
-src/app/carrier/[tenantSlug]/admin/financials/payroll/page.tsx
-src/app/carrier/[tenantSlug]/admin/financials/page.tsx
-src/app/carrier/[tenantSlug]/admin/financials/overhead
-src/app/carrier/[tenantSlug]/admin/financials/overhead/per-truck
-src/app/carrier/[tenantSlug]/admin/financials/overhead/per-driver
-src/app/carrier/[tenantSlug]/admin/financials/overhead/subscriptions
-src/app/carrier/[tenantSlug]/admin/financials/overhead/variable-costs
-src/app/carrier/[tenantSlug]/admin/financials/overhead/utilities
-src/app/carrier/[tenantSlug]/admin/financials/overhead/allocations
-src/app/carrier/[tenantSlug]/admin/financials/overhead/insurance-overhead
-src/app/carrier/[tenantSlug]/admin/financials/overhead/cost-centers
-src/app/carrier/[tenantSlug]/admin/financials/overhead/fixed-costs
-src/app/carrier/[tenantSlug]/admin/financials/overhead/categories
-src/app/carrier/[tenantSlug]/admin/financials/overhead/facilities
-src/app/carrier/[tenantSlug]/admin/financials/overhead/per-load
-src/app/carrier/[tenantSlug]/admin/financials/overhead/recurring
-src/app/carrier/[tenantSlug]/admin/bol
-src/app/carrier/[tenantSlug]/admin/bol/drafts
-src/app/carrier/[tenantSlug]/admin/bol/drafts/page.tsx
-src/app/carrier/[tenantSlug]/admin/bol/voided
-src/app/carrier/[tenantSlug]/admin/bol/voided/page.tsx
-src/app/carrier/[tenantSlug]/admin/bol/uploads
-src/app/carrier/[tenantSlug]/admin/bol/uploads/page.tsx
-src/app/carrier/[tenantSlug]/admin/bol/packets
-src/app/carrier/[tenantSlug]/admin/bol/packets/page.tsx
-src/app/carrier/[tenantSlug]/admin/bol/review
-src/app/carrier/[tenantSlug]/admin/bol/review/page.tsx
-src/app/carrier/[tenantSlug]/admin/bol/published
-src/app/carrier/[tenantSlug]/admin/bol/published/page.tsx
-src/app/carrier/[tenantSlug]/admin/bol/approvals
-src/app/carrier/[tenantSlug]/admin/bol/approvals/page.tsx
-src/app/carrier/[tenantSlug]/admin/bol/page.tsx
-src/app/carrier/[tenantSlug]/admin/bol/downloads
-src/app/carrier/[tenantSlug]/admin/bol/downloads/page.tsx
-src/app/carrier/[tenantSlug]/admin/bol/reissued
-src/app/carrier/[tenantSlug]/admin/bol/reissued/page.tsx
-src/app/carrier/[tenantSlug]/admin/leased-fleet
-src/app/carrier/[tenantSlug]/admin/leased-fleet/loads
-src/app/carrier/[tenantSlug]/admin/leased-fleet/loads/page.tsx
-src/app/carrier/[tenantSlug]/admin/leased-fleet/reporting
-src/app/carrier/[tenantSlug]/admin/leased-fleet/reporting/page.tsx
-src/app/carrier/[tenantSlug]/admin/leased-fleet/fleets
-src/app/carrier/[tenantSlug]/admin/leased-fleet/fleets/page.tsx
-src/app/carrier/[tenantSlug]/admin/leased-fleet/drivers
-src/app/carrier/[tenantSlug]/admin/leased-fleet/drivers/page.tsx
-src/app/carrier/[tenantSlug]/admin/leased-fleet/settlements
-src/app/carrier/[tenantSlug]/admin/leased-fleet/settlements/page.tsx
-src/app/carrier/[tenantSlug]/admin/leased-fleet/dispatch
-src/app/carrier/[tenantSlug]/admin/leased-fleet/dispatch/page.tsx
-src/app/carrier/[tenantSlug]/admin/leased-fleet/permissions
-src/app/carrier/[tenantSlug]/admin/leased-fleet/permissions/page.tsx
-src/app/carrier/[tenantSlug]/admin/leased-fleet/compliance
-src/app/carrier/[tenantSlug]/admin/leased-fleet/compliance/page.tsx
-src/app/carrier/[tenantSlug]/admin/leased-fleet/inheritance
-src/app/carrier/[tenantSlug]/admin/leased-fleet/inheritance/page.tsx
-src/app/carrier/[tenantSlug]/admin/leased-fleet/users
-src/app/carrier/[tenantSlug]/admin/leased-fleet/users/page.tsx
-src/app/carrier/[tenantSlug]/admin/leased-fleet/documents
-src/app/carrier/[tenantSlug]/admin/leased-fleet/documents/page.tsx
-src/app/carrier/[tenantSlug]/admin/leased-fleet/overview
-src/app/carrier/[tenantSlug]/admin/leased-fleet/overview/page.tsx
-src/app/carrier/[tenantSlug]/admin/leased-fleet/page.tsx
-src/app/carrier/[tenantSlug]/admin/leased-fleet/access-keys
-src/app/carrier/[tenantSlug]/admin/leased-fleet/access-keys/page.tsx
-src/app/carrier/[tenantSlug]/admin/leased-fleet/equipment
-src/app/carrier/[tenantSlug]/admin/leased-fleet/equipment/page.tsx
-src/app/carrier/[tenantSlug]/admin/leased-fleet/onboarding
-src/app/carrier/[tenantSlug]/admin/leased-fleet/onboarding/page.tsx
-src/app/carrier/[tenantSlug]/admin/leased-fleet/communications
-src/app/carrier/[tenantSlug]/admin/leased-fleet/communications/page.tsx
-src/app/carrier/[tenantSlug]/admin/compliance
-src/app/carrier/[tenantSlug]/admin/compliance/procedures
-src/app/carrier/[tenantSlug]/admin/compliance/procedures/page.tsx
-src/app/carrier/[tenantSlug]/admin/compliance/policy-engine
-src/app/carrier/[tenantSlug]/admin/compliance/dot
-src/app/carrier/[tenantSlug]/admin/compliance/dot/page.tsx
-src/app/carrier/[tenantSlug]/admin/compliance/fmcsa
-src/app/carrier/[tenantSlug]/admin/compliance/fmcsa/page.tsx
-src/app/carrier/[tenantSlug]/admin/compliance/policies
-src/app/carrier/[tenantSlug]/admin/compliance/policies/page.tsx
-src/app/carrier/[tenantSlug]/admin/compliance/safety
-src/app/carrier/[tenantSlug]/admin/compliance/safety/page.tsx
-src/app/carrier/[tenantSlug]/admin/compliance/page.tsx
-src/app/carrier/[tenantSlug]/admin/operations
-src/app/carrier/[tenantSlug]/admin/operations/loads
-src/app/carrier/[tenantSlug]/admin/operations/loads/page.tsx
-src/app/carrier/[tenantSlug]/admin/operations/fuel
-src/app/carrier/[tenantSlug]/admin/operations/fuel/optimization
-src/app/carrier/[tenantSlug]/admin/operations/fuel/cards
-src/app/carrier/[tenantSlug]/admin/operations/fuel/providers
-src/app/carrier/[tenantSlug]/admin/operations/fuel/transactions
-src/app/carrier/[tenantSlug]/admin/operations/fuel/page.tsx
-src/app/carrier/[tenantSlug]/admin/operations/fuel/pricing
-src/app/carrier/[tenantSlug]/admin/operations/fuel/analytics
-src/app/carrier/[tenantSlug]/admin/operations/event-log
-src/app/carrier/[tenantSlug]/admin/operations/event-log/page.tsx
-src/app/carrier/[tenantSlug]/admin/operations/revenue-recovery
-src/app/carrier/[tenantSlug]/admin/operations/revenue-recovery/detention
-src/app/carrier/[tenantSlug]/admin/operations/revenue-recovery/accessorials
-src/app/carrier/[tenantSlug]/admin/operations/revenue-recovery/tonu
-src/app/carrier/[tenantSlug]/admin/operations/revenue-recovery/layover
-src/app/carrier/[tenantSlug]/admin/operations/dispatch
-src/app/carrier/[tenantSlug]/admin/operations/dispatch/page.tsx
-src/app/carrier/[tenantSlug]/admin/operations/risk-routing
-src/app/carrier/[tenantSlug]/admin/operations/exceptions
-src/app/carrier/[tenantSlug]/admin/operations/readiness
-src/app/carrier/[tenantSlug]/admin/operations/tracking
-src/app/carrier/[tenantSlug]/admin/operations/tracking/page.tsx
-src/app/carrier/[tenantSlug]/admin/operations/dispatch-board
-src/app/carrier/[tenantSlug]/admin/operations/dispatch-board/page.tsx
-src/app/carrier/[tenantSlug]/admin/operations/media-intel
-src/app/carrier/[tenantSlug]/admin/operations/media-intel/ai-analysis
-src/app/carrier/[tenantSlug]/admin/operations/media-intel/capture
-src/app/carrier/[tenantSlug]/admin/operations/media-intel/capture/video
-src/app/carrier/[tenantSlug]/admin/operations/media-intel/capture/images
-src/app/carrier/[tenantSlug]/admin/operations/media-intel/capture/screen-recordings
-src/app/carrier/[tenantSlug]/admin/operations/media-intel/capture/audio
-src/app/carrier/[tenantSlug]/admin/operations/media-intel/capture/live-stream
-src/app/carrier/[tenantSlug]/admin/operations/media-intel/driver-feedback
-src/app/carrier/[tenantSlug]/admin/operations/media-intel/transcription
-src/app/carrier/[tenantSlug]/admin/operations/media-intel/scoring-inputs
-src/app/carrier/[tenantSlug]/admin/operations/media-intel/compliance
-src/app/carrier/[tenantSlug]/admin/operations/media-intel/tagging
-src/app/carrier/[tenantSlug]/admin/operations/media-intel/safety
-src/app/carrier/[tenantSlug]/admin/operations/media-intel/alerts
-src/app/carrier/[tenantSlug]/admin/operations/media-intel/detections
-src/app/carrier/[tenantSlug]/admin/operations/media-intel/events
-src/app/carrier/[tenantSlug]/admin/operations/media-intel/coaching
-src/app/carrier/[tenantSlug]/admin/operations/media-intel/page.tsx
-src/app/carrier/[tenantSlug]/admin/operations/media-intel/timeline
-src/app/carrier/[tenantSlug]/admin/operations/trips
-src/app/carrier/[tenantSlug]/admin/operations/trips/page.tsx
-src/app/carrier/[tenantSlug]/admin/operations/insurance
-src/app/carrier/[tenantSlug]/admin/operations/load-lifecycle
-src/app/carrier/[tenantSlug]/admin/dashboard
-src/app/carrier/[tenantSlug]/admin/dashboard/page.tsx
-src/app/carrier/[tenantSlug]/admin/system
-src/app/carrier/[tenantSlug]/admin/system/alerts
-src/app/carrier/[tenantSlug]/admin/system/alerts/page.tsx
-src/app/carrier/[tenantSlug]/admin/system/notifications
-src/app/carrier/[tenantSlug]/admin/audit
-src/app/carrier/[tenantSlug]/admin/audit/global
-src/app/carrier/[tenantSlug]/admin/layout.tsx
-src/app/carrier/[tenantSlug]/admin/registry
-src/app/carrier/[tenantSlug]/admin/registry/customers
-src/app/carrier/[tenantSlug]/admin/registry/vendors
-src/app/carrier/[tenantSlug]/admin/registry/drivers
-src/app/carrier/[tenantSlug]/admin/registry/contracts
-src/app/carrier/[tenantSlug]/admin/registry/equipment
-src/app/carrier/[tenantSlug]/admin/documents
-src/app/carrier/[tenantSlug]/admin/documents/uploads
-src/app/carrier/[tenantSlug]/admin/documents/uploads/page.tsx
-src/app/carrier/[tenantSlug]/admin/documents/library
-src/app/carrier/[tenantSlug]/admin/documents/library/page.tsx
-src/app/carrier/[tenantSlug]/admin/documents/exports
-src/app/carrier/[tenantSlug]/admin/documents/exports/page.tsx
-src/app/carrier/[tenantSlug]/admin/documents/templates
-src/app/carrier/[tenantSlug]/admin/documents/templates/page.tsx
-src/app/carrier/[tenantSlug]/admin/documents/page.tsx
-src/app/carrier/[tenantSlug]/admin/documents/reports
-src/app/carrier/[tenantSlug]/admin/documents/reports/page.tsx
-src/app/carrier/[tenantSlug]/admin/communication
-src/app/carrier/[tenantSlug]/admin/communication/log
-src/app/carrier/[tenantSlug]/admin/communication/media
-src/app/carrier/[tenantSlug]/admin/communication/media/driver-announcements
-src/app/carrier/[tenantSlug]/admin/communication/media/archive
-src/app/carrier/[tenantSlug]/admin/communication/media/alerts-feed
-src/app/carrier/[tenantSlug]/admin/communication/media/safety-bulletins
-src/app/carrier/[tenantSlug]/admin/communication/media/podcasts
-src/app/carrier/[tenantSlug]/admin/communication/media/news
-src/app/carrier/[tenantSlug]/admin/communication/media/training-content
-src/app/carrier/[tenantSlug]/admin/communication/media/featured
-src/app/carrier/[tenantSlug]/admin/communication/media/company-updates
-src/app/carrier/[tenantSlug]/admin/service
-src/app/carrier/[tenantSlug]/admin/service/work-orders
-src/app/carrier/[tenantSlug]/admin/service/work-orders/page.tsx
-src/app/carrier/[tenantSlug]/admin/service/requests
-src/app/carrier/[tenantSlug]/admin/service/requests/page.tsx
-src/app/carrier/[tenantSlug]/admin/service/page.tsx
-src/app/carrier/[tenantSlug]/admin/page.tsx
-src/app/carrier/[tenantSlug]/admin/equipment
-src/app/carrier/[tenantSlug]/admin/equipment/page.tsx
-
-src/app/carrier/[tenantSlug]/admin/equipment/sales
-src/app/carrier/[tenantSlug]/admin/equipment/sales/disposition
-src/app/carrier/[tenantSlug]/admin/equipment/sales/offers
-src/app/carrier/[tenantSlug]/admin/equipment/sales/listings
-src/app/carrier/[tenantSlug]/admin/equipment/sales/valuations
-src/app/carrier/[tenantSlug]/admin/equipment/sales/transfers
-src/app/carrier/[tenantSlug]/admin/equipment/sales/aging-equipment
-src/app/carrier/[tenantSlug]/admin/equipment/sales/buyers
-src/app/carrier/[tenantSlug]/admin/equipment/acquisition
-src/app/carrier/[tenantSlug]/admin/equipment/acquisition/pipeline
-src/app/carrier/[tenantSlug]/admin/equipment/acquisition/financing
-src/app/carrier/[tenantSlug]/admin/equipment/acquisition/quotes
-src/app/carrier/[tenantSlug]/admin/equipment/acquisition/lease-evals
-src/app/carrier/[tenantSlug]/admin/equipment/acquisition/approvals
-src/app/carrier/[tenantSlug]/admin/equipment/acquisition/onboarding
-src/app/carrier/[tenantSlug]/admin/equipment/acquisition/dealers
-src/app/carrier/[tenantSlug]/admin/equipment/driver-commerce
-src/app/carrier/[tenantSlug]/admin/equipment/driver-commerce/offers
-src/app/carrier/[tenantSlug]/admin/equipment/driver-commerce/payments
-src/app/carrier/[tenantSlug]/admin/equipment/driver-commerce/agreements
-src/app/carrier/[tenantSlug]/admin/equipment/driver-commerce/transfers
-src/app/carrier/[tenantSlug]/admin/equipment/driver-commerce/lease
-src/app/carrier/[tenantSlug]/admin/equipment/driver-commerce/buyout
-src/app/carrier/[tenantSlug]/admin/equipment/driver-commerce/defaults
-src/app/carrier/[tenantSlug]/admin/equipment/driver-commerce/lease-purchase
-src/app/carrier/[tenantSlug]/admin/equipment/driver-commerce/purchase
-src/app/carrier/[tenantSlug]/admin/equipment/driver-commerce/escrow
-src/app/carrier/[tenantSlug]/admin/equipment/driver-commerce/returns
-src/app/carrier/[tenantSlug]/admin/equipment/lifecycle
-src/app/carrier/[tenantSlug]/admin/equipment/fleet
-src/app/carrier/[tenantSlug]/admin/equipment/fleet/assignments
-src/app/carrier/[tenantSlug]/admin/equipment/fleet/trailers
-src/app/carrier/[tenantSlug]/admin/equipment/fleet/defects
-src/app/carrier/[tenantSlug]/admin/equipment/fleet/inspections
-src/app/carrier/[tenantSlug]/admin/equipment/fleet/units
-src/app/carrier/[tenantSlug]/admin/equipment/fleet/maintenance
-src/app/carrier/[tenantSlug]/admin/incidents
-src/app/carrier/[tenantSlug]/admin/incidents/osd
-src/app/carrier/[tenantSlug]/admin/incidents/osd/page.tsx
-src/app/carrier/[tenantSlug]/admin/incidents/accidents
-src/app/carrier/[tenantSlug]/admin/incidents/accidents/page.tsx
-src/app/carrier/[tenantSlug]/admin/incidents/page.tsx
-src/app/carrier/[tenantSlug]/admin/incidents/criminal
-src/app/carrier/[tenantSlug]/admin/incidents/criminal/page.tsx
-src/app/carrier/[tenantSlug]/admin/analytics
-src/app/carrier/[tenantSlug]/admin/analytics/activity
-src/app/carrier/[tenantSlug]/admin/analytics/activity/page.tsx
-src/app/carrier/[tenantSlug]/admin/analytics/driver-scoring
-src/app/carrier/[tenantSlug]/leased-fleet-access
-src/app/carrier/[tenantSlug]/leased-fleet-access/page.tsx
-src/app/carrier/[tenantSlug]/layout.tsx
-src/app/carrier/[tenantSlug]/page.tsx
-src/app/carrier/layout.tsx
-src/app/carrier/page.tsx
-src/app/authority
-src/app/authority/government
-src/app/authority/government/home
-src/app/authority/government/home/page.tsx
-src/app/authority/government/hazmat
-src/app/authority/government/hazmat/page.tsx
-src/app/authority/government/audits
-src/app/authority/government/audits/page.tsx
-src/app/authority/government/tax-exchange
-src/app/authority/government/tax-exchange/page.tsx
-src/app/authority/government/permits-authority
-src/app/authority/government/permits-authority/page.tsx
-src/app/authority/government/inspections
-src/app/authority/government/inspections/page.tsx
-src/app/authority/government/submissions
-src/app/authority/government/submissions/page.tsx
-src/app/authority/government/compliance-review
-src/app/authority/government/compliance-review/page.tsx
-src/app/authority/government/page.tsx
-src/app/authority/government/agency-access
-src/app/authority/government/agency-access/page.tsx
-src/app/authority/government/regulatory-exchange
-src/app/authority/government/regulatory-exchange/page.tsx
-src/app/authority/government/safety-events
-src/app/authority/government/safety-events/page.tsx
-src/app/authority/law-enforcement
-src/app/authority/law-enforcement/home
-src/app/authority/law-enforcement/home/page.tsx
-src/app/authority/law-enforcement/evidence
-src/app/authority/law-enforcement/evidence/page.tsx
-src/app/authority/law-enforcement/access
-src/app/authority/law-enforcement/access/page.tsx
-src/app/authority/law-enforcement/accident-cases
-src/app/authority/law-enforcement/accident-cases/page.tsx
-src/app/authority/law-enforcement/audit-access
-src/app/authority/law-enforcement/audit-access/page.tsx
-src/app/authority/law-enforcement/criminal-cases
-src/app/authority/law-enforcement/criminal-cases/page.tsx
-src/app/authority/law-enforcement/requests
-src/app/authority/law-enforcement/requests/page.tsx
-src/app/authority/law-enforcement/inspections
-src/app/authority/law-enforcement/inspections/page.tsx
-src/app/authority/law-enforcement/page.tsx
-src/app/authority/law-enforcement/police-reports
-src/app/authority/law-enforcement/police-reports/page.tsx
-src/app/authority/law-enforcement/violations
-src/app/authority/law-enforcement/violations/page.tsx
-src/app/authority/layout.tsx
-src/app/authority/page.tsx
-src/app/authority/insurance
-src/app/authority/insurance/home
-src/app/authority/insurance/home/page.tsx
-src/app/authority/insurance/damage-evidence
-src/app/authority/insurance/damage-evidence/page.tsx
-src/app/authority/insurance/cargo-claims
-src/app/authority/insurance/cargo-claims/page.tsx
-src/app/authority/insurance/liability
-src/app/authority/insurance/liability/page.tsx
-src/app/authority/insurance/access
-src/app/authority/insurance/access/page.tsx
-src/app/authority/insurance/settlements
-src/app/authority/insurance/settlements/page.tsx
-src/app/authority/insurance/audit-access
-src/app/authority/insurance/audit-access/page.tsx
-src/app/authority/insurance/assigned-cases
-src/app/authority/insurance/assigned-cases/page.tsx
-src/app/authority/insurance/policies
-src/app/authority/insurance/policies/page.tsx
-src/app/authority/insurance/requests
-src/app/authority/insurance/requests/page.tsx
-src/app/authority/insurance/page.tsx
-src/app/authority/insurance/claims
-src/app/authority/insurance/claims/page.tsx
-src/app/authority/insurance/repair-estimates
-src/app/authority/insurance/repair-estimates/page.tsx
-src/app/page.tsx
-src/app/page.tsx.bak
-src/config
-src/config/database
-src/config/database/.gitkeep
-src/config/security
-src/config/security/.gitkeep
-src/config/feature-flags
-src/config/feature-flags/.gitkeep
-src/config/.gitkeep
-src/config/runtime
-src/config/runtime/.gitkeep
-src/config/navigation
-src/config/navigation/driver.ts
-src/config/navigation/leasedFleet.ts
-src/config/navigation/admin.ts
-src/config/navigation/platform.ts
-src/config/navigation/carrier.ts
-src/config/storage
-src/config/storage/.gitkeep
-src/config/deployment
-src/config/deployment/.gitkeep
-src/config/environment
-src/config/environment/.gitkeep
-src/config/api
-src/config/api/.gitkeep
-src/config/workers
-src/config/workers/.gitkeep
-src/config/routing
-src/config/routing/.gitkeep
-src/config/monitoring
-src/config/monitoring/.gitkeep
-src/config/system.ts
-src/config/logging
-src/config/logging/.gitkeep
-src/storage
-src/storage/buckets
-src/storage/buckets/vaulted-vitals
-src/storage/buckets/vaulted-vitals/.gitkeep
-src/storage/buckets/financial-records
-src/storage/buckets/financial-records/.gitkeep
-src/storage/buckets/general-documents
-src/storage/buckets/general-documents/.gitkeep
-src/storage/buckets/.gitkeep
-src/storage/buckets/usadefense
-src/storage/buckets/usadefense/.gitkeep
-src/storage/encryption
-src/storage/encryption/.gitkeep
-src/storage/quarantine
-src/storage/quarantine/.gitkeep
-src/storage/deletion
-src/storage/deletion/.gitkeep
-src/storage/retention
-src/storage/retention/.gitkeep
-src/storage/.gitkeep
-src/storage/chunking
-src/storage/chunking/.gitkeep
-src/storage/intake
-src/storage/intake/.gitkeep
-src/storage/signed-urls
-src/storage/signed-urls/.gitkeep
-src/storage/audit
-src/storage/audit/.gitkeep
-src/storage/compression
-src/storage/compression/.gitkeep
-src/storage/malware-scan
-src/storage/malware-scan/.gitkeep
-src/storage/previews
-src/storage/previews/.gitkeep
-src/storage/sanitization
-src/storage/sanitization/.gitkeep
-src/storage/restore
-src/storage/restore/.gitkeep
-src/storage/validation
-src/storage/validation/.gitkeep
-src/components
-src/components/maps
-src/components/maps/pins
-src/components/maps/clusters
-src/components/maps/.gitkeep
-src/components/maps/tracking-map
-src/components/maps/geofencing
-src/components/maps/route-map
-src/components/ui
-src/components/ui/filters
-src/components/ui/tables
-src/components/ui/pagination
-src/components/ui/sheets
-src/components/ui/buttons
-src/components/ui/loading
-src/components/ui/DevPlaceholder.tsx
-src/components/ui/sort
-src/components/ui/lists
-src/components/ui/chips
-src/components/ui/toasts
-src/components/ui/cards
-src/components/ui/selects
-src/components/ui/error-states
-src/components/ui/.gitkeep
-src/components/ui/modals
-src/components/ui/search
-src/components/ui/alerts
-src/components/ui/skeletons
-src/components/ui/toggles
-src/components/ui/menus
-src/components/ui/dropdowns
-src/components/ui/empty-states
-src/components/ui/drawers
-src/components/ui/tooltips
-src/components/ui/badges
-src/components/ui/inputs
-src/components/records
-src/components/records/.gitkeep
-src/components/evidence
-src/components/evidence/.gitkeep
-src/components/financial
-src/components/financial/reconciliation
-src/components/financial/payments
-src/components/financial/invoices
-src/components/financial/ifta
-src/components/financial/irp
-src/components/financial/deductions
-src/components/financial/.gitkeep
-src/components/financial/disputes
-src/components/financial/tax
-src/components/financial/adjustments
-src/components/financial/settlement-builder
-src/components/financial/publish-actions
-src/components/financial/reissue-actions
-src/components/financial/1099
-src/components/financial/bills
-src/components/financial/void-actions
-src/components/financial/bonuses
-src/components/financial/payroll
-src/components/financial/trip-lines
-src/components/financial/summary
-src/components/financial/hvut-2290
-src/components/config
-src/components/security
-src/components/security/FeatureGuard.tsx
-src/components/security/auth
-src/components/security/roles
-src/components/security/mfa
-src/components/security/permissions
-src/components/security/sso
-src/components/security/audit
-src/components/security/access-control
-src/components/security/LeasedFleetGuard.tsx
-src/components/security/guards
-src/components/security/session
-src/components/leased-fleet
-src/components/layout
-src/components/layout/shells
-src/components/layout/.gitkeep
-src/components/layout/AppShell.tsx
-src/components/layout/dividers
-src/components/layout/panel-frame
-src/components/layout/frames
-src/components/layout/PlatformShell.tsx
-src/components/layout/tiles
-src/components/layout/section-frame
-src/components/layout/LeasedFleetShell.tsx
-src/components/layout/spacing
-src/components/layout/ShellGate.tsx
-src/components/layout/surfaces
-src/components/layout/containers
-src/components/layout/columns
-src/components/layout/stack
-src/components/layout/page-frame
-src/components/layout/grid
-src/components/.gitkeep
-src/components/navigation
-src/components/navigation/tabs
-src/components/navigation/sidebar
-src/components/navigation/driver
-src/components/navigation/.gitkeep
-src/components/navigation/admin
-src/components/navigation/shared
-src/components/navigation/steps
-src/components/navigation/pills
-src/components/navigation/quick-actions
-src/components/navigation/command
-src/components/navigation/topbar
-src/components/navigation/breadcrumbs
-src/components/navigation/search-launcher
-src/components/charts
-src/components/charts/trend
-src/components/charts/.gitkeep
-src/components/charts/pie
-src/components/charts/line
-src/components/charts/kpi
-src/components/charts/heatmap
-src/components/charts/bar
-src/components/simulation
-src/components/status
-src/components/status/StatusModule.tsx
-src/components/incident-case
-src/components/incident-case/liability
-src/components/incident-case/evidence
-src/components/incident-case/osd
-src/components/incident-case/accidents
-src/components/incident-case/.gitkeep
-src/components/incident-case/chain-of-custody
-src/components/incident-case/legal-hold
-src/components/incident-case/case-panel
-src/components/incident-case/attachments
-src/components/incident-case/timeline
-src/components/incident-case/criminal
-src/components/incident-case/claims
-src/components/observability
-src/components/compliance
-src/components/compliance/hazmat
-src/components/compliance/dot
-src/components/compliance/fmcsa
-src/components/compliance/audits
-src/components/compliance/permits
-src/components/compliance/.gitkeep
-src/components/compliance/corrective-actions
-src/components/compliance/findings
-src/components/compliance/expirations
-src/components/compliance/cab-cards
-src/components/compliance/authority
-src/components/compliance/insurance
-src/components/compliance/violations
-src/components/exceptions
-src/components/exceptions/.gitkeep
-src/components/operations
-src/components/operations/.gitkeep
-src/components/integrations
-src/components/system
-src/components/system/alerts
-src/components/system/notifications
-src/components/audit
-src/components/audit/.gitkeep
-src/components/mobile
-src/components/mobile/.gitkeep
-src/components/workflow
-src/components/workflow/.gitkeep
-src/components/automation
-src/components/documents
-src/components/documents/uploaders
-src/components/documents/uploaders/camera-capture
-src/components/documents/uploaders/file-upload
-src/components/documents/uploaders/scanners
-src/components/documents/uploaders/drag-drop
-src/components/documents/stamps
-src/components/documents/builders
-src/components/documents/builders/bol
-src/components/documents/builders/settlements
-src/components/documents/builders/compliance-packets
-src/components/documents/builders/payroll
-src/components/documents/builders/incident-packets
-src/components/documents/signatures
-src/components/documents/image-viewer
-src/components/documents/pdf-viewer
-src/components/documents/annotations
-src/components/documents/file-preview
-src/components/documents/viewers
-src/components/communication
-src/components/communication/.gitkeep
-src/components/carrier
-src/components/carrier/control
-src/components/carrier/control/sections
-src/components/carrier/control/sections/AccessControlSection.tsx
-src/components/carrier/control/sections/ModuleGovernanceSection.tsx
-src/components/carrier/control/sections/LaunchReadinessSection.tsx
-src/components/carrier/control/sections/SystemSetupSection.tsx
-src/components/carrier/control/sections/BrandingSection.tsx
-src/components/carrier/control/sections/CarrierIdentitySection.tsx
-src/components/carrier/control/sections/ControlHero.tsx
-src/components/carrier/control/lists
-src/components/carrier/control/lists/RoleAccessList.tsx
-src/components/carrier/control/lists/ModuleRegistryList.tsx
-src/components/carrier/control/cards
-src/components/carrier/control/cards/ControlStatCard.tsx
-src/components/carrier/control/cards/StatusBadge.tsx
-src/components/carrier/control/CarrierControlCenter.tsx
-src/components/domain
-src/components/domain/.gitkeep
-src/components/asset-service
-src/components/asset-service/vendors
-src/components/asset-service/work-orders
-src/components/asset-service/assignments
-src/components/asset-service/trailers
-src/components/asset-service/.gitkeep
-src/components/asset-service/defects
-src/components/asset-service/inspections
-src/components/asset-service/units
-src/components/asset-service/inventory
-src/components/asset-service/apu
-src/components/asset-service/parts
-src/components/asset-service/maintenance
-src/components/asset-service/service
-src/components/media
-src/components/media/clips
-src/components/media/stream
-src/components/media/news
-src/components/media/feed
-src/components/media/recorder
-src/components/media/podcast
-src/components/media/upload
-src/components/media/player
-src/engines
-src/engines/financial
-src/engines/financial/accounting
-src/engines/financial/accounting/.gitkeep
-src/engines/financial/receivables
-src/engines/financial/receivables/.gitkeep
-src/engines/financial/reconciliation
-src/engines/financial/reconciliation/.gitkeep
-src/engines/financial/settlements
-src/engines/financial/settlements/.gitkeep
-src/engines/financial/.gitkeep
-src/engines/financial/tax
-src/engines/financial/tax/.gitkeep
-src/engines/financial/exports
-src/engines/financial/exports/.gitkeep
-src/engines/financial/audit
-src/engines/financial/audit/.gitkeep
-src/engines/financial/payables
-src/engines/financial/payables/.gitkeep
-src/engines/financial/payroll
-src/engines/financial/payroll/.gitkeep
-src/engines/financial/pricing
-src/engines/financial/pricing/.gitkeep
-src/engines/document-evidence
-src/engines/document-evidence/evidence
-src/engines/document-evidence/evidence/.gitkeep
-src/engines/document-evidence/retention
-src/engines/document-evidence/retention/.gitkeep
-src/engines/document-evidence/signatures
-src/engines/document-evidence/signatures/.gitkeep
-src/engines/document-evidence/.gitkeep
-src/engines/document-evidence/chain-of-custody
-src/engines/document-evidence/chain-of-custody/.gitkeep
-src/engines/document-evidence/uploads
-src/engines/document-evidence/uploads/.gitkeep
-src/engines/document-evidence/library
-src/engines/document-evidence/library/.gitkeep
-src/engines/document-evidence/export-log
-src/engines/document-evidence/export-log/.gitkeep
-src/engines/document-evidence/annotations
-src/engines/document-evidence/annotations/.gitkeep
-src/engines/document-evidence/packets
-src/engines/document-evidence/packets/.gitkeep
-src/engines/document-evidence/legal-hold
-src/engines/document-evidence/legal-hold/.gitkeep
-src/engines/document-evidence/templates
-src/engines/document-evidence/templates/.gitkeep
-src/engines/document-evidence/downloads
-src/engines/document-evidence/downloads/.gitkeep
-src/engines/document-evidence/reports
-src/engines/document-evidence/reports/.gitkeep
-src/engines/mobility-sync
-src/engines/mobility-sync/receipts
-src/engines/mobility-sync/receipts/.gitkeep
-src/engines/mobility-sync/capture
-src/engines/mobility-sync/capture/.gitkeep
-src/engines/mobility-sync/retry
-src/engines/mobility-sync/retry/.gitkeep
-src/engines/mobility-sync/recovery
-src/engines/mobility-sync/recovery/.gitkeep
-src/engines/mobility-sync/.gitkeep
-src/engines/mobility-sync/pending-sync
-src/engines/mobility-sync/pending-sync/.gitkeep
-src/engines/mobility-sync/sync-queue
-src/engines/mobility-sync/sync-queue/.gitkeep
-src/engines/mobility-sync/driver-app
-src/engines/mobility-sync/driver-app/.gitkeep
-src/engines/mobility-sync/local-drafts
-src/engines/mobility-sync/local-drafts/.gitkeep
-src/engines/mobility-sync/failed-sync
-src/engines/mobility-sync/failed-sync/.gitkeep
-src/engines/mobility-sync/offline
-src/engines/mobility-sync/offline/.gitkeep
-src/engines/tenant-platform
-src/engines/tenant-platform/overrides
-src/engines/tenant-platform/overrides/.gitkeep
-src/engines/tenant-platform/capability-mapping
-src/engines/tenant-platform/capability-mapping/.gitkeep
-src/engines/tenant-platform/branding
-src/engines/tenant-platform/branding/.gitkeep
-src/engines/tenant-platform/module-dependencies
-src/engines/tenant-platform/module-dependencies/.gitkeep
-src/engines/tenant-platform/feature-flags
-src/engines/tenant-platform/feature-flags/.gitkeep
-src/engines/tenant-platform/.gitkeep
-src/engines/tenant-platform/tiers
-src/engines/tenant-platform/tiers/.gitkeep
-src/engines/tenant-platform/tenants
-src/engines/tenant-platform/tenants/.gitkeep
-src/engines/tenant-platform/subscriptions
-src/engines/tenant-platform/subscriptions/.gitkeep
-src/engines/tenant-platform/entitlements
-src/engines/tenant-platform/entitlements/.gitkeep
-src/engines/.gitkeep
-src/engines/compliance-authority
-src/engines/compliance-authority/hazmat
-src/engines/compliance-authority/hazmat/.gitkeep
-src/engines/compliance-authority/dot
-src/engines/compliance-authority/dot/.gitkeep
-src/engines/compliance-authority/fmcsa
-src/engines/compliance-authority/fmcsa/.gitkeep
-src/engines/compliance-authority/audits
-src/engines/compliance-authority/audits/.gitkeep
-src/engines/compliance-authority/permits
-src/engines/compliance-authority/permits/.gitkeep
-src/engines/compliance-authority/.gitkeep
-src/engines/compliance-authority/corrective-actions
-src/engines/compliance-authority/corrective-actions/.gitkeep
-src/engines/compliance-authority/safety
-src/engines/compliance-authority/safety/.gitkeep
-src/engines/compliance-authority/findings
-src/engines/compliance-authority/findings/.gitkeep
-src/engines/compliance-authority/expirations
-src/engines/compliance-authority/expirations/.gitkeep
-src/engines/compliance-authority/cab-cards
-src/engines/compliance-authority/cab-cards/.gitkeep
-src/engines/compliance-authority/authority
-src/engines/compliance-authority/authority/.gitkeep
-src/engines/compliance-authority/credentials
-src/engines/compliance-authority/credentials/.gitkeep
-src/engines/incident-case
-src/engines/incident-case/linked-records
-src/engines/incident-case/linked-records/.gitkeep
-src/engines/incident-case/liability
-src/engines/incident-case/liability/.gitkeep
-src/engines/incident-case/evidence
-src/engines/incident-case/evidence/.gitkeep
-src/engines/incident-case/osd
-src/engines/incident-case/osd/.gitkeep
-src/engines/incident-case/accidents
-src/engines/incident-case/accidents/.gitkeep
-src/engines/incident-case/.gitkeep
-src/engines/incident-case/chain-of-custody
-src/engines/incident-case/chain-of-custody/.gitkeep
-src/engines/incident-case/audit
-src/engines/incident-case/audit/.gitkeep
-src/engines/incident-case/timeline
-src/engines/incident-case/timeline/.gitkeep
-src/engines/incident-case/criminal
-src/engines/incident-case/criminal/.gitkeep
-src/engines/incident-case/claims
-src/engines/incident-case/claims/.gitkeep
-src/engines/operations
-src/engines/operations/loads
-src/engines/operations/loads/.gitkeep
-src/engines/operations/fuel
-src/engines/operations/fuel/.gitkeep
-src/engines/operations/breakdowns
-src/engines/operations/breakdowns/.gitkeep
-src/engines/operations/cash-advances
-src/engines/operations/cash-advances/.gitkeep
-src/engines/operations/detention-layover
-src/engines/operations/detention-layover/.gitkeep
-src/engines/operations/dispatch
-src/engines/operations/dispatch/.gitkeep
-src/engines/operations/.gitkeep
-src/engines/operations/navigation
-src/engines/operations/navigation/.gitkeep
-src/engines/operations/shipment-visibility
-src/engines/operations/shipment-visibility/.gitkeep
-src/engines/operations/arrivals-departures
-src/engines/operations/arrivals-departures/.gitkeep
-src/engines/operations/tracking
-src/engines/operations/tracking/.gitkeep
-src/engines/operations/service-request
-src/engines/operations/service-request/.gitkeep
-src/engines/operations/service-request/index.ts
-src/engines/operations/trips
-src/engines/operations/trips/.gitkeep
-src/engines/integration-reliability
-src/engines/integration-reliability/external-platforms
-src/engines/integration-reliability/external-platforms/.gitkeep
-src/engines/integration-reliability/rate-limits
-src/engines/integration-reliability/rate-limits/.gitkeep
-src/engines/integration-reliability/reconciliation
-src/engines/integration-reliability/reconciliation/.gitkeep
-src/engines/integration-reliability/contracts
-src/engines/integration-reliability/contracts/.gitkeep
-src/engines/integration-reliability/.gitkeep
-src/engines/integration-reliability/simulation
-src/engines/integration-reliability/simulation/.gitkeep
-src/engines/integration-reliability/idempotency
-src/engines/integration-reliability/idempotency/.gitkeep
-src/engines/integration-reliability/schemas
-src/engines/integration-reliability/schemas/.gitkeep
-src/engines/integration-reliability/payload-validation
-src/engines/integration-reliability/payload-validation/.gitkeep
-src/engines/integration-reliability/audit
-src/engines/integration-reliability/audit/.gitkeep
-src/engines/integration-reliability/sandbox
-src/engines/integration-reliability/sandbox/.gitkeep
-src/engines/integration-reliability/retries
-src/engines/integration-reliability/retries/.gitkeep
-src/engines/integration-reliability/delivery
-src/engines/integration-reliability/delivery/.gitkeep
-src/engines/integration-reliability/api
-src/engines/integration-reliability/api/.gitkeep
-src/engines/integration-reliability/replay
-src/engines/integration-reliability/replay/.gitkeep
-src/engines/integration-reliability/webhooks
-src/engines/integration-reliability/webhooks/.gitkeep
-src/engines/identity-access
-src/engines/identity-access/external-access
-src/engines/identity-access/external-access/.gitkeep
-src/engines/identity-access/auth
-src/engines/identity-access/auth/.gitkeep
-src/engines/identity-access/.gitkeep
-src/engines/identity-access/tenant-isolation
-src/engines/identity-access/tenant-isolation/.gitkeep
-src/engines/identity-access/roles
-src/engines/identity-access/roles/.gitkeep
-src/engines/identity-access/mfa
-src/engines/identity-access/mfa/.gitkeep
-src/engines/identity-access/permissions
-src/engines/identity-access/permissions/.gitkeep
-src/engines/identity-access/policies
-src/engines/identity-access/policies/.gitkeep
-src/engines/identity-access/sessions
-src/engines/identity-access/sessions/.gitkeep
-src/engines/identity-access/audit
-src/engines/identity-access/audit/.gitkeep
-src/engines/identity-access/enforcement
-src/engines/identity-access/enforcement/.gitkeep
-src/engines/iation-core
-src/engines/iation-core/classification
-src/engines/iation-core/classification/.gitkeep
-src/engines/iation-core/explanations
-src/engines/iation-core/explanations/.gitkeep
-src/engines/iation-core/prompting
-src/engines/iation-core/prompting/.gitkeep
-src/engines/iation-core/.gitkeep
-src/engines/iation-core/recommendations
-src/engines/iation-core/recommendations/.gitkeep
-src/engines/iation-core/audit
-src/engines/iation-core/audit/.gitkeep
-src/engines/iation-core/tool-routing
-src/engines/iation-core/tool-routing/.gitkeep
-src/engines/iation-core/orchestration
-src/engines/iation-core/orchestration/.gitkeep
-src/engines/asset-service
-src/engines/asset-service/vendors
-src/engines/asset-service/vendors/.gitkeep
-src/engines/asset-service/work-orders
-src/engines/asset-service/work-orders/.gitkeep
-src/engines/asset-service/assignments
-src/engines/asset-service/assignments/.gitkeep
-src/engines/asset-service/trailers
-src/engines/asset-service/trailers/.gitkeep
-src/engines/asset-service/.gitkeep
-src/engines/asset-service/defects
-src/engines/asset-service/defects/.gitkeep
-src/engines/asset-service/inspections
-src/engines/asset-service/inspections/.gitkeep
-src/engines/asset-service/units
-src/engines/asset-service/units/.gitkeep
-src/engines/asset-service/service-requests
-src/engines/asset-service/service-requests/.gitkeep
-src/engines/asset-service/inventory
-src/engines/asset-service/inventory/.gitkeep
-src/engines/asset-service/apu
-src/engines/asset-service/apu/.gitkeep
-src/engines/asset-service/parts
-src/engines/asset-service/parts/.gitkeep
-src/engines/asset-service/maintenance
-src/engines/asset-service/maintenance/.gitkeep
-src/engines/conflict-resolution
-src/engines/conflict-resolution/reconciliation
-src/engines/conflict-resolution/reconciliation/.gitkeep
-src/engines/conflict-resolution/flags
-src/engines/conflict-resolution/flags/.gitkeep
-src/engines/conflict-resolution/retry
-src/engines/conflict-resolution/retry/.gitkeep
-src/engines/conflict-resolution/.gitkeep
-src/engines/conflict-resolution/disputes
-src/engines/conflict-resolution/disputes/.gitkeep
-src/engines/conflict-resolution/holds
-src/engines/conflict-resolution/holds/.gitkeep
-src/engines/conflict-resolution/exceptions
-src/engines/conflict-resolution/exceptions/.gitkeep
-src/engines/conflict-resolution/resolution
-src/engines/conflict-resolution/resolution/.gitkeep
-src/engines/conflict-resolution/audit
-src/engines/conflict-resolution/audit/.gitkeep
-src/engines/conflict-resolution/mismatches
-src/engines/conflict-resolution/mismatches/.gitkeep
-src/engines/workflow-orchestration
-src/engines/workflow-orchestration/state-machines
-src/engines/workflow-orchestration/state-machines/.gitkeep
-src/engines/workflow-orchestration/triggers
-src/engines/workflow-orchestration/triggers/.gitkeep
-src/engines/workflow-orchestration/.gitkeep
-src/engines/workflow-orchestration/lifecycle
-src/engines/workflow-orchestration/lifecycle/.gitkeep
-src/engines/workflow-orchestration/workflows
-src/engines/workflow-orchestration/workflows/.gitkeep
-src/engines/workflow-orchestration/dependencies
-src/engines/workflow-orchestration/dependencies/.gitkeep
-src/engines/workflow-orchestration/retries
-src/engines/workflow-orchestration/retries/.gitkeep
-src/engines/workflow-orchestration/actions
-src/engines/workflow-orchestration/actions/.gitkeep
-src/engines/workflow-orchestration/queues
-src/engines/workflow-orchestration/queues/.gitkeep
-src/engines/workflow-orchestration/approvals
-src/engines/workflow-orchestration/approvals/.gitkeep
-src/engines/workflow-orchestration/schedulers
-src/engines/workflow-orchestration/schedulers/.gitkeep
-src/hooks
-src/hooks/tenant
-src/hooks/tenant/useTenantModules
-src/hooks/tenant/useTenantCapabilities
-src/hooks/tenant/useTenantOverrides
-src/hooks/tenant/useTenantSubscription
-src/hooks/tenant/useTenantBranding
-src/hooks/tenant/useTenant
-src/hooks/tenant/useTenantContext
-src/hooks/tenant/useTenantIsolation
-src/hooks/ui
-src/hooks/ui/useConfirm
-src/hooks/ui/useBanner
-src/hooks/ui/useModal
-src/hooks/ui/useSheet
-src/hooks/ui/.gitkeep
-src/hooks/ui/useTooltip
-src/hooks/ui/useLoadingState
-src/hooks/ui/useEmptyState
-src/hooks/ui/useErrorState
-src/hooks/ui/useDrawer
-src/hooks/ui/useToast
-src/hooks/financials
-src/hooks/financials/useIRP
-src/hooks/financials/useSettlementVoid
-src/hooks/financials/useIFTA
-src/hooks/financials/useSettlementBuilder
-src/hooks/financials/usePayrollVoid
-src/hooks/financials/usePayrollBuilder
-src/hooks/financials/useSettlementReissue
-src/hooks/financials/usePayrollDisputes
-src/hooks/financials/usePayrollCalculations
-src/hooks/financials/useForm1099
-src/hooks/financials/usePayrollReissue
-src/hooks/financials/useSettlementDisputes
-src/hooks/financials/useSettlementPublish
-src/hooks/financials/usePayrollPublish
-src/hooks/financials/useReceivables
-src/hooks/financials/useHVUT2290
-src/hooks/financials/useReconciliation
-src/hooks/financials/useSettlementCalculations
-src/hooks/financials/useTaxFilings
-src/hooks/financials/useLedger
-src/hooks/financials/usePayables
-src/hooks/financial
-src/hooks/financial/.gitkeep
-src/hooks/document-evidence
-src/hooks/document-evidence/.gitkeep
-src/hooks/security
-src/hooks/security/useGuards
-src/hooks/security/useZeroTrust
-src/hooks/security/useAccessControl
-src/hooks/security/useAuditTrail
-src/hooks/security/useRoles
-src/hooks/security/usePermissions
-src/hooks/security/useSessionSecurity
-src/hooks/auth
-src/hooks/auth/useAuthUser
-src/hooks/auth/useRequireRole
-src/hooks/auth/useSession
-src/hooks/auth/useRequirePermission
-src/hooks/auth/useSsoState
-src/hooks/auth/useMfaState
-src/hooks/auth/useRequireAuth
-src/hooks/auth/useRefreshSession
-src/hooks/mobility-sync
-src/hooks/mobility-sync/.gitkeep
-src/hooks/tenant-platform
-src/hooks/tenant-platform/.gitkeep
-src/hooks/.gitkeep
-src/hooks/externals
-src/hooks/externals/useExternalAuditLog
-src/hooks/externals/useExternalPermissions
-src/hooks/externals/useParticipantAccess
-src/hooks/externals/useExternalRequests
-src/hooks/externals/useInsuranceAccess
-src/hooks/externals/useLawEnforcementAccess
-src/hooks/externals/useGovernmentAccess
-src/hooks/externals/useExternalAcknowledgements
-src/hooks/externals/useExternalVisibility
-src/hooks/externals/useExternalResponses
-src/hooks/navigation
-src/hooks/navigation/usePagination
-src/hooks/navigation/useRouteState
-src/hooks/navigation/useQuickActions
-src/hooks/navigation/useCommandPalette
-src/hooks/navigation/useBreadcrumbs
-src/hooks/navigation/useSearchLauncher
-src/hooks/navigation/usePageFilters
-src/hooks/navigation/usePageMeta
-src/hooks/navigation/usePageTitle
-src/hooks/compliance-authority
-src/hooks/compliance-authority/.gitkeep
-src/hooks/incident-case
-src/hooks/incident-case/.gitkeep
-src/hooks/compliance
-src/hooks/compliance/useExpirations
-src/hooks/compliance/usePermits
-src/hooks/compliance/useAuthorityStatus
-src/hooks/compliance/useCabCards
-src/hooks/compliance/useInsuranceCompliance
-src/hooks/compliance/useHazmatRouting
-src/hooks/compliance/useFMCSACompliance
-src/hooks/compliance/useDOTCompliance
-src/hooks/compliance/useViolations
-src/hooks/compliance/useCorrectiveActions
-src/hooks/compliance/useAudits
-src/hooks/compliance/useFindings
-src/hooks/operations
-src/hooks/operations/useDispatch
-src/hooks/operations/useArrivalsDepartures
-src/hooks/operations/useBreakdowns
-src/hooks/operations/.gitkeep
-src/hooks/operations/useTrips
-src/hooks/operations/useNavigation
-src/hooks/operations/useLoads
-src/hooks/operations/useFuelOperations
-src/hooks/operations/useCashAdvances
-src/hooks/operations/useDetentionLayover
-src/hooks/operations/useTracking
-src/hooks/operations/useShipmentVisibility
-src/hooks/integration-reliability
-src/hooks/integration-reliability/.gitkeep
-src/hooks/integrations
-src/hooks/integrations/useImportParser
-src/hooks/integrations/useReconciliationMonitor
-src/hooks/integrations/useELDIntegration
-src/hooks/integrations/useMotiveIntegration
-src/hooks/integrations/useWebhookState
-src/hooks/integrations/useBestpassIntegration
-src/hooks/integrations/useWexIntegration
-src/hooks/integrations/useExportGenerator
-src/hooks/system
-src/hooks/system/usePrintMode
-src/hooks/system/useReducedMotion
-src/hooks/system/.gitkeep
-src/hooks/system/useDeviceType
-src/hooks/system/useViewport
-src/hooks/system/usePdfMode
-src/hooks/system/useKeyboardShortcuts
-src/hooks/system/useConnectivity
-src/hooks/system/useNetworkState
-src/hooks/system/useThemeMode
-src/hooks/identity-access
-src/hooks/identity-access/.gitkeep
-src/hooks/mobile
-src/hooks/mobile/useDriverELD
-src/hooks/mobile/useDriverTrips
-src/hooks/mobile/useDriverBOL
-src/hooks/mobile/useDriverSupport
-src/hooks/mobile/useDriverProfile
-src/hooks/mobile/useDriverTracking
-src/hooks/mobile/useDriverWorkforce
-src/hooks/mobile/useDriverCommunication
-src/hooks/mobile/useRetrySync
-src/hooks/mobile/useDriverNavigation
-src/hooks/mobile/useDriverDashboard
-src/hooks/mobile/useDriverCompliance
-src/hooks/mobile/useFailedSync
-src/hooks/mobile/useDriverFinancialLite
-src/hooks/mobile/useOfflineState
-src/hooks/mobile/useDriverDispatch
-src/hooks/mobile/useRecoveryState
-src/hooks/mobile/usePendingSync
-src/hooks/mobile/useDriverEquipment
-src/hooks/mobile/useDriverIncidents
-src/hooks/mobile/useSyncQueue
-src/hooks/documents
-src/hooks/documents/useImageViewer
-src/hooks/documents/useDragDropUpload
-src/hooks/documents/useAnnotations
-src/hooks/documents/useIncidentPacket
-src/hooks/documents/useCameraCapture
-src/hooks/documents/useFilePreview
-src/hooks/documents/useDocumentLibrary
-src/hooks/documents/useSettlementDocument
-src/hooks/documents/usePayrollDocument
-src/hooks/documents/usePdfViewer
-src/hooks/documents/useSignatureCapture
-src/hooks/documents/useBolBuilder
-src/hooks/documents/useCompliancePacket
-src/hooks/documents/useScannerCapture
-src/hooks/documents/useUploadFile
-src/hooks/documents/useDocumentViewer
-src/hooks/iation-core
-src/hooks/iation-core/.gitkeep
-src/hooks/data
-src/hooks/data/useOptimisticState
-src/hooks/data/useDebounce
-src/hooks/data/usePolling
-src/hooks/data/useThrottle
-src/hooks/data/useMutationState
-src/hooks/data/useSelectionState
-src/hooks/data/useInfiniteScroll
-src/hooks/data/useQueryState
-src/hooks/data/useRealtimeChannel
-src/hooks/asset-service
-src/hooks/asset-service/.gitkeep
-src/hooks/equipment
-src/hooks/equipment/useDefects
-src/hooks/equipment/useTrailers
-src/hooks/equipment/useUnits
-src/hooks/equipment/useInspections
-src/hooks/equipment/usePartsInventory
-src/hooks/equipment/useMaintenance
-src/hooks/equipment/useVendors
-src/hooks/equipment/useAssignments
-src/hooks/equipment/useWorkOrders
-src/hooks/equipment/useServiceRequests
-src/hooks/equipment/useAPU
-src/hooks/conflict-resolution
-src/hooks/conflict-resolution/.gitkeep
-src/hooks/workflow-orchestration
-src/hooks/workflow-orchestration/.gitkeep
-src/hooks/incidents
-src/hooks/incidents/useLiabilityCase
-src/hooks/incidents/useCaseTimeline
-src/hooks/incidents/useClaimsCase
-src/hooks/incidents/useAttachments
-src/hooks/incidents/useChainOfCustody
-src/hooks/incidents/useLegalHold
-src/hooks/incidents/useOSDCase
-src/hooks/incidents/useEvidenceCollection
-src/hooks/incidents/useAccidentCase
-src/hooks/incidents/useCriminalCase
-src/lib
-src/lib/temp
-src/lib/temp/.gitkeep
-src/lib/temp/service-request-store.ts
-src/lib/config
-src/lib/config/flags
-src/lib/config/features
-src/lib/config/features/hasFeature.ts
-src/lib/config/features/tierFeatures.ts
-src/lib/config/features/types.ts
-src/lib/config/runtime
-src/lib/config/tenants
-src/lib/config/env
-src/lib/config/env/types.ts
-src/lib/security
-src/lib/security/auth
-src/lib/security/roles
-src/lib/security/roles/roles.ts
-src/lib/security/permissions
-src/lib/security/permissions/permissions.ts
-src/lib/security/policies
-src/lib/security/access-keys
-src/lib/security/access-keys/createRecord.ts
-src/lib/security/access-keys/validate.ts
-src/lib/security/access-keys/types.ts
-src/lib/security/access-keys/generate.ts
-src/lib/security/guards
-src/lib/security/enforceLeasedFleetAccess.ts
-src/lib/auth
-src/lib/auth/.gitkeep
-src/lib/leased-fleet
-src/lib/leased-fleet/types
-src/lib/leased-fleet/features
-src/lib/leased-fleet/scoping
-src/lib/leased-fleet/permissions
-src/lib/leased-fleet/inheritance
-src/lib/leased-fleet/access-keys
-src/lib/leased-fleet/access-keys/createRecord.ts
-src/lib/leased-fleet/access-keys/validate.ts
-src/lib/leased-fleet/access-keys/types.ts
-src/lib/leased-fleet/access-keys/generate.ts
-src/lib/feature-flags
-src/lib/feature-flags/.gitkeep
-src/lib/.gitkeep
-src/lib/navigation
-src/lib/simulation
-src/lib/simulation/mocks
-src/lib/simulation/streams
-src/lib/simulation/scenarios
-src/lib/simulation/scenarios/types.ts
-src/lib/simulation/generators
-src/lib/simulation/engine
-src/lib/eld
-src/lib/eld/storage
-src/lib/eld/calculations
-src/lib/eld/validators
-src/lib/eld/transitions
-src/lib/eld/engine
-src/lib/uploads
-src/lib/uploads/.gitkeep
-src/lib/observability
-src/lib/observability/metrics
-src/lib/observability/traces
-src/lib/observability/health
-src/lib/observability/logs
-src/lib/observability/logs/types.ts
-src/lib/observability/audit
-src/lib/observability/audit/types.ts
-src/lib/permissions
-src/lib/permissions/.gitkeep
-src/lib/storage
-src/lib/storage/pipeline
-src/lib/storage/pipeline/runStoragePipeline.ts
-src/lib/domain-colors
-src/lib/domain-colors/.gitkeep
-src/lib/exports
-src/lib/exports/.gitkeep
-src/lib/integrations
-src/lib/integrations/accounting
-src/lib/integrations/fuel
-src/lib/integrations/normalizers
-src/lib/integrations/brokerage
-src/lib/integrations/eld
-src/lib/integrations/eld/normalizers
-src/lib/integrations/eld/motive
-src/lib/integrations/eld/adapters
-src/lib/integrations/eld/samsara
-src/lib/integrations/eld/webhooks
-src/lib/integrations/types.ts
-src/lib/integrations/adapters
-src/lib/integrations/tracking
-src/lib/integrations/webhooks
-src/lib/integrations/notifications
-src/lib/system
-src/lib/system/alerts
-src/lib/system/alerts/types.ts
-src/lib/system/events
-src/lib/system/events/types.ts
-src/lib/system/notifications
-src/lib/system/notifications/types.ts
-src/lib/audit
-src/lib/audit/.gitkeep
-src/lib/formatting
-src/lib/formatting/.gitkeep
-src/lib/automation
-src/lib/automation/triggers
-src/lib/automation/workflows
-src/lib/automation/scheduler
-src/lib/automation/actions
-src/lib/automation/rules
-src/lib/automation/rules/types.ts
-src/lib/automation/engine
-src/lib/routing
-src/lib/routing/.gitkeep
-src/lib/carrier
-src/lib/carrier/control
-src/lib/carrier/control/mockControlData.ts
-src/lib/domain
-src/lib/domain/loads
-src/lib/domain/loads/types.ts
-src/lib/domain/financials
-src/lib/domain/compliance
-src/lib/domain/operations
-src/lib/domain/media
-src/lib/domain/media/types.ts
-src/lib/validation
-src/lib/validation/.gitkeep
-src/workers
-src/workers/security
-src/workers/integrations
-src/workers/integrations/motive
-src/workers/integrations/wex
-src/workers/integrations/bestpass
-src/workers/dead-letter
-src/workers/retries
-src/workers/orchestration
-src/workers/orchestration/pipelines
-src/workers/orchestration/steps
-src/workers/queues
-src/workers/monitoring
-src/workers/notifications
-src/workers/notifications/sms
-src/workers/notifications/push
-src/workers/notifications/email
-src/workers/schedulers
-src/workers/schedulers/intervals
-src/workers/schedulers/cron
-src/analytics
-src/analytics/metrics
-src/analytics/metrics/.gitkeep
-src/analytics/tracing
-src/analytics/tracing/.gitkeep
-src/analytics/anomaly-detection
-src/analytics/anomaly-detection/.gitkeep
-src/analytics/.gitkeep
-src/analytics/exports
-src/analytics/exports/.gitkeep
-src/analytics/scheduled-reports
-src/analytics/scheduled-reports/.gitkeep
-src/analytics/dashboards
-src/analytics/dashboards/.gitkeep
-src/analytics/kpi
-src/analytics/kpi/.gitkeep
-src/analytics/telemetry
-src/analytics/telemetry/.gitkeep
-src/analytics/events
-src/analytics/events/.gitkeep
-src/store
-src/store/tenant
-src/store/tenant/.gitkeep
-src/store/ui
-src/store/ui/.gitkeep
-src/store/loads
-src/store/financials
-src/store/financial
-src/store/financial/.gitkeep
-src/store/config
-src/store/security
-src/store/leased-fleet
-src/store/.gitkeep
-src/store/navigation
-src/store/simulation
-src/store/eld
-src/store/server
-src/store/server/eld
-src/store/server/alerts
-src/store/server/events
-src/store/server/notifications
-src/store/server/media
-src/store/observability
-src/store/conflicts
-src/store/conflicts/.gitkeep
-src/store/compliance
-src/store/compliance/.gitkeep
-src/store/operations
-src/store/operations/.gitkeep
-src/store/alerts
-src/store/integrations
-src/store/integrations/.gitkeep
-src/store/mobility
-src/store/mobility/.gitkeep
-src/store/workflow
-src/store/workflow/.gitkeep
-src/store/automation
-src/store/documents
-src/store/documents/.gitkeep
-src/store/events
-src/store/assets
-src/store/assets/.gitkeep
-src/store/client
-src/store/client/eld
-src/store/client/alerts
-src/store/client/events
-src/store/client/notifications
-src/store/client/media
-src/store/notifications
-src/store/incidents
-src/store/incidents/.gitkeep
-src/store/analytics
-src/store/analytics/.gitkeep
-src/store/media
-src/store/session
-src/store/session/.gitkeep
+1525 directories, 410 files
