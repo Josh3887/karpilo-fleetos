@@ -1,5 +1,4 @@
 export const dynamic = "force-dynamic";
-export const implementation = "active";
 
 import { createClient } from "@supabase/supabase-js";
 import CreateBaselineButton from "@/components/telemetry/CreateBaselineButton";

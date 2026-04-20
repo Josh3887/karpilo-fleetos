@@ -2,7 +2,6 @@ import fs from "fs";
 import path from "path";
 import Link from "next/link";
 
-export const implementation = "scaffolded";
 
 function getImplementationStatus(filePath: string) {
   try {

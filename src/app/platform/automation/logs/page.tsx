@@ -3,7 +3,6 @@ import Link from "next/link";
 import ArchiveNowButton from "@/components/automation/ArchiveNowButton";
 import type { LogFilterParams } from "@/types/filters/logFilters";
 
-export const implementation = "active";
 export const dynamic = "force-dynamic";
 
 type LogSource = "baseline" | "session" | "metric" | "milestone";

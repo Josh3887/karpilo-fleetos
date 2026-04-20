@@ -1,7 +1,6 @@
 import { createClient } from "@supabase/supabase-js";
 import TelemetryHistoryPanel from "@/components/telemetry/TelemetryHistoryPanel";
 
-export const implementation = "active";
 export const dynamic = "force-dynamic";
 
 async function getSessions() {

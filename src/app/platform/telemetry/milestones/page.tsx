@@ -2,7 +2,6 @@ import { createClient } from "@supabase/supabase-js";
 import TelemetryHistoryPanel from "@/components/telemetry/TelemetryHistoryPanel";
 
 export const dynamic = "force-dynamic";
-export const implementation = "active";
 
 async function getMilestones() {
   const supabase = createClient(
