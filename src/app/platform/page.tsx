@@ -29,6 +29,12 @@ export default function PlatformHome() {
     ["Tenant Config", "/platform/tenant-config", "Flags, overrides, mapping."],
     ["Users", "/platform/users", "User management."],
     ["Billing", "/platform/billing", "Financial control layer."],
+
+    [
+      "Telemetry",
+      "/platform/telemetry",
+      "Developer-owned build intelligence, baselines, sessions, and metrics, milestones.",
+    ],
   ];
   return (
     <div style={{ display: "grid", gap: 18 }}>

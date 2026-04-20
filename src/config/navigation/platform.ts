@@ -32,6 +32,10 @@ export const platformNavigation = [
       { label: "Branding", path: "/platform/branding" },
       { label: "Modules", path: "/platform/modules" },
       { label: "Trust", path: "/platform/trust" },
+      { label: "Telemetry", path: "/platform/telemetry" },
+      { label: "Baselines", path: "/platform/telemetry/baselines" },
+      { label: "Sessions", path: "/platform/telemetry/sessions" },
+      { label: "Metrics", path: "/platform/telemetry/metrics" },
     ],
   },
   {
