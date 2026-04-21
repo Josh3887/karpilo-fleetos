@@ -1,57 +1,90 @@
-import { createClient } from "@supabase/supabase-js";
 import TelemetryHistoryPanel from "@/components/telemetry/TelemetryHistoryPanel";
+import { createServerSupabaseClient } from "@/lib/supabase/server";
 
 export const dynamic = "force-dynamic";
 
-async function getMilestones() {
-  const supabase = createClient(
-    process.env.NEXT_PUBLIC_SUPABASE_URL!,
-    process.env.SUPABASE_SERVICE_ROLE_KEY!,
-  );
+type MilestoneRecord = {
+  id: string;
+  title: string | null;
+  description: string | null;
+  domain: string | null;
+  impact_score: number | null;
+  git_commit: string | null;
+  version_label: string | null;
+  created_at: string | null;
+};
 
-  const { data, error } = await supabase
-    .from("build_milestones")
-    .select("*")
-    .order("created_at", { ascending: false })
-    .limit(25);
-
-  if (error) {
-    throw new Error(error.message);
-  }
-
-  return data ?? [];
+function formatImpactScore(value: number | null) {
+  if (value === null || value === undefined) return "—";
+  return String(value);
 }
 
-export default async function MilestonesPage() {
-  const milestones = await getMilestones();
+function formatCommit(value: string | null) {
+  if (!value) return "—";
+  return value.length > 12 ? value.slice(0, 12) : value;
+}
 
-  const items = milestones.map((m: any) => ({
-    id: m.id,
-    title: m.title ?? "Milestone",
-    description: m.description ?? "—",
-    created_at: m.created_at,
-    status:
-      (m.impact_score ?? 0) >= 80
-        ? "high-impact"
-        : (m.impact_score ?? 0) >= 40
-          ? "medium-impact"
-          : "logged",
-    notes: null,
-    metrics: [
-      { label: "Domain", value: m.domain ?? "—" },
-      { label: "Impact Score", value: m.impact_score ?? 0 },
-      { label: "Commit", value: m.git_commit ?? "—" },
-      { label: "Version", value: m.version_label ?? "—" },
-    ],
-  }));
+export default async function PlatformTelemetryMilestonesPage() {
+  let milestones: MilestoneRecord[] = [];
+  let warning: string | null = null;
+
+  const hasSupabaseEnv =
+    Boolean(process.env.NEXT_PUBLIC_SUPABASE_URL) &&
+    Boolean(process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY);
+
+  if (hasSupabaseEnv) {
+    try {
+      const supabase = createServerSupabaseClient("public");
+
+      const { data, error } = await supabase
+        .from("build_milestones")
+        .select(`
+          id,
+          title,
+          description,
+          domain,
+          impact_score,
+          git_commit,
+          version_label,
+          created_at
+        `)
+        .order("created_at", { ascending: false });
+
+      if (error) {
+        warning = error.message;
+      } else if (Array.isArray(data)) {
+        milestones = data;
+      }
+    } catch (error) {
+      warning = error instanceof Error ? error.message : "Unable to load milestone telemetry.";
+    }
+  } else {
+    warning = "Supabase environment variables are not available.";
+  }
+
+  const items = milestones
+    .filter((milestone) => milestone.created_at)
+    .map((milestone) => ({
+      id: milestone.id,
+      title: milestone.title || "Untitled milestone",
+      description: milestone.description || "No milestone description recorded.",
+      created_at: milestone.created_at as string,
+      status: milestone.domain || null,
+      notes: warning ? `Telemetry warning: ${warning}` : null,
+      metrics: [
+        { label: "Domain", value: milestone.domain || "—" },
+        { label: "Impact Score", value: formatImpactScore(milestone.impact_score) },
+        { label: "Git Commit", value: formatCommit(milestone.git_commit) },
+        { label: "Version Label", value: milestone.version_label || "—" },
+      ],
+    }));
 
   return (
     <TelemetryHistoryPanel
-      heading="Telemetry Milestones"
-      subheading="Major delivery checkpoints, impact markers, and progress proof points."
+      heading="Milestone History"
+      subheading="Tracked milestone events rendered through the reusable telemetry history pattern."
       latestLabel="Latest Milestone"
-      recentLabel="Milestones Log"
-      archivedCount={0}
+      recentLabel="Recent Milestones"
       archivedHref="/platform/automation/logs"
       items={items}
     />

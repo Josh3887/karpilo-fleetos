@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { platformNavigation } from "@/config/navigation/platform";
+import { platformCommandSections } from "@/config/platform/command-rail";
+import CommandRail from "@/components/navigation/command/CommandRail";
 import { SYSTEM_NAME, POWERED_BY_LABEL, POWERED_BY_IMAGE } from "@/config/system";
 import { BUILD_VERSION } from "@/config/version.generated";
 
@@ -36,25 +37,7 @@ export default function PlatformShell({ title = SYSTEM_NAME, eyebrow = "Develope
         </div>
       </header>
       <div style={styles.body}>
-        <aside style={styles.sidebar}>
-          <div style={styles.sidebarHeader}><div style={styles.sidebarTitle}>Developer Command Rail</div><div style={styles.sidebarSub}>{eyebrow}</div></div>
-          {platformNavigation.map((group) => (
-            <div key={group.label} style={styles.navGroup}>
-              <div style={styles.navGroupLabel}>{group.label}</div>
-              <div style={styles.navList}>
-                {group.items.map((item) => {
-                  const active = pathname.startsWith(item.path);
-                  return (
-                    <Link key={item.path} href={item.path} style={{ ...styles.navLink, ...(active ? styles.navLinkActive : {}) }}>
-                      <span style={{ ...styles.navSignal, ...(active ? styles.navSignalActive : {}) }} />
-                      <span>{item.label}</span>
-                    </Link>
-                  );
-                })}
-              </div>
-            </div>
-          ))}
-        </aside>
+        <aside style={styles.sidebar}><CommandRail sections={platformCommandSections} groupLabel="Platform Command" /></aside>
         <main style={styles.main}>
           <section style={styles.heroPanel}><div style={styles.heroPanelInner}><div style={styles.heroEyebrow}>Karpilo FleetOS Platform Control</div><div style={styles.heroHeadline}>Platform authority, security, provisioning, and system governance.</div><div style={styles.heroText}>Provision carriers, issue access keys, audit subscriptions, review security posture, and govern the operating system from a dedicated developer command environment.</div></div></section>
           <section style={styles.contentPanel}>{children}</section>

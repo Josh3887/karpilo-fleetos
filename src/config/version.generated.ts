@@ -1,8 +1,8 @@
 export const BUILD_VERSION = {
-  label: "v1.17.c724918",
+  label: "v1.19.3b953b9",
   gitBranch: "main",
-  gitCommit: "c724918",
-  gitMessage: "Scaffold platform telemetry domain and baseline structure",
-  gitCommitCount: 17,
-  builtAt: "2026-04-20T07:07:50.261Z",
+  gitCommit: "3b953b9",
+  gitMessage: "fix: remove invalid Next.js page exports (implementation flag) to restore production build",
+  gitCommitCount: 19,
+  builtAt: "2026-04-21T01:54:15.353Z",
 };

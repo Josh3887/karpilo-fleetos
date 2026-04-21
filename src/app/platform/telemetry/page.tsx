@@ -1,76 +1,83 @@
-import fs from "fs";
-import path from "path";
 import Link from "next/link";
-
-
-function getImplementationStatus(filePath: string) {
-  try {
-    const content = fs.readFileSync(filePath, "utf-8");
-
-    if (content.includes('implementation = "production"')) return "production";
-    if (content.includes('implementation = "active"')) return "active";
-    if (content.includes('implementation = "wired"')) return "wired";
-    return "scaffolded";
-  } catch {
-    return "scaffolded";
-  }
+import { listProjectBaselines } from "@/lib/telemetry/projectBaselines";
+async function getLatestMetric(supabase: any) {
+  const { data } = await supabase
+    .from("build_telemetry")
+    .select("*")
+    .order("created_at", { ascending: false })
+    .limit(1)
+    .maybeSingle();
+  return data ?? null;
 }
+async function getLatestMilestone(supabase: any) {
+  const { data } = await supabase
+    .from("build_milestones")
+    .select("*")
+    .order("created_at", { ascending: false })
+    .limit(1)
+    .maybeSingle();
+  return data ?? null;
+}
+import { createServerSupabaseClient } from "@/lib/supabase/server";
 
-const basePath = path.join(process.cwd(), "src/app/platform/telemetry");
+export const dynamic = "force-dynamic";
 
 const telemetryCards = [
   {
-    eyebrow: "Telemetry",
     title: "Baselines",
+    href: "/platform/telemetry/baselines",
     description:
       "Project state snapshots, version anchors, and structural checkpoints.",
-    href: "/platform/telemetry/baselines",
-    file: "baselines/page.tsx",
   },
   {
-    eyebrow: "Telemetry",
     title: "Sessions",
+    href: "/platform/telemetry/sessions",
     description:
       "Tracked build sessions, execution blocks, and work logging surfaces.",
-    href: "/platform/telemetry/sessions",
-    file: "sessions/page.tsx",
   },
   {
-    eyebrow: "Telemetry",
     title: "Metrics",
+    href: "/platform/telemetry/metrics",
     description:
       "System telemetry analytics, measurement surfaces, and technical signals.",
-    href: "/platform/telemetry/metrics",
-    file: "metrics/page.tsx",
   },
   {
-    eyebrow: "Telemetry",
     title: "Milestones",
+    href: "/platform/telemetry/milestones",
     description:
       "Major progress markers, delivery proof points, and system checkpoints.",
-    href: "/platform/telemetry/milestones",
-    file: "milestones/page.tsx",
   },
-].map((card) => ({
-  ...card,
-  status: getImplementationStatus(path.join(basePath, card.file)),
-}));
+];
 
-const scaffoldedCount = telemetryCards.filter(
-  (card) => card.status === "scaffolded",
-).length;
-const activeCount = telemetryCards.filter(
-  (card) => card.status === "active",
-).length;
-const wiredCount = telemetryCards.filter(
-  (card) => card.status === "wired",
-).length;
-const productionCount = telemetryCards.filter(
-  (card) => card.status === "production",
-).length;
-const totalCount = telemetryCards.length;
+type SessionReference = {
+  id: string;
+  title: string | null;
+  session_code: string | null;
+  status: string | null;
+  work_type: string | null;
+  domain: string | null;
+};
 
-export default function PlatformTelemetryHomePage() {
+export default async function PlatformTelemetryHomePage() {
+  const baselines = await listProjectBaselines(1);
+  const latestBaseline = baselines[0] ?? null;
+  const supabase = createServerSupabaseClient("public");
+  const latestMetric = await getLatestMetric(supabase);
+  const latestMilestone = await getLatestMilestone(supabase);
+
+  let latestSession: SessionReference | null = null;
+
+  if (latestBaseline?.session_id) {
+    const supabase = createServerSupabaseClient("public");
+    const { data } = await supabase
+      .from("build_sessions")
+      .select("id, title, session_code, status, work_type, domain")
+      .eq("id", latestBaseline.session_id)
+      .maybeSingle();
+
+    latestSession = (data as SessionReference | null) ?? null;
+  }
+
   return (
     <div style={{ display: "grid", gap: 18 }}>
       <div>
@@ -106,47 +113,54 @@ export default function PlatformTelemetryHomePage() {
             maxWidth: 880,
           }}
         >
-          Manage baseline snapshots, tracked sessions, telemetry metrics, and
-          milestone proof points from the platform subsystem.
+          Session-linked baseline, metrics, milestone, and work-surface
+          telemetry for the platform subsystem.
         </p>
       </div>
 
       <div
         style={{
+          borderRadius: 18,
+          padding: 18,
+          background: "rgba(18,29,54,0.8)",
+          border: "1px solid rgba(77,184,255,0.16)",
+          boxShadow: "0 0 18px rgba(77,184,255,0.05)",
           display: "grid",
-          gridTemplateColumns: "repeat(auto-fit,minmax(220px,1fr))",
-          gap: 16,
+          gap: 8,
         }}
       >
         <div
           style={{
-            borderRadius: 18,
-            padding: 18,
-            background: "rgba(18,29,54,0.8)",
-            border: "1px solid rgba(77,184,255,0.16)",
-            boxShadow: "0 0 18px rgba(77,184,255,0.05)",
-            display: "grid",
-            gap: 8,
+            fontSize: 11,
+            textTransform: "uppercase",
+            letterSpacing: 1.2,
+            color: "#7ef9ff",
+            fontWeight: 800,
           }}
         >
-          <div
-            style={{
-              fontSize: 11,
-              textTransform: "uppercase",
-              letterSpacing: 1.2,
-              color: "#7ef9ff",
-              fontWeight: 800,
-            }}
-          >
-            Progress
-          </div>
-          <div style={{ fontSize: 20, fontWeight: 800 }}>
-            {activeCount} Active / {totalCount}
-          </div>
-          <div style={{ fontSize: 13, color: "#a8b3c7" }}>
-            {scaffoldedCount} scaffolded, {wiredCount} wired, {productionCount}{" "}
-            production.
-          </div>
+          Latest Reference
+        </div>
+
+        <div style={{ fontSize: 20, fontWeight: 800, color: "#f5f7fb" }}>
+          {latestSession?.session_code ?? "No session reference yet"}
+        </div>
+
+        <div style={{ fontSize: 13, color: "#a8b3c7" }}>
+          {latestBaseline
+            ? `${latestBaseline.name} • ${latestBaseline.version_label ?? "—"} • ${latestBaseline.git_branch ?? "—"}`
+            : "No baseline snapshot found."}
+        </div>
+
+        <div style={{ fontSize: 12, color: "#d7e3ff" }}>
+          {latestSession
+            ? `${latestSession.title ?? "Session"} • ${latestSession.work_type ?? "—"} • ${latestSession.domain ?? "—"} • ${latestSession.status ?? "—"}`
+            : "No linked session loaded."}
+        </div>
+
+        <div style={{ fontSize: 12, color: "#7ef9ff" }}>
+          {latestBaseline
+            ? `Files ${latestBaseline.total_files ?? 0} • Routes ${latestBaseline.total_routes ?? 0} • Components ${latestBaseline.total_components ?? 0}`
+            : "Awaiting telemetry data"}
         </div>
       </div>
 
@@ -178,24 +192,33 @@ export default function PlatformTelemetryHomePage() {
                 fontSize: 11,
                 textTransform: "uppercase",
                 letterSpacing: 1.2,
-                color:
-                  card.status === "production"
-                    ? "#7ef9ff"
-                    : card.status === "active"
-                      ? "#7ef9ff"
-                      : card.status === "wired"
-                        ? "#ffcc66"
-                        : "#ff2b2b",
+                color: "#7ef9ff",
                 fontWeight: 800,
               }}
             >
-              {card.eyebrow} · {card.status}
+              Telemetry
             </div>
 
             <div style={{ fontSize: 20, fontWeight: 800 }}>{card.title}</div>
 
             <div style={{ fontSize: 13, color: "#a8b3c7" }}>
-              {card.description}
+              {card.title === "Baselines"
+                ? latestBaseline
+                  ? `${latestBaseline.name} • ${latestBaseline.version_label ?? "—"}`
+                  : "No baseline"
+                : card.title === "Sessions"
+                  ? latestSession
+                    ? `${latestSession.session_code ?? "—"}`
+                    : "No session"
+                  : card.title === "Metrics"
+                    ? latestMetric
+                      ? `${latestMetric.files_changed ?? 0} files • ${latestMetric.net_lines_changed ?? 0} net`
+                      : "No metrics"
+                    : card.title === "Milestones"
+                      ? latestMilestone
+                        ? `${latestMilestone.title ?? "Milestone"} • Impact ${latestMilestone.impact_score ?? "—"}`
+                        : "No milestones"
+                      : ""}
             </div>
 
             <div style={{ fontSize: 12, color: "#7ef9ff" }}>{card.href}</div>
@@ -204,4 +227,20 @@ export default function PlatformTelemetryHomePage() {
       </div>
     </div>
   );
+  <div
+    style={{
+      borderRadius: 18,
+      padding: 14,
+      background: "rgba(18,29,54,0.6)",
+      border: "1px solid rgba(77,184,255,0.12)",
+      fontSize: 11,
+      color: "#a8b3c7",
+      lineHeight: 1.6,
+    }}
+  >
+    <strong style={{ color: "#7ef9ff" }}>Session Key</strong>
+    <br />
+    PLTFRM = Domain • 14 = Command • 4 = Subcommand • CMPLT = Complete • M# =
+    Milestones • ACT = Active • PRD = Production • J# = Job
+  </div>;
 }

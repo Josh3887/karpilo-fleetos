@@ -1,5 +1,5 @@
 import { unstable_noStore as noStore } from "next/cache";
-import { createAdminSupabaseClient } from "@/lib/supabase/admin";
+import { createServerSupabaseClient } from "@/lib/supabase/server";
 import type { ProjectBaseline } from "@/types/telemetry/project-baseline";
 
 export async function listProjectBaselines(
@@ -7,7 +7,7 @@ export async function listProjectBaselines(
 ): Promise<ProjectBaseline[]> {
   noStore();
 
-  const supabase = createAdminSupabaseClient("telemetry");
+  const supabase = createServerSupabaseClient("public");
 
   const { data, error } = await supabase
     .from("project_baselines")

@@ -36,6 +36,7 @@ export const platformNavigation = [
       { label: "Baselines", path: "/platform/telemetry/baselines" },
       { label: "Sessions", path: "/platform/telemetry/sessions" },
       { label: "Metrics", path: "/platform/telemetry/metrics" },
+      { label: "Milestones", path: "/platform/telemetry/milestones" },
     ],
   },
   {
